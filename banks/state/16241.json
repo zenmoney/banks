@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "a45f28e2373582344ce0a935eed50f23e31eaff9",
+      "acceptedIconHash": "04f49fb2b7cc0671253034d95ae8ee4bd30dcbf2da72b265283fbd0830d9691b",
       "agentAssessment": {
         "path": "evidence/16241/assessed-0f0542d8887fdf2ca011679bc082c7fafc4bb2709a580abb3c4b0893fe5c872e.json",
         "sha256": "0f0542d8887fdf2ca011679bc082c7fafc4bb2709a580abb3c4b0893fe5c872e"
@@ -52,15 +54,54 @@
       "candidateIconHash": "04f49fb2b7cc0671253034d95ae8ee4bd30dcbf2da72b265283fbd0830d9691b",
       "checkedAt": "2026-11-24T18:12:54.215376Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "a45f28e2373582344ce0a935eed50f23e31eaff9",
+        "mergeCommit": "f9a8f9878044c674c98e50ff3b130315389e777c",
+        "mergedAt": "2026-12-04T13:56:09Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "eef9f37ae516f09744fc327b29af54b19e78c4642373ae85881ee92454a7e2fa",
+        "closedAt": "2026-12-04T13:56:09Z",
         "head": "bank-icon-maintenance/add-missing-16241",
         "headCommit": "a45f28e2373582344ce0a935eed50f23e31eaff9",
+        "mergeCommit": "f9a8f9878044c674c98e50ff3b130315389e777c",
+        "mergedAt": "2026-12-04T13:56:09Z",
         "number": 209,
-        "observedAt": "2026-11-24T18:22:15.606249Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:56:09Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Klar (Company.id 16241)",
+        "url": "https://github.com/zenmoney/banks/pull/209"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "eef9f37ae516f09744fc327b29af54b19e78c4642373ae85881ee92454a7e2fa",
+          "head": "bank-icon-maintenance/add-missing-16241",
+          "headCommit": "a45f28e2373582344ce0a935eed50f23e31eaff9",
+          "number": 209,
+          "observedAt": "2026-11-24T18:22:15.606249Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Klar (Company.id 16241)",
+          "url": "https://github.com/zenmoney/banks/pull/209"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "eef9f37ae516f09744fc327b29af54b19e78c4642373ae85881ee92454a7e2fa",
+        "closedAt": "2026-12-04T13:56:09Z",
+        "head": "bank-icon-maintenance/add-missing-16241",
+        "headCommit": "a45f28e2373582344ce0a935eed50f23e31eaff9",
+        "mergeCommit": "f9a8f9878044c674c98e50ff3b130315389e777c",
+        "mergedAt": "2026-12-04T13:56:09Z",
+        "number": 209,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Klar (Company.id 16241)",
         "url": "https://github.com/zenmoney/banks/pull/209"
@@ -91,7 +132,7 @@
           "url": "https://www.klar.mx/sala-de-prensa"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "85019bfeb9f54285755160f87a696b751020079eff6839bfd9bc922704029253",
       "verification": {
         "checkedAt": "2026-11-24T18:19:56.764620Z",
