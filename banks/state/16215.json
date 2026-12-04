@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "886ce78cfd48c89fb4510db0536046ffe61bc46f",
+      "acceptedIconHash": "60b8ecd1c98c2c30d3278170ca1d4097c25dd3372932753e31b94e676489995e",
       "agentAssessment": {
         "path": "evidence/16215/assessed-7b5ad79abe70bb22b36528f17ab3e553b28fab3653fbfeb7617e894acb565618.json",
         "sha256": "7b5ad79abe70bb22b36528f17ab3e553b28fab3653fbfeb7617e894acb565618"
@@ -51,15 +53,54 @@
       "candidateIconHash": "60b8ecd1c98c2c30d3278170ca1d4097c25dd3372932753e31b94e676489995e",
       "checkedAt": "2026-11-24T20:15:31.487722Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "886ce78cfd48c89fb4510db0536046ffe61bc46f",
+        "mergeCommit": "bd443d971ef8570742c5fbef611c3b9e21ed3a56",
+        "mergedAt": "2026-12-04T13:29:18Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "3e8a1147955a913c498cbc99c4854e607cb8b3d3a9140da9f6703f49e3f089e8",
+        "closedAt": "2026-12-04T13:29:18Z",
         "head": "bank-icon-maintenance/16215",
         "headCommit": "886ce78cfd48c89fb4510db0536046ffe61bc46f",
+        "mergeCommit": "bd443d971ef8570742c5fbef611c3b9e21ed3a56",
+        "mergedAt": "2026-12-04T13:29:18Z",
         "number": 216,
-        "observedAt": "2026-11-24T20:21:17.847994Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:29:18Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: HSBC (Company.id 16215)",
+        "url": "https://github.com/zenmoney/banks/pull/216"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "3e8a1147955a913c498cbc99c4854e607cb8b3d3a9140da9f6703f49e3f089e8",
+          "head": "bank-icon-maintenance/16215",
+          "headCommit": "886ce78cfd48c89fb4510db0536046ffe61bc46f",
+          "number": 216,
+          "observedAt": "2026-11-24T20:21:17.847994Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: HSBC (Company.id 16215)",
+          "url": "https://github.com/zenmoney/banks/pull/216"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "3e8a1147955a913c498cbc99c4854e607cb8b3d3a9140da9f6703f49e3f089e8",
+        "closedAt": "2026-12-04T13:29:18Z",
+        "head": "bank-icon-maintenance/16215",
+        "headCommit": "886ce78cfd48c89fb4510db0536046ffe61bc46f",
+        "mergeCommit": "bd443d971ef8570742c5fbef611c3b9e21ed3a56",
+        "mergedAt": "2026-12-04T13:29:18Z",
+        "number": 216,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: HSBC (Company.id 16215)",
         "url": "https://github.com/zenmoney/banks/pull/216"
@@ -94,7 +135,7 @@
           "url": "https://www.about.hsbc.com.mx/news-and-media"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "31bda4029672921d8318184a657da3d5bf7221e8bfbc854244e984000199c707",
       "verification": {
         "checkedAt": "2026-11-24T20:17:58.634713Z",
