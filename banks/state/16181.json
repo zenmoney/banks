@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "bfff79e172f6d9aed28665b83ccd1bd6a9c7bb3f",
+      "acceptedIconHash": "763768f79c907a3d9818b5ddb4f64b940afdefc3d3eb591ed643bd036e9d5adc",
       "agentAssessment": {
         "path": "evidence/16181/assessed-cc48ecb66f91f602ea3bfe66673ad024230bba62edefb5d83c61f1d846555074.json",
         "sha256": "cc48ecb66f91f602ea3bfe66673ad024230bba62edefb5d83c61f1d846555074"
@@ -51,15 +53,54 @@
       "candidateIconHash": "763768f79c907a3d9818b5ddb4f64b940afdefc3d3eb591ed643bd036e9d5adc",
       "checkedAt": "2026-10-29T09:44:59.066016Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "bfff79e172f6d9aed28665b83ccd1bd6a9c7bb3f",
+        "mergeCommit": "5e855603b1e2ad3c62a3a3e9b95f878e63f9ce02",
+        "mergedAt": "2026-12-04T14:25:32Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "c041c08dfc64aaaa2d2d3f86b3efde3c38cbe50d",
         "bodySha256": "e89db13404c92c5a445431bd9ff08077628adc72eb3c462f568b23f582323a6a",
+        "closedAt": "2026-12-04T14:25:32Z",
         "head": "bank-icon-maintenance/16181",
         "headCommit": "bfff79e172f6d9aed28665b83ccd1bd6a9c7bb3f",
+        "mergeCommit": "5e855603b1e2ad3c62a3a3e9b95f878e63f9ce02",
+        "mergedAt": "2026-12-04T14:25:32Z",
         "number": 184,
-        "observedAt": "2026-10-29T09:55:13.857859Z",
-        "state": "open",
+        "observedAt": "2026-12-04T14:25:32Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Caixa Guissona (Company.id 16181)",
+        "url": "https://github.com/zenmoney/banks/pull/184"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "c041c08dfc64aaaa2d2d3f86b3efde3c38cbe50d",
+          "bodySha256": "e89db13404c92c5a445431bd9ff08077628adc72eb3c462f568b23f582323a6a",
+          "head": "bank-icon-maintenance/16181",
+          "headCommit": "bfff79e172f6d9aed28665b83ccd1bd6a9c7bb3f",
+          "number": 184,
+          "observedAt": "2026-10-29T09:55:13.857859Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Caixa Guissona (Company.id 16181)",
+          "url": "https://github.com/zenmoney/banks/pull/184"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "c041c08dfc64aaaa2d2d3f86b3efde3c38cbe50d",
+        "bodySha256": "e89db13404c92c5a445431bd9ff08077628adc72eb3c462f568b23f582323a6a",
+        "closedAt": "2026-12-04T14:25:32Z",
+        "head": "bank-icon-maintenance/16181",
+        "headCommit": "bfff79e172f6d9aed28665b83ccd1bd6a9c7bb3f",
+        "mergeCommit": "5e855603b1e2ad3c62a3a3e9b95f878e63f9ce02",
+        "mergedAt": "2026-12-04T14:25:32Z",
+        "number": 184,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Caixa Guissona (Company.id 16181)",
         "url": "https://github.com/zenmoney/banks/pull/184"
@@ -106,7 +147,7 @@
           "url": "https://www.vectorlogo.es/logos/logo-vector-caixa-guissona/"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "b38b724e7a8845167e17e38f641f45075c28984419b64de1abec2272e5830631",
       "verification": {
         "checkedAt": "2026-10-29T09:49:59.119920Z",
