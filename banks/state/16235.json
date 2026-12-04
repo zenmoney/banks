@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "23c75789175e408e1d0242ca709387492bbdbf2e",
+      "acceptedIconHash": "06ded5c1ff3bb1274d98f2e2d6d018bb704d18d7744c4768bee70f19bc4e7ec2",
       "agentAssessment": {
         "path": "evidence/16235/assessed-1230ad162d287dff2fc8ef68f795597c875c64d648a6a3b4ba53ce13320745fb.json",
         "sha256": "1230ad162d287dff2fc8ef68f795597c875c64d648a6a3b4ba53ce13320745fb"
@@ -51,15 +53,54 @@
       "candidateIconHash": "06ded5c1ff3bb1274d98f2e2d6d018bb704d18d7744c4768bee70f19bc4e7ec2",
       "checkedAt": "2026-11-24T18:37:58.957331Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "23c75789175e408e1d0242ca709387492bbdbf2e",
+        "mergeCommit": "1a10202905508f9c3c068912ad7bf8ab1172180b",
+        "mergedAt": "2026-12-04T13:54:23Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "8b16906f7b17fb68a5f9fbc6588cbc1816b1e70410f43cc7aa93d7e0f3072c2e",
+        "closedAt": "2026-12-04T13:54:23Z",
         "head": "bank-icon-maintenance/task-8aa49be62d7b-16235",
         "headCommit": "23c75789175e408e1d0242ca709387492bbdbf2e",
+        "mergeCommit": "1a10202905508f9c3c068912ad7bf8ab1172180b",
+        "mergedAt": "2026-12-04T13:54:23Z",
         "number": 212,
-        "observedAt": "2026-11-24T18:46:14.517609Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:54:23Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Banco Dondé (Company.id 16235)",
+        "url": "https://github.com/zenmoney/banks/pull/212"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "8b16906f7b17fb68a5f9fbc6588cbc1816b1e70410f43cc7aa93d7e0f3072c2e",
+          "head": "bank-icon-maintenance/task-8aa49be62d7b-16235",
+          "headCommit": "23c75789175e408e1d0242ca709387492bbdbf2e",
+          "number": 212,
+          "observedAt": "2026-11-24T18:46:14.517609Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Banco Dondé (Company.id 16235)",
+          "url": "https://github.com/zenmoney/banks/pull/212"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "8b16906f7b17fb68a5f9fbc6588cbc1816b1e70410f43cc7aa93d7e0f3072c2e",
+        "closedAt": "2026-12-04T13:54:23Z",
+        "head": "bank-icon-maintenance/task-8aa49be62d7b-16235",
+        "headCommit": "23c75789175e408e1d0242ca709387492bbdbf2e",
+        "mergeCommit": "1a10202905508f9c3c068912ad7bf8ab1172180b",
+        "mergedAt": "2026-12-04T13:54:23Z",
+        "number": 212,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Banco Dondé (Company.id 16235)",
         "url": "https://github.com/zenmoney/banks/pull/212"
@@ -98,7 +139,7 @@
           "url": "https://apps.apple.com/mx/app/banco-dond%C3%A9/id6657958940"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "8aa49be62d7ba24a863a586f57fac75b692b227624c52e42154e03479ca7155a",
       "verification": {
         "checkedAt": "2026-11-24T18:43:35.776518Z",
