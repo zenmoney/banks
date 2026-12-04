@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "8900dcbf045b2e520d83390b4646f0d7731c3a1e",
+      "acceptedIconHash": "6a2df58b06794315b52eb79c124f005f6fb0b0ca2be68cf248177a92fd27c01a",
       "agentAssessment": {
         "path": "evidence/16251/assessed-e8b206ac35b882381358267e50e0b7ef1851d23b4567622c279d9e1909b81105.json",
         "sha256": "e8b206ac35b882381358267e50e0b7ef1851d23b4567622c279d9e1909b81105"
@@ -51,15 +53,54 @@
       "candidateIconHash": "6a2df58b06794315b52eb79c124f005f6fb0b0ca2be68cf248177a92fd27c01a",
       "checkedAt": "2026-11-24T17:42:18.865065Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "8900dcbf045b2e520d83390b4646f0d7731c3a1e",
+        "mergeCommit": "7999a92e06a956d487dce9ccd91eeba025bb13fb",
+        "mergedAt": "2026-12-04T13:57:38Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "fd639d64ef9fa07c3cfcfcc30487f0eb446d86611798ced224c1b3dea2ffcbd7",
+        "closedAt": "2026-12-04T13:57:38Z",
         "head": "bank-icon-maintenance/task-05d9264411b0-16251",
         "headCommit": "8900dcbf045b2e520d83390b4646f0d7731c3a1e",
+        "mergeCommit": "7999a92e06a956d487dce9ccd91eeba025bb13fb",
+        "mergedAt": "2026-12-04T13:57:38Z",
         "number": 206,
-        "observedAt": "2026-11-24T17:47:54.273487Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:57:38Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Davivienda (Company.id 16251)",
+        "url": "https://github.com/zenmoney/banks/pull/206"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "fd639d64ef9fa07c3cfcfcc30487f0eb446d86611798ced224c1b3dea2ffcbd7",
+          "head": "bank-icon-maintenance/task-05d9264411b0-16251",
+          "headCommit": "8900dcbf045b2e520d83390b4646f0d7731c3a1e",
+          "number": 206,
+          "observedAt": "2026-11-24T17:47:54.273487Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Davivienda (Company.id 16251)",
+          "url": "https://github.com/zenmoney/banks/pull/206"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "fd639d64ef9fa07c3cfcfcc30487f0eb446d86611798ced224c1b3dea2ffcbd7",
+        "closedAt": "2026-12-04T13:57:38Z",
+        "head": "bank-icon-maintenance/task-05d9264411b0-16251",
+        "headCommit": "8900dcbf045b2e520d83390b4646f0d7731c3a1e",
+        "mergeCommit": "7999a92e06a956d487dce9ccd91eeba025bb13fb",
+        "mergedAt": "2026-12-04T13:57:38Z",
+        "number": 206,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Davivienda (Company.id 16251)",
         "url": "https://github.com/zenmoney/banks/pull/206"
@@ -94,7 +135,7 @@
           "url": "https://comunicaciones.davivienda.com/informe-anual-2025/"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "05d9264411b0f9daaaf1ccb94d3c84bf5a0a2a48e4a922a714a3657d61854835",
       "verification": {
         "checkedAt": "2026-11-24T17:45:20.452776Z",
