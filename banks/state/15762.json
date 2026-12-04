@@ -1,6 +1,6 @@
 {
-  "lastAttemptAt": "2026-10-04T03:38:32.604596Z",
-  "lastAttemptResult": "candidate",
+  "lastAttemptAt": "2026-12-04T13:47:31.016833Z",
+  "lastAttemptResult": "unconfirmed",
   "proposals": [
     {
       "agentAssessment": {
@@ -361,5 +361,95 @@
       "supersedes": []
     }
   ],
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "360d6c3e96b2f59e7d188faf2cf0b0cc50e66d24271dbb940216a3d130b0378b",
+      "outcome": "unconfirmed",
+      "processedAt": "2026-12-04T13:47:31.016833Z",
+      "reason": "The reviewer-selected white/orange-on-indigo reference is an SVG, and the ПСБ Бизнес RuStore listing shows a similar variant, but original-vector provenance for the selected attachment is not established. The bank-served business vector is a different blue/orange transparent variant. No supported replacement was prepared; the current icon has not been verified.",
+      "review": {
+        "action": "repair",
+        "assessedAt": "2026-12-04T13:42:13.394665Z",
+        "key": "360d6c3e96b2f59e7d188faf2cf0b0cc50e66d24271dbb940216a3d130b0378b",
+        "rationale": "Найти оригинальный вектор выбранного образца с подтверждённой применимостью к ПСБ Бизнес 15762 и проверить контраст на светлой и тёмной темах; принадлежность образца к другой записи сама по себе не подтверждает применимость.",
+        "requirements": [
+          {
+            "quote": "Заменить на этот \n<img width=\"54\" height=\"54\" alt=\"ПСБ, 5132\" src=\"https://github.com/user-attachments/assets/611ff158-7c38-4ed8-95e2-0050968f6f9a\" />",
+            "url": "https://github.com/zenmoney/banks/pull/148"
+          },
+          {
+            "quote": "**Вердикт: доработать перед заменой.**\n\nВ коммите `8c81029` сине-оранжевый знак на прозрачном фоне; на тёмном фоне синяя часть недостаточно контрастна. Источник исходного вектора не указан. Нужны подтверждённый вектор, применимый именно к записи ПСБ Бизнес 15762, и проверка на светлом и тёмном фоне.\n\nПриложенный в описании образец отличается от коммита и подписан «ПСБ, 5132»; само отличие от картинки не считаю основанием для отклонения, но применимость этого варианта к записи 15762 требует подтверждения.",
+            "url": "https://github.com/zenmoney/banks/pull/148#issuecomment-7014018482"
+          }
+        ],
+        "selectedUrl": "https://github.com/user-attachments/assets/611ff158-7c38-4ed8-95e2-0050968f6f9a",
+        "sources": [
+          {
+            "attachments": [
+              "https://github.com/user-attachments/assets/611ff158-7c38-4ed8-95e2-0050968f6f9a"
+            ],
+            "author": {
+              "__typename": "User",
+              "login": "VictoryKod"
+            },
+            "body": "Заменить на этот \n<img width=\"54\" height=\"54\" alt=\"ПСБ, 5132\" src=\"https://github.com/user-attachments/assets/611ff158-7c38-4ed8-95e2-0050968f6f9a\" />\n",
+            "bodySha256": "191bd48b72339a7bc6b66782ad7129deeda90cfcdb043933fcc7c76b7df55d5a",
+            "createdAt": "2026-10-16T08:36:14Z",
+            "editor": {
+              "__typename": "User",
+              "login": "VictoryKod"
+            },
+            "kind": "body",
+            "lastEditedAt": null,
+            "nodeId": "PR_kwDOU2-MbM8AAAABIzX8Kg",
+            "text": "Заменить на этот \n<img width=\"54\" height=\"54\" alt=\"ПСБ, 5132\" src=\"https://github.com/user-attachments/assets/611ff158-7c38-4ed8-95e2-0050968f6f9a\" />",
+            "textSha256": "bf6132e77340f8e36b7de4bfbc398fafdc02d868be52d77646aa30891b336787",
+            "trust": {
+              "login": "VictoryKod",
+              "permission": "write"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/148"
+          },
+          {
+            "attachments": [],
+            "author": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "body": "**Вердикт: доработать перед заменой.**\n\nВ коммите `8c81029` сине-оранжевый знак на прозрачном фоне; на тёмном фоне синяя часть недостаточно контрастна. Источник исходного вектора не указан. Нужны подтверждённый вектор, применимый именно к записи ПСБ Бизнес 15762, и проверка на светлом и тёмном фоне.\n\nПриложенный в описании образец отличается от коммита и подписан «ПСБ, 5132»; само отличие от картинки не считаю основанием для отклонения, но применимость этого варианта к записи 15762 требует подтверждения.",
+            "bodySha256": "4e242207c61520df9f114d8929316a98e9bf4ea775de2e08c4b302dc664dfaa6",
+            "createdAt": "2026-11-19T15:43:09Z",
+            "editor": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "kind": "comment",
+            "lastEditedAt": null,
+            "nodeId": "IC_kwDOU2-MbM8AAAABohFtsg",
+            "text": "**Вердикт: доработать перед заменой.**\n\nВ коммите `8c81029` сине-оранжевый знак на прозрачном фоне; на тёмном фоне синяя часть недостаточно контрастна. Источник исходного вектора не указан. Нужны подтверждённый вектор, применимый именно к записи ПСБ Бизнес 15762, и проверка на светлом и тёмном фоне.\n\nПриложенный в описании образец отличается от коммита и подписан «ПСБ, 5132»; само отличие от картинки не считаю основанием для отклонения, но применимость этого варианта к записи 15762 требует подтверждения.",
+            "textSha256": "4e242207c61520df9f114d8929316a98e9bf4ea775de2e08c4b302dc664dfaa6",
+            "trust": {
+              "login": "b3er",
+              "permission": "write"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/148#issuecomment-7014018482"
+          }
+        ]
+      },
+      "sourceMR": {
+        "base": "main",
+        "baseCommit": "bdf044fea570e6d9b4e543da9db069ad9dd11ae4",
+        "bodySha256": "191bd48b72339a7bc6b66782ad7129deeda90cfcdb043933fcc7c76b7df55d5a",
+        "head": "bank-icon-maintenance/15762",
+        "headCommit": "8c81029e24c56b4a43c55ea8d135b43789df71a2",
+        "number": 148,
+        "state": "closed",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: ПСБ Бизнес (Company.id 15762)",
+        "url": "https://github.com/zenmoney/banks/pull/148"
+      },
+      "task": "rework-rejected"
+    }
+  ]
 }
