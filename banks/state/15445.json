@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "de5f63655384e668fe486af5a73a30354986fb84",
+      "acceptedIconHash": "f0efc5212cb8e0d31ab71e49015e4ab8696379e19ba1b91bd3587c14a2508b3a",
       "agentAssessment": {
         "path": "evidence/15445/assessed-016872aff2880b6afce59d4c5a42c82e18f432e10a53eb9543b70ffba3d31cc1.json",
         "sha256": "016872aff2880b6afce59d4c5a42c82e18f432e10a53eb9543b70ffba3d31cc1"
@@ -54,15 +56,54 @@
       "candidateIconHash": "f0efc5212cb8e0d31ab71e49015e4ab8696379e19ba1b91bd3587c14a2508b3a",
       "checkedAt": "2026-10-29T07:58:32.415925Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "de5f63655384e668fe486af5a73a30354986fb84",
+        "mergeCommit": "ec15aaace8b38aab418b42cfb2c5bec0699069d9",
+        "mergedAt": "2026-12-04T14:27:06Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
         "bodySha256": "e9dd764a8c54c1667ff2321fc953a9939edaa5b94dadad31ba3781c7891c741f",
+        "closedAt": "2026-12-04T14:27:06Z",
         "head": "bank-icon-maintenance/15445",
         "headCommit": "de5f63655384e668fe486af5a73a30354986fb84",
+        "mergeCommit": "ec15aaace8b38aab418b42cfb2c5bec0699069d9",
+        "mergedAt": "2026-12-04T14:27:06Z",
         "number": 174,
-        "observedAt": "2026-10-29T08:13:58.143345Z",
-        "state": "open",
+        "observedAt": "2026-12-04T14:27:06Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Halyk Bank (Company.id 15445)",
+        "url": "https://github.com/zenmoney/banks/pull/174"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+          "bodySha256": "e9dd764a8c54c1667ff2321fc953a9939edaa5b94dadad31ba3781c7891c741f",
+          "head": "bank-icon-maintenance/15445",
+          "headCommit": "de5f63655384e668fe486af5a73a30354986fb84",
+          "number": 174,
+          "observedAt": "2026-10-29T08:13:58.143345Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Halyk Bank (Company.id 15445)",
+          "url": "https://github.com/zenmoney/banks/pull/174"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "e9dd764a8c54c1667ff2321fc953a9939edaa5b94dadad31ba3781c7891c741f",
+        "closedAt": "2026-12-04T14:27:06Z",
+        "head": "bank-icon-maintenance/15445",
+        "headCommit": "de5f63655384e668fe486af5a73a30354986fb84",
+        "mergeCommit": "ec15aaace8b38aab418b42cfb2c5bec0699069d9",
+        "mergedAt": "2026-12-04T14:27:06Z",
+        "number": 174,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Halyk Bank (Company.id 15445)",
         "url": "https://github.com/zenmoney/banks/pull/174"
@@ -101,7 +142,7 @@
           "url": "https://finratings.kz/news/15508-halyk-bank-smenil-logotip/"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "cfa4f168d0d209ceba6fd4092c7a61fc09ff40b094c6fdc52172686c9af75f7f",
       "verification": {
         "checkedAt": "2026-10-29T08:11:08.348887Z",
