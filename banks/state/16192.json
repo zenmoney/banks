@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "5ee2739ec37a8c4e6fc0c7a1fb30753442decbe2",
+      "acceptedIconHash": "80d58df96034b61e8b32626cf89780bc76e1b992538807621ddf525ecfbc0ef4",
       "agentAssessment": {
         "path": "evidence/16192/assessed-ecedb5c8df0bc5c3f68576f3ce5d8ee5c95aaa95ebfecf806c6150a5fef9db82.json",
         "sha256": "ecedb5c8df0bc5c3f68576f3ce5d8ee5c95aaa95ebfecf806c6150a5fef9db82"
@@ -52,15 +54,54 @@
       "candidateIconHash": "80d58df96034b61e8b32626cf89780bc76e1b992538807621ddf525ecfbc0ef4",
       "checkedAt": "2026-10-29T08:19:36.126659Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "5ee2739ec37a8c4e6fc0c7a1fb30753442decbe2",
+        "mergeCommit": "03e8e38d454f2cf47a5bc24ac558f630ed17ed46",
+        "mergedAt": "2026-12-04T14:26:04Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
         "bodySha256": "dbb6afbf893753d6c1baef72641cc1cb68e0188260ce9c41cc9ecb7008febca7",
+        "closedAt": "2026-12-04T14:26:04Z",
         "head": "bank-icon-maintenance/16192",
         "headCommit": "5ee2739ec37a8c4e6fc0c7a1fb30753442decbe2",
+        "mergeCommit": "03e8e38d454f2cf47a5bc24ac558f630ed17ed46",
+        "mergedAt": "2026-12-04T14:26:04Z",
         "number": 176,
-        "observedAt": "2026-10-29T08:27:43.406404Z",
-        "state": "open",
+        "observedAt": "2026-12-04T14:26:04Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Кошелек Алтын (Company.id 16192)",
+        "url": "https://github.com/zenmoney/banks/pull/176"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+          "bodySha256": "dbb6afbf893753d6c1baef72641cc1cb68e0188260ce9c41cc9ecb7008febca7",
+          "head": "bank-icon-maintenance/16192",
+          "headCommit": "5ee2739ec37a8c4e6fc0c7a1fb30753442decbe2",
+          "number": 176,
+          "observedAt": "2026-10-29T08:27:43.406404Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Кошелек Алтын (Company.id 16192)",
+          "url": "https://github.com/zenmoney/banks/pull/176"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "dbb6afbf893753d6c1baef72641cc1cb68e0188260ce9c41cc9ecb7008febca7",
+        "closedAt": "2026-12-04T14:26:04Z",
+        "head": "bank-icon-maintenance/16192",
+        "headCommit": "5ee2739ec37a8c4e6fc0c7a1fb30753442decbe2",
+        "mergeCommit": "03e8e38d454f2cf47a5bc24ac558f630ed17ed46",
+        "mergedAt": "2026-12-04T14:26:04Z",
+        "number": 176,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Кошелек Алтын (Company.id 16192)",
         "url": "https://github.com/zenmoney/banks/pull/176"
@@ -91,7 +132,7 @@
           "url": "https://altyn.one/"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "95c8af50681d3c2fd47fe207dce8bf98c5430cfc548d4a38ab0fec2d31b3bb11",
       "verification": {
         "checkedAt": "2026-10-29T08:23:42.526608Z",
