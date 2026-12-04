@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "1199620cb0bf4d3016899dd4062260ab56c4c27a",
+      "acceptedIconHash": "4cc1b91f7a4c53ab7646e0c0736b9de6ff9c891500b5cc0e3cf7f7199d25c203",
       "agentAssessment": {
         "path": "evidence/16257/assessed-fdbdcc7a27c65d5cbd8b233beba9d2c4d3c465bfdf09099c9a4ce843b78cff21.json",
         "sha256": "fdbdcc7a27c65d5cbd8b233beba9d2c4d3c465bfdf09099c9a4ce843b78cff21"
@@ -51,15 +53,54 @@
       "candidateIconHash": "4cc1b91f7a4c53ab7646e0c0736b9de6ff9c891500b5cc0e3cf7f7199d25c203",
       "checkedAt": "2026-11-24T17:23:00.244146Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "1199620cb0bf4d3016899dd4062260ab56c4c27a",
+        "mergeCommit": "34836f97873cebd4c4817555ed0ebafaae38007d",
+        "mergedAt": "2026-12-04T14:22:03Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "38326b1ef9ff68470d1c3ea243aa587732e21f88f420a6894a01681cdc80012d",
+        "closedAt": "2026-12-04T14:22:03Z",
         "head": "bank-icon-maintenance/16257",
         "headCommit": "1199620cb0bf4d3016899dd4062260ab56c4c27a",
+        "mergeCommit": "34836f97873cebd4c4817555ed0ebafaae38007d",
+        "mergedAt": "2026-12-04T14:22:03Z",
         "number": 205,
-        "observedAt": "2026-11-24T17:30:05.671425Z",
-        "state": "open",
+        "observedAt": "2026-12-04T14:22:03Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Banco Agrario (Company.id 16257)",
+        "url": "https://github.com/zenmoney/banks/pull/205"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "38326b1ef9ff68470d1c3ea243aa587732e21f88f420a6894a01681cdc80012d",
+          "head": "bank-icon-maintenance/16257",
+          "headCommit": "1199620cb0bf4d3016899dd4062260ab56c4c27a",
+          "number": 205,
+          "observedAt": "2026-11-24T17:30:05.671425Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Banco Agrario (Company.id 16257)",
+          "url": "https://github.com/zenmoney/banks/pull/205"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "38326b1ef9ff68470d1c3ea243aa587732e21f88f420a6894a01681cdc80012d",
+        "closedAt": "2026-12-04T14:22:03Z",
+        "head": "bank-icon-maintenance/16257",
+        "headCommit": "1199620cb0bf4d3016899dd4062260ab56c4c27a",
+        "mergeCommit": "34836f97873cebd4c4817555ed0ebafaae38007d",
+        "mergedAt": "2026-12-04T14:22:03Z",
+        "number": 205,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Banco Agrario (Company.id 16257)",
         "url": "https://github.com/zenmoney/banks/pull/205"
@@ -90,7 +131,7 @@
           "url": "https://www.bancoagrario.gov.co/"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "b8f5b305236495dcaff556886ed0b69fab89b210ac1364d7bcb2e3bb5774f547",
       "verification": {
         "checkedAt": "2026-11-24T17:27:27.740940Z",
