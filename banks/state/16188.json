@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "bcf63a6dec3b29a0914e23f30f79e9bd3ce391d3",
+      "acceptedIconHash": "6af24e2e7f34140cbe9ebf4851f2dc0115439f14718bcfe34bd8a2b8ce2f2990",
       "agentAssessment": {
         "path": "evidence/16188/assessed-3958ddca2936b7dd54a77641692afb810e2840ed65ebd9b9ab17a36d545efba4.json",
         "sha256": "3958ddca2936b7dd54a77641692afb810e2840ed65ebd9b9ab17a36d545efba4"
@@ -51,15 +53,54 @@
       "candidateIconHash": "6af24e2e7f34140cbe9ebf4851f2dc0115439f14718bcfe34bd8a2b8ce2f2990",
       "checkedAt": "2026-10-29T08:19:49.216697Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "bcf63a6dec3b29a0914e23f30f79e9bd3ce391d3",
+        "mergeCommit": "ae7313d5d827a9686d44322175fdbf1a706556a7",
+        "mergedAt": "2026-12-04T14:26:35Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
         "bodySha256": "1c7ae34e42ebcd83f0824e16a1c20f0fd63185cd58afa0d2cb7d94312bbd71bc",
+        "closedAt": "2026-12-04T14:26:35Z",
         "head": "bank-icon-maintenance/16188",
         "headCommit": "bcf63a6dec3b29a0914e23f30f79e9bd3ce391d3",
+        "mergeCommit": "ae7313d5d827a9686d44322175fdbf1a706556a7",
+        "mergedAt": "2026-12-04T14:26:35Z",
         "number": 175,
-        "observedAt": "2026-10-29T08:25:48.409639Z",
-        "state": "open",
+        "observedAt": "2026-12-04T14:26:35Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Эсхата (Company.id 16188)",
+        "url": "https://github.com/zenmoney/banks/pull/175"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+          "bodySha256": "1c7ae34e42ebcd83f0824e16a1c20f0fd63185cd58afa0d2cb7d94312bbd71bc",
+          "head": "bank-icon-maintenance/16188",
+          "headCommit": "bcf63a6dec3b29a0914e23f30f79e9bd3ce391d3",
+          "number": 175,
+          "observedAt": "2026-10-29T08:25:48.409639Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Эсхата (Company.id 16188)",
+          "url": "https://github.com/zenmoney/banks/pull/175"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "1c7ae34e42ebcd83f0824e16a1c20f0fd63185cd58afa0d2cb7d94312bbd71bc",
+        "closedAt": "2026-12-04T14:26:35Z",
+        "head": "bank-icon-maintenance/16188",
+        "headCommit": "bcf63a6dec3b29a0914e23f30f79e9bd3ce391d3",
+        "mergeCommit": "ae7313d5d827a9686d44322175fdbf1a706556a7",
+        "mergedAt": "2026-12-04T14:26:35Z",
+        "number": 175,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Эсхата (Company.id 16188)",
         "url": "https://github.com/zenmoney/banks/pull/175"
@@ -98,7 +139,7 @@
           "url": "https://www.nbt.tj/ru/banking_system/banks.php"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "277aada220f9ca0b20a1bd76b83478eae6b1b401436cf6d3a4eebc28d8d84ecf",
       "verification": {
         "checkedAt": "2026-10-29T08:23:26.066912Z",
