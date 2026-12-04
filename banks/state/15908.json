@@ -1,6 +1,6 @@
 {
-  "lastAttemptAt": "2026-10-04T15:21:16.058733Z",
-  "lastAttemptResult": "candidate",
+  "lastAttemptAt": "2026-12-04T13:49:07.723591Z",
+  "lastAttemptResult": "unconfirmed",
   "proposals": [
     {
       "agentAssessment": {
@@ -409,5 +409,95 @@
       "supersedes": []
     }
   ],
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "082dc43fe514d5730b367361944e1e8b79e5e583b822dd3a2c9d0bb29db2a999",
+      "outcome": "unconfirmed",
+      "processedAt": "2026-12-04T13:49:07.723591Z",
+      "reason": "The selected square SVG is available but its original source and whether it derives from an original vector rather than a trace are not established. A third-party vector attributed to BPER is a different transparent wide wordmark, not the selected square artwork. Direct official HTTPS retrieval failed; no currentness or final theme verification is claimed.",
+      "review": {
+        "action": "repair",
+        "assessedAt": "2026-12-04T13:43:22.282906Z",
+        "key": "082dc43fe514d5730b367361944e1e8b79e5e583b822dd3a2c9d0bb29db2a999",
+        "rationale": "Найти исходный самостоятельный векторный знак с учётом выбранного образца и проверить читаемость на светлой и тёмной темах; не использовать уменьшенный логотип с отдельной надписью.",
+        "requirements": [
+          {
+            "quote": "Обновить на этот\n<img width=\"54\" height=\"54\" alt=\"BPER Banca, 15908\" src=\"https://github.com/user-attachments/assets/5a6f146d-504b-431e-84a9-9639a26c339c\" />",
+            "url": "https://github.com/zenmoney/banks/pull/146"
+          },
+          {
+            "quote": "**Вердикт: доработать перед заменой.**\n\nВ коммите `350dac6` — небольшой тёмный текстовый логотип BPER на прозрачном фоне; на тёмном фоне он плохо читается. Для квадратного значка каталога нужен самостоятельный знак без отдельной надписи, а не уменьшенный логотип с названием. Также не указан источник исходного вектора.\n\nИзображение в описании отличается от коммита (белый логотип на бирюзовом поле); само это отличие не считаю основанием для отклонения. Нужен подходящий исходный векторный знак и проверка его читаемости на светлом и тёмном фоне.",
+            "url": "https://github.com/zenmoney/banks/pull/146#issuecomment-7014017610"
+          }
+        ],
+        "selectedUrl": "https://github.com/user-attachments/assets/5a6f146d-504b-431e-84a9-9639a26c339c",
+        "sources": [
+          {
+            "attachments": [
+              "https://github.com/user-attachments/assets/5a6f146d-504b-431e-84a9-9639a26c339c"
+            ],
+            "author": {
+              "__typename": "User",
+              "login": "VictoryKod"
+            },
+            "body": "Обновить на этот\n<img width=\"54\" height=\"54\" alt=\"BPER Banca, 15908\" src=\"https://github.com/user-attachments/assets/5a6f146d-504b-431e-84a9-9639a26c339c\" />\n",
+            "bodySha256": "d3ef0ee16907161d146af92127d523816da2f854eb2e1ec5028403bafc0b8179",
+            "createdAt": "2026-10-16T08:03:55Z",
+            "editor": {
+              "__typename": "User",
+              "login": "VictoryKod"
+            },
+            "kind": "body",
+            "lastEditedAt": null,
+            "nodeId": "PR_kwDOU2-MbM8AAAABIzChxg",
+            "text": "Обновить на этот\n<img width=\"54\" height=\"54\" alt=\"BPER Banca, 15908\" src=\"https://github.com/user-attachments/assets/5a6f146d-504b-431e-84a9-9639a26c339c\" />",
+            "textSha256": "0d10efbdeafa4ba0ca8482e0f329181b0e6ddaeeb8c55f084dbca7c38f6f9326",
+            "trust": {
+              "login": "VictoryKod",
+              "permission": "write"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/146"
+          },
+          {
+            "attachments": [],
+            "author": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "body": "**Вердикт: доработать перед заменой.**\n\nВ коммите `350dac6` — небольшой тёмный текстовый логотип BPER на прозрачном фоне; на тёмном фоне он плохо читается. Для квадратного значка каталога нужен самостоятельный знак без отдельной надписи, а не уменьшенный логотип с названием. Также не указан источник исходного вектора.\n\nИзображение в описании отличается от коммита (белый логотип на бирюзовом поле); само это отличие не считаю основанием для отклонения. Нужен подходящий исходный векторный знак и проверка его читаемости на светлом и тёмном фоне.",
+            "bodySha256": "3447dea2b0120cf1dfe848cdf128f70e56e65d457477aba07b9a887ef4e63c44",
+            "createdAt": "2026-11-19T15:43:07Z",
+            "editor": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "kind": "comment",
+            "lastEditedAt": null,
+            "nodeId": "IC_kwDOU2-MbM8AAAABohFqSg",
+            "text": "**Вердикт: доработать перед заменой.**\n\nВ коммите `350dac6` — небольшой тёмный текстовый логотип BPER на прозрачном фоне; на тёмном фоне он плохо читается. Для квадратного значка каталога нужен самостоятельный знак без отдельной надписи, а не уменьшенный логотип с названием. Также не указан источник исходного вектора.\n\nИзображение в описании отличается от коммита (белый логотип на бирюзовом поле); само это отличие не считаю основанием для отклонения. Нужен подходящий исходный векторный знак и проверка его читаемости на светлом и тёмном фоне.",
+            "textSha256": "3447dea2b0120cf1dfe848cdf128f70e56e65d457477aba07b9a887ef4e63c44",
+            "trust": {
+              "login": "b3er",
+              "permission": "write"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/146#issuecomment-7014017610"
+          }
+        ]
+      },
+      "sourceMR": {
+        "base": "main",
+        "baseCommit": "bdf044fea570e6d9b4e543da9db069ad9dd11ae4",
+        "bodySha256": "d3ef0ee16907161d146af92127d523816da2f854eb2e1ec5028403bafc0b8179",
+        "head": "bank-icon-maintenance/bper-15908",
+        "headCommit": "350dac648086db6c36b84752b88bf4ecd174d8fa",
+        "number": 146,
+        "state": "closed",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: BPER Banca (Company.id 15908)",
+        "url": "https://github.com/zenmoney/banks/pull/146"
+      },
+      "task": "rework-rejected"
+    }
+  ]
 }
