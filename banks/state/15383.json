@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "c7ff25ff531f1c39a68907db8fa42444684a5480",
+      "acceptedIconHash": "7f919515168bd31ace51aba2e5c470db2e08dbfbeb860ea2399458c025ef0304",
       "agentAssessment": {
         "path": "evidence/15383/assessed-15ef3c244193d2fec75753a7c26a1bf2f156140afe549066f4ca04a02de34553.json",
         "sha256": "15ef3c244193d2fec75753a7c26a1bf2f156140afe549066f4ca04a02de34553"
@@ -51,15 +53,54 @@
       "candidateIconHash": "7f919515168bd31ace51aba2e5c470db2e08dbfbeb860ea2399458c025ef0304",
       "checkedAt": "2026-10-29T07:28:48.658671Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "c7ff25ff531f1c39a68907db8fa42444684a5480",
+        "mergeCommit": "f2b20399d17a09b50044de76c88f82c2565bfc34",
+        "mergedAt": "2026-12-04T14:29:08Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
         "bodySha256": "98ed0ac92baa00741413c5cbe72f270e4b78d98922a3b35434378c0834e50973",
+        "closedAt": "2026-12-04T14:29:08Z",
         "head": "bank-icon-maintenance/task-4c83b83b27fd-15383",
         "headCommit": "c7ff25ff531f1c39a68907db8fa42444684a5480",
+        "mergeCommit": "f2b20399d17a09b50044de76c88f82c2565bfc34",
+        "mergedAt": "2026-12-04T14:29:08Z",
         "number": 170,
-        "observedAt": "2026-10-29T07:37:16.755706Z",
-        "state": "open",
+        "observedAt": "2026-12-04T14:29:08Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Moldova Agroindbank (Company.id 15383)",
+        "url": "https://github.com/zenmoney/banks/pull/170"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+          "bodySha256": "98ed0ac92baa00741413c5cbe72f270e4b78d98922a3b35434378c0834e50973",
+          "head": "bank-icon-maintenance/task-4c83b83b27fd-15383",
+          "headCommit": "c7ff25ff531f1c39a68907db8fa42444684a5480",
+          "number": 170,
+          "observedAt": "2026-10-29T07:37:16.755706Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Moldova Agroindbank (Company.id 15383)",
+          "url": "https://github.com/zenmoney/banks/pull/170"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "98ed0ac92baa00741413c5cbe72f270e4b78d98922a3b35434378c0834e50973",
+        "closedAt": "2026-12-04T14:29:08Z",
+        "head": "bank-icon-maintenance/task-4c83b83b27fd-15383",
+        "headCommit": "c7ff25ff531f1c39a68907db8fa42444684a5480",
+        "mergeCommit": "f2b20399d17a09b50044de76c88f82c2565bfc34",
+        "mergedAt": "2026-12-04T14:29:08Z",
+        "number": 170,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Moldova Agroindbank (Company.id 15383)",
         "url": "https://github.com/zenmoney/banks/pull/170"
@@ -110,7 +151,7 @@
           "url": "https://www.maib.md/ro"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "4c83b83b27fd915144c1f908982935560419cc07184442af024985141c53289b",
       "verification": {
         "checkedAt": "2026-10-29T07:34:12.674673Z",
