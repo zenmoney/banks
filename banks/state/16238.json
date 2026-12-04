@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "d9b6d0d695c66909e24a36b2f00f79f77b4bb602",
+      "acceptedIconHash": "36be7ae6f1b585385c891b2d71e3d6fa35241c2f056135b8f785fde77cc048b4",
       "agentAssessment": {
         "path": "evidence/16238/assessed-9e231cfea9379a5293c4bf809d2ae7b7b13e7992fb4fe04284ebf0cc69b42ec4.json",
         "sha256": "9e231cfea9379a5293c4bf809d2ae7b7b13e7992fb4fe04284ebf0cc69b42ec4"
@@ -50,15 +52,54 @@
       "candidateIconHash": "36be7ae6f1b585385c891b2d71e3d6fa35241c2f056135b8f785fde77cc048b4",
       "checkedAt": "2026-11-24T18:37:02.512283Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "d9b6d0d695c66909e24a36b2f00f79f77b4bb602",
+        "mergeCommit": "58717c539695553f36d274642e90a98d66d3819a",
+        "mergedAt": "2026-12-04T13:55:26Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "71ed072001df491f84fb95ff84d680345df83a2af46a1c392d1954bded56c895",
+        "closedAt": "2026-12-04T13:55:26Z",
         "head": "bank-icon-maintenance/task-e18a683e9298-16238",
         "headCommit": "d9b6d0d695c66909e24a36b2f00f79f77b4bb602",
+        "mergeCommit": "58717c539695553f36d274642e90a98d66d3819a",
+        "mergedAt": "2026-12-04T13:55:26Z",
         "number": 211,
-        "observedAt": "2026-11-24T18:42:13.231682Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:55:26Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Mercado Pago (Company.id 16238)",
+        "url": "https://github.com/zenmoney/banks/pull/211"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "71ed072001df491f84fb95ff84d680345df83a2af46a1c392d1954bded56c895",
+          "head": "bank-icon-maintenance/task-e18a683e9298-16238",
+          "headCommit": "d9b6d0d695c66909e24a36b2f00f79f77b4bb602",
+          "number": 211,
+          "observedAt": "2026-11-24T18:42:13.231682Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Mercado Pago (Company.id 16238)",
+          "url": "https://github.com/zenmoney/banks/pull/211"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "71ed072001df491f84fb95ff84d680345df83a2af46a1c392d1954bded56c895",
+        "closedAt": "2026-12-04T13:55:26Z",
+        "head": "bank-icon-maintenance/task-e18a683e9298-16238",
+        "headCommit": "d9b6d0d695c66909e24a36b2f00f79f77b4bb602",
+        "mergeCommit": "58717c539695553f36d274642e90a98d66d3819a",
+        "mergedAt": "2026-12-04T13:55:26Z",
+        "number": 211,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Mercado Pago (Company.id 16238)",
         "url": "https://github.com/zenmoney/banks/pull/211"
@@ -97,7 +138,7 @@
           "url": "https://play.google.com/store/apps/details?gl=MX&id=com.mercadopago.wallet"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "e18a683e92982c0fd9ae5ad4d4db3c57d5f4744a70e18315d21b524216da9e84",
       "verification": {
         "checkedAt": "2026-11-24T18:39:10.771258Z",
