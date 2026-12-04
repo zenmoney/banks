@@ -60,13 +60,90 @@
         "head": "bank-icon-maintenance/task-2ac0b1e5071a-15330",
         "headCommit": "5d940797cf523217c50670ce41f4739435708d1a",
         "number": 169,
-        "observedAt": "2026-10-29T07:35:58.753921Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:41:20.665134Z",
+        "state": "closed",
         "target": "zenmoney/banks",
         "title": "Bank icon: Райффайзен Банк Аваль (Company.id 15330)",
         "url": "https://github.com/zenmoney/banks/pull/169"
       },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+          "bodySha256": "0bd7663bf1e70a6278e20eb655a093b5c04445ad4cc31c3f91de1a24dd33ffca",
+          "head": "bank-icon-maintenance/task-2ac0b1e5071a-15330",
+          "headCommit": "5d940797cf523217c50670ce41f4739435708d1a",
+          "number": 169,
+          "observedAt": "2026-10-29T07:35:58.753921Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Райффайзен Банк Аваль (Company.id 15330)",
+          "url": "https://github.com/zenmoney/banks/pull/169"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "0bd7663bf1e70a6278e20eb655a093b5c04445ad4cc31c3f91de1a24dd33ffca",
+        "closedAt": "2026-11-05T12:16:22Z",
+        "head": "bank-icon-maintenance/task-2ac0b1e5071a-15330",
+        "headCommit": "5d940797cf523217c50670ce41f4739435708d1a",
+        "mergeCommit": null,
+        "mergedAt": null,
+        "number": 169,
+        "state": "closed",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Райффайзен Банк Аваль (Company.id 15330)",
+        "url": "https://github.com/zenmoney/banks/pull/169"
+      },
+      "outcomeSync": {
+        "currentVerification": "not-renewed",
+        "observedAt": "2026-12-04T13:41:20.665134Z",
+        "proof": null,
+        "provider": {
+          "base": "main",
+          "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+          "bodySha256": "0bd7663bf1e70a6278e20eb655a093b5c04445ad4cc31c3f91de1a24dd33ffca",
+          "closedAt": "2026-11-05T12:16:22Z",
+          "head": "bank-icon-maintenance/task-2ac0b1e5071a-15330",
+          "headCommit": "5d940797cf523217c50670ce41f4739435708d1a",
+          "mergeCommit": null,
+          "mergedAt": null,
+          "number": 169,
+          "state": "closed",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Райффайзен Банк Аваль (Company.id 15330)",
+          "url": "https://github.com/zenmoney/banks/pull/169"
+        },
+        "schemaVersion": 1,
+        "sourceStateCommit": "c746dcc489629f34728b30a1f84ab15774665f76"
+      },
       "reason": "The official Ukrainian bank's current MyRaif app graphic presents the crossed-horse-head mark without the black enclosing square present in the accepted icon. Its official vector is a suitable standalone mark; the different frame and emblem geometry justify a source-supported update, not merely reserialization. The exact attribution and current use of the old square-outline icon remain unconfirmed.",
+      "rejectionReason": {
+        "action": "keep-current",
+        "candidateIconHash": "e780768630be4d9a956db147df02e9952322a5f172fd353ea2a77e1e04554fa2",
+        "category": "not-now",
+        "comment": {
+          "author": "b3er",
+          "body": " Closing in favor of https://github.com/zenmoney/banks/pull/192",
+          "createdAt": "2026-11-05T12:16:22Z",
+          "kind": "comment",
+          "updatedAt": "2026-11-05T12:16:22Z",
+          "url": "https://github.com/zenmoney/banks/pull/169#issuecomment-6657755421"
+        },
+        "explanation": "Closing in favor of https://github.com/zenmoney/banks/pull/192",
+        "mr": {
+          "number": 169,
+          "url": "https://github.com/zenmoney/banks/pull/169"
+        },
+        "rationale": "Предпочтённый PR 192 уже слит в main и включён в замороженный base; он изменил иконку именно записи 15330. Сохранить принятое решение, новый поиск не выполнялся.",
+        "requirements": [
+          {
+            "quote": "Closing in favor of https://github.com/zenmoney/banks/pull/192",
+            "url": "https://github.com/zenmoney/banks/pull/169#issuecomment-6657755421"
+          }
+        ]
+      },
       "reviewPackage": {
         "path": "evidence/15330/candidate-74a3e55167875d30afd584c86d373c3809a429766789e332f1ba0434552dcfa2.json",
         "sha256": "74a3e55167875d30afd584c86d373c3809a429766789e332f1ba0434552dcfa2"
@@ -112,7 +189,7 @@
           "url": "https://raiffeisen.ua/"
         }
       ],
-      "status": "open",
+      "status": "rejected",
       "taskKey": "2ac0b1e5071a9b77169876f86488244ddde72268152a3877ade039ad91814ed2",
       "verification": {
         "checkedAt": "2026-10-29T07:34:10.709555Z",
@@ -149,6 +226,64 @@
       "review": null,
       "sourceMR": null,
       "task": "update-existing"
+    },
+    {
+      "key": "eb5f143acb23c09daf446d699b7695e1e45f472aa1b9622bb154f927085183a9",
+      "outcome": "keep-current",
+      "processedAt": "2026-12-04T13:43:27.724837Z",
+      "reason": "Предпочтённый PR 192 уже слит в main и включён в замороженный base; он изменил иконку именно записи 15330. Сохранить принятое решение, новый поиск не выполнялся.",
+      "review": {
+        "action": "keep-current",
+        "assessedAt": "2026-12-04T13:43:27.724837Z",
+        "key": "eb5f143acb23c09daf446d699b7695e1e45f472aa1b9622bb154f927085183a9",
+        "rationale": "Предпочтённый PR 192 уже слит в main и включён в замороженный base; он изменил иконку именно записи 15330. Сохранить принятое решение, новый поиск не выполнялся.",
+        "requirements": [
+          {
+            "quote": "Closing in favor of https://github.com/zenmoney/banks/pull/192",
+            "url": "https://github.com/zenmoney/banks/pull/169#issuecomment-6657755421"
+          }
+        ],
+        "selectedUrl": null,
+        "sources": [
+          {
+            "attachments": [],
+            "author": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "body": " Closing in favor of https://github.com/zenmoney/banks/pull/192",
+            "bodySha256": "6583bb08fad5de50013092ba7933d703348179d29624826dde1bd9708b32de87",
+            "createdAt": "2026-11-05T12:16:22Z",
+            "editor": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "kind": "comment",
+            "lastEditedAt": null,
+            "nodeId": "IC_kwDOU2-MbM8AAAABjNVJHQ",
+            "text": "Closing in favor of https://github.com/zenmoney/banks/pull/192",
+            "textSha256": "ba3aa5539aad1d8ea621297f6c41fa16df3c25004ecd7471ac36fdbaa2f9d263",
+            "trust": {
+              "login": "b3er",
+              "permission": "write"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/169#issuecomment-6657755421"
+          }
+        ]
+      },
+      "sourceMR": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "0bd7663bf1e70a6278e20eb655a093b5c04445ad4cc31c3f91de1a24dd33ffca",
+        "head": "bank-icon-maintenance/task-2ac0b1e5071a-15330",
+        "headCommit": "5d940797cf523217c50670ce41f4739435708d1a",
+        "number": 169,
+        "state": "closed",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Райффайзен Банк Аваль (Company.id 15330)",
+        "url": "https://github.com/zenmoney/banks/pull/169"
+      },
+      "task": "rework-rejected"
     }
   ]
 }
