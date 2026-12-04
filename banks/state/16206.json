@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "ad3aa1f921ef72ddbe88f7d43fe732c4a9456972",
+      "acceptedIconHash": "709bd90bafff37c2e904ba9f77dd4507b8d9e18bf311f1de7caf4db379beeab3",
       "agentAssessment": {
         "path": "evidence/16206/assessed-9467874c23a061430b3c3b67157f2d620ecbd30c7fde043ffb22a39b0c96164a.json",
         "sha256": "9467874c23a061430b3c3b67157f2d620ecbd30c7fde043ffb22a39b0c96164a"
@@ -50,15 +52,54 @@
       "candidateIconHash": "709bd90bafff37c2e904ba9f77dd4507b8d9e18bf311f1de7caf4db379beeab3",
       "checkedAt": "2026-11-24T21:01:04.173002Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "ad3aa1f921ef72ddbe88f7d43fe732c4a9456972",
+        "mergeCommit": "068259257da247ccd28fb6b4a4794a1546714d55",
+        "mergedAt": "2026-12-04T13:23:40Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "85ae31ffd2bf2a721bc9af2e0adc049199f3a0d2d626bb108f0c69ea240c867b",
+        "closedAt": "2026-12-04T13:23:40Z",
         "head": "bank-icon-maintenance/task-c5d3dbb9ac22-16206",
         "headCommit": "ad3aa1f921ef72ddbe88f7d43fe732c4a9456972",
+        "mergeCommit": "068259257da247ccd28fb6b4a4794a1546714d55",
+        "mergedAt": "2026-12-04T13:23:40Z",
         "number": 220,
-        "observedAt": "2026-11-24T21:07:04.514888Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:23:40Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Moldcell Money (Company.id 16206)",
+        "url": "https://github.com/zenmoney/banks/pull/220"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "85ae31ffd2bf2a721bc9af2e0adc049199f3a0d2d626bb108f0c69ea240c867b",
+          "head": "bank-icon-maintenance/task-c5d3dbb9ac22-16206",
+          "headCommit": "ad3aa1f921ef72ddbe88f7d43fe732c4a9456972",
+          "number": 220,
+          "observedAt": "2026-11-24T21:07:04.514888Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Moldcell Money (Company.id 16206)",
+          "url": "https://github.com/zenmoney/banks/pull/220"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "85ae31ffd2bf2a721bc9af2e0adc049199f3a0d2d626bb108f0c69ea240c867b",
+        "closedAt": "2026-12-04T13:23:40Z",
+        "head": "bank-icon-maintenance/task-c5d3dbb9ac22-16206",
+        "headCommit": "ad3aa1f921ef72ddbe88f7d43fe732c4a9456972",
+        "mergeCommit": "068259257da247ccd28fb6b4a4794a1546714d55",
+        "mergedAt": "2026-12-04T13:23:40Z",
+        "number": 220,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Moldcell Money (Company.id 16206)",
         "url": "https://github.com/zenmoney/banks/pull/220"
@@ -105,7 +146,7 @@
           "url": "https://moldcell.md/sites/moldcell/themes/custom/moldcell/money/assets/main.css?cc40"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "c5d3dbb9ac222811d5406d652862c40caba55d5c790ddba30bebc4bf9960e6ce",
       "verification": {
         "checkedAt": "2026-11-24T21:03:03.269191Z",
