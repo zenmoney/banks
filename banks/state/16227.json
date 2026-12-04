@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "b6a2a9e147a90f864d00c9e94f8ff09e14071ce4",
+      "acceptedIconHash": "60a6bc07296a5871fefd34d544453ac8ba5d8a909e2149cfd4b63838e974a1f7",
       "agentAssessment": {
         "path": "evidence/16227/assessed-1afc829511509e04da8159d1c0ab3606d24daf7d24bca5d72c59ce0a39ad2778.json",
         "sha256": "1afc829511509e04da8159d1c0ab3606d24daf7d24bca5d72c59ce0a39ad2778"
@@ -51,15 +53,54 @@
       "candidateIconHash": "60a6bc07296a5871fefd34d544453ac8ba5d8a909e2149cfd4b63838e974a1f7",
       "checkedAt": "2026-11-24T19:37:14.715711Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "b6a2a9e147a90f864d00c9e94f8ff09e14071ce4",
+        "mergeCommit": "5a5a5199f2bdd82ecc6c586a5e8ecc46f59ba27d",
+        "mergedAt": "2026-12-04T13:30:40Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "4bb91454de3459dc4fef466aa365ed29606a52abfd75f5031cc1d570fdf042a2",
+        "closedAt": "2026-12-04T13:30:40Z",
         "head": "bank-icon-maintenance/16227",
         "headCommit": "b6a2a9e147a90f864d00c9e94f8ff09e14071ce4",
+        "mergeCommit": "5a5a5199f2bdd82ecc6c586a5e8ecc46f59ba27d",
+        "mergedAt": "2026-12-04T13:30:40Z",
         "number": 214,
-        "observedAt": "2026-11-24T19:48:39.037347Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:30:40Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Revolut (Company.id 16227)",
+        "url": "https://github.com/zenmoney/banks/pull/214"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "4bb91454de3459dc4fef466aa365ed29606a52abfd75f5031cc1d570fdf042a2",
+          "head": "bank-icon-maintenance/16227",
+          "headCommit": "b6a2a9e147a90f864d00c9e94f8ff09e14071ce4",
+          "number": 214,
+          "observedAt": "2026-11-24T19:48:39.037347Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Revolut (Company.id 16227)",
+          "url": "https://github.com/zenmoney/banks/pull/214"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "4bb91454de3459dc4fef466aa365ed29606a52abfd75f5031cc1d570fdf042a2",
+        "closedAt": "2026-12-04T13:30:40Z",
+        "head": "bank-icon-maintenance/16227",
+        "headCommit": "b6a2a9e147a90f864d00c9e94f8ff09e14071ce4",
+        "mergeCommit": "5a5a5199f2bdd82ecc6c586a5e8ecc46f59ba27d",
+        "mergedAt": "2026-12-04T13:30:40Z",
+        "number": 214,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Revolut (Company.id 16227)",
         "url": "https://github.com/zenmoney/banks/pull/214"
@@ -98,7 +139,7 @@
           "url": "https://itunes.apple.com/lookup?id=932493382&country=mx"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "a065efafb2ccc7124a11cec43ee6504f5d7ac5768a50587f08cfa9c0e7e29fd2",
       "verification": {
         "checkedAt": "2026-11-24T19:42:43.634168Z",
