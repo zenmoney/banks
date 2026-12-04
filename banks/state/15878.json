@@ -1,6 +1,6 @@
 {
-  "lastAttemptAt": "2026-10-04T11:43:20.414942Z",
-  "lastAttemptResult": "candidate",
+  "lastAttemptAt": "2026-12-04T13:50:13.860561Z",
+  "lastAttemptResult": "unconfirmed",
   "proposals": [
     {
       "agentAssessment": {
@@ -363,5 +363,95 @@
       "supersedes": []
     }
   ],
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "9449d59049d403495e5be788d43ff4c942ae208714cbbdf9f4177817a56e986d",
+      "outcome": "unconfirmed",
+      "processedAt": "2026-12-04T13:50:13.860561Z",
+      "reason": "The selected SVG resembles the current Caixadirecta app image, but its original-vector provenance is not established. A Commons SVG differs visibly and its provenance is also unclear. The official bank website returned HTTP 403. No candidate or exact light/dark catalog render was prepared; the current icon was not verified.",
+      "review": {
+        "action": "repair",
+        "assessedAt": "2026-12-04T13:43:56.192955Z",
+        "key": "9449d59049d403495e5be788d43ff4c942ae208714cbbdf9f4177817a56e986d",
+        "rationale": "Найти подтверждённый исходный вектор выбранного варианта и проверить читаемость на обеих темах; отличие от образца само по себе не основание отклонения.",
+        "requirements": [
+          {
+            "quote": "Поменять на этот\r\n<img width=\"54\" height=\"54\" alt=\"Caixa Geral De Depositos, 15878\" src=\"https://github.com/user-attachments/assets/1dcae59a-8679-47bf-86e1-cfb20fb1f4a4\" />",
+            "url": "https://github.com/zenmoney/banks/pull/147"
+          },
+          {
+            "quote": "**Вердикт: доработать перед заменой.**\n\nВ коммите `f0e429b` узнаваемый знак CGD, но прозрачный синий вариант теряет контраст на тёмном фоне. Происхождение предложенного SVG не указано, поэтому соответствие исходному вектору пока не подтверждено.\n\nЗнак в коммите отличается от приложенного изображения (белый знак на синем поле без цветных акцентов); это отличие само по себе не основание для отклонения. Нужны подтверждённый исходный вектор и читаемое отображение на светлом и тёмном фоне.",
+            "url": "https://github.com/zenmoney/banks/pull/147#issuecomment-7014018059"
+          }
+        ],
+        "selectedUrl": "https://github.com/user-attachments/assets/1dcae59a-8679-47bf-86e1-cfb20fb1f4a4",
+        "sources": [
+          {
+            "attachments": [
+              "https://github.com/user-attachments/assets/1dcae59a-8679-47bf-86e1-cfb20fb1f4a4"
+            ],
+            "author": {
+              "__typename": "User",
+              "login": "VictoryKod"
+            },
+            "body": "Поменять на этот\r\n<img width=\"54\" height=\"54\" alt=\"Caixa Geral De Depositos, 15878\" src=\"https://github.com/user-attachments/assets/1dcae59a-8679-47bf-86e1-cfb20fb1f4a4\" />\r\n\r\n",
+            "bodySha256": "e2e9a04b1ebb481de8cc9b038dfc4784d04a55aa9661a4acff8260d5686df22d",
+            "createdAt": "2026-10-16T08:28:08Z",
+            "editor": {
+              "__typename": "User",
+              "login": "VictoryKod"
+            },
+            "kind": "body",
+            "lastEditedAt": "2026-10-16T08:28:37Z",
+            "nodeId": "PR_kwDOU2-MbM8AAAABIzSZ9g",
+            "text": "Поменять на этот\r\n<img width=\"54\" height=\"54\" alt=\"Caixa Geral De Depositos, 15878\" src=\"https://github.com/user-attachments/assets/1dcae59a-8679-47bf-86e1-cfb20fb1f4a4\" />",
+            "textSha256": "84ab5afc67471cca192a71132a10f8ce2a89b5a4a35ff4732c556086065bf406",
+            "trust": {
+              "login": "VictoryKod",
+              "permission": "write"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/147"
+          },
+          {
+            "attachments": [],
+            "author": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "body": "**Вердикт: доработать перед заменой.**\n\nВ коммите `f0e429b` узнаваемый знак CGD, но прозрачный синий вариант теряет контраст на тёмном фоне. Происхождение предложенного SVG не указано, поэтому соответствие исходному вектору пока не подтверждено.\n\nЗнак в коммите отличается от приложенного изображения (белый знак на синем поле без цветных акцентов); это отличие само по себе не основание для отклонения. Нужны подтверждённый исходный вектор и читаемое отображение на светлом и тёмном фоне.",
+            "bodySha256": "774256006bc8dd5cf664018db591a274024a6ff0cd9fec034dc99ccf49e82423",
+            "createdAt": "2026-11-19T15:43:08Z",
+            "editor": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "kind": "comment",
+            "lastEditedAt": null,
+            "nodeId": "IC_kwDOU2-MbM8AAAABohFsCw",
+            "text": "**Вердикт: доработать перед заменой.**\n\nВ коммите `f0e429b` узнаваемый знак CGD, но прозрачный синий вариант теряет контраст на тёмном фоне. Происхождение предложенного SVG не указано, поэтому соответствие исходному вектору пока не подтверждено.\n\nЗнак в коммите отличается от приложенного изображения (белый знак на синем поле без цветных акцентов); это отличие само по себе не основание для отклонения. Нужны подтверждённый исходный вектор и читаемое отображение на светлом и тёмном фоне.",
+            "textSha256": "774256006bc8dd5cf664018db591a274024a6ff0cd9fec034dc99ccf49e82423",
+            "trust": {
+              "login": "b3er",
+              "permission": "write"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/147#issuecomment-7014018059"
+          }
+        ]
+      },
+      "sourceMR": {
+        "base": "main",
+        "baseCommit": "bdf044fea570e6d9b4e543da9db069ad9dd11ae4",
+        "bodySha256": "e2e9a04b1ebb481de8cc9b038dfc4784d04a55aa9661a4acff8260d5686df22d",
+        "head": "bank-icon-maintenance/cgd-15878",
+        "headCommit": "f0e429bdfa828ab279fa08c71d75220b242054c9",
+        "number": 147,
+        "state": "closed",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Caixa Geral De Depositos (Company.id 15878)",
+        "url": "https://github.com/zenmoney/banks/pull/147"
+      },
+      "task": "rework-rejected"
+    }
+  ]
 }
