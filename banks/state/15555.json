@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "212dfb2ba07320d7b24f3ec54eef32c12ffefc6e",
+      "acceptedIconHash": "d98ecabf13be6ce9ba0c1219fbcb55fcc748f0582e749c8704c018a1942342c8",
       "agentAssessment": {
         "path": "evidence/15555/assessed-fe19c307f35910ad19a7c49b9dde1b7f91b8d06cce76008fee46636cc6661844.json",
         "sha256": "fe19c307f35910ad19a7c49b9dde1b7f91b8d06cce76008fee46636cc6661844"
@@ -54,15 +56,54 @@
       "candidateIconHash": "d98ecabf13be6ce9ba0c1219fbcb55fcc748f0582e749c8704c018a1942342c8",
       "checkedAt": "2026-10-29T08:02:04.105743Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "212dfb2ba07320d7b24f3ec54eef32c12ffefc6e",
+        "mergeCommit": "0025bae24cd5167afce962e806c43ec3ec29ac40",
+        "mergedAt": "2026-12-04T14:27:36Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
         "bodySha256": "12be606ee5832a88ddb3c607719d360d03270dc683bbb2cc518eeed4b48dfd2a",
+        "closedAt": "2026-12-04T14:27:36Z",
         "head": "bank-icon-maintenance/15555",
         "headCommit": "212dfb2ba07320d7b24f3ec54eef32c12ffefc6e",
+        "mergeCommit": "0025bae24cd5167afce962e806c43ec3ec29ac40",
+        "mergedAt": "2026-12-04T14:27:36Z",
         "number": 173,
-        "observedAt": "2026-10-29T08:09:55.824565Z",
-        "state": "open",
+        "observedAt": "2026-12-04T14:27:36Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Standard Chartered (Company.id 15555)",
+        "url": "https://github.com/zenmoney/banks/pull/173"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+          "bodySha256": "12be606ee5832a88ddb3c607719d360d03270dc683bbb2cc518eeed4b48dfd2a",
+          "head": "bank-icon-maintenance/15555",
+          "headCommit": "212dfb2ba07320d7b24f3ec54eef32c12ffefc6e",
+          "number": 173,
+          "observedAt": "2026-10-29T08:09:55.824565Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Standard Chartered (Company.id 15555)",
+          "url": "https://github.com/zenmoney/banks/pull/173"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "12be606ee5832a88ddb3c607719d360d03270dc683bbb2cc518eeed4b48dfd2a",
+        "closedAt": "2026-12-04T14:27:36Z",
+        "head": "bank-icon-maintenance/15555",
+        "headCommit": "212dfb2ba07320d7b24f3ec54eef32c12ffefc6e",
+        "mergeCommit": "0025bae24cd5167afce962e806c43ec3ec29ac40",
+        "mergedAt": "2026-12-04T14:27:36Z",
+        "number": 173,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Standard Chartered (Company.id 15555)",
         "url": "https://github.com/zenmoney/banks/pull/173"
@@ -105,7 +146,7 @@
           "url": "https://www.sc.com/ae/"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "05cb9288daa1cae67072d7c7ef672665d535a888a986309d382c836373186236",
       "verification": {
         "checkedAt": "2026-10-29T08:07:31.990352Z",
