@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "37c0f3fbf11ee25989ed801b2a7c6a47011b0fd0",
+      "acceptedIconHash": "014588be9c826458056914ad0eebe5def9a18487c46bd59b77bfde0628266d00",
       "agentAssessment": {
         "path": "evidence/16077/assessed-330e749494fa32e4ad305eb00e6bc8b036bf0df10492c10cd0d9e904c1bbbdf0.json",
         "sha256": "330e749494fa32e4ad305eb00e6bc8b036bf0df10492c10cd0d9e904c1bbbdf0"
@@ -53,15 +55,54 @@
       "candidateIconHash": "014588be9c826458056914ad0eebe5def9a18487c46bd59b77bfde0628266d00",
       "checkedAt": "2026-10-29T15:18:20.180606Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "37c0f3fbf11ee25989ed801b2a7c6a47011b0fd0",
+        "mergeCommit": "e79abf3c50e4262ccd6f638df9fc1ac704b31785",
+        "mergedAt": "2026-12-04T14:24:30Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "111867d18d238ce2c10493dd8addee18ea400e3f",
         "bodySha256": "9c910690bf92150f0b65726c064892e8766601ffab746912ded7b5c97c17ee5f",
+        "closedAt": "2026-12-04T14:24:30Z",
         "head": "bank-icon-maintenance/task-2e5bff2f24b6-16077",
         "headCommit": "37c0f3fbf11ee25989ed801b2a7c6a47011b0fd0",
+        "mergeCommit": "e79abf3c50e4262ccd6f638df9fc1ac704b31785",
+        "mergedAt": "2026-12-04T14:24:30Z",
         "number": 189,
-        "observedAt": "2026-10-29T15:25:11.626295Z",
-        "state": "open",
+        "observedAt": "2026-12-04T14:24:30Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: D360 Bank (Company.id 16077)",
+        "url": "https://github.com/zenmoney/banks/pull/189"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "111867d18d238ce2c10493dd8addee18ea400e3f",
+          "bodySha256": "9c910690bf92150f0b65726c064892e8766601ffab746912ded7b5c97c17ee5f",
+          "head": "bank-icon-maintenance/task-2e5bff2f24b6-16077",
+          "headCommit": "37c0f3fbf11ee25989ed801b2a7c6a47011b0fd0",
+          "number": 189,
+          "observedAt": "2026-10-29T15:25:11.626295Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: D360 Bank (Company.id 16077)",
+          "url": "https://github.com/zenmoney/banks/pull/189"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "111867d18d238ce2c10493dd8addee18ea400e3f",
+        "bodySha256": "9c910690bf92150f0b65726c064892e8766601ffab746912ded7b5c97c17ee5f",
+        "closedAt": "2026-12-04T14:24:30Z",
+        "head": "bank-icon-maintenance/task-2e5bff2f24b6-16077",
+        "headCommit": "37c0f3fbf11ee25989ed801b2a7c6a47011b0fd0",
+        "mergeCommit": "e79abf3c50e4262ccd6f638df9fc1ac704b31785",
+        "mergedAt": "2026-12-04T14:24:30Z",
+        "number": 189,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: D360 Bank (Company.id 16077)",
         "url": "https://github.com/zenmoney/banks/pull/189"
@@ -120,7 +161,7 @@
           "url": "https://wasmenia.com/en/logos/d360-bank-3"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "2e5bff2f24b69a32db29d5b5aecb2c8e4d5cb78e0d55e5c959127707c054905c",
       "verification": {
         "checkedAt": "2026-10-29T15:21:42.075952Z",
