@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "73c8524c2e8be08d318e8a6f6b878842eda880e1",
+      "acceptedIconHash": "469d0c35b5eaf2729f88254d70164972702af5dab339d1e766f7d85dddb66cb5",
       "agentAssessment": {
         "path": "evidence/16216/assessed-599ab1505d1ed9ef0c5ecbef0e73dec35de4202ce825cad88bbfe2758fc54abe.json",
         "sha256": "599ab1505d1ed9ef0c5ecbef0e73dec35de4202ce825cad88bbfe2758fc54abe"
@@ -52,15 +54,54 @@
       "candidateIconHash": "469d0c35b5eaf2729f88254d70164972702af5dab339d1e766f7d85dddb66cb5",
       "checkedAt": "2026-11-24T20:22:04.057256Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "73c8524c2e8be08d318e8a6f6b878842eda880e1",
+        "mergeCommit": "51fecf80368e6047e0ad78b3c170225e67108368",
+        "mergedAt": "2026-12-04T13:27:34Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "bbdd1512bee6f900716e1a1938b042a80d4a3c774156078fece482e806c4e6eb",
+        "closedAt": "2026-12-04T13:27:35Z",
         "head": "bank-icon-maintenance/16216",
         "headCommit": "73c8524c2e8be08d318e8a6f6b878842eda880e1",
+        "mergeCommit": "51fecf80368e6047e0ad78b3c170225e67108368",
+        "mergedAt": "2026-12-04T13:27:34Z",
         "number": 217,
-        "observedAt": "2026-11-24T20:30:03.822834Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:27:34Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Nubank (Company.id 16216)",
+        "url": "https://github.com/zenmoney/banks/pull/217"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "bbdd1512bee6f900716e1a1938b042a80d4a3c774156078fece482e806c4e6eb",
+          "head": "bank-icon-maintenance/16216",
+          "headCommit": "73c8524c2e8be08d318e8a6f6b878842eda880e1",
+          "number": 217,
+          "observedAt": "2026-11-24T20:30:03.822834Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Nubank (Company.id 16216)",
+          "url": "https://github.com/zenmoney/banks/pull/217"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "bbdd1512bee6f900716e1a1938b042a80d4a3c774156078fece482e806c4e6eb",
+        "closedAt": "2026-12-04T13:27:35Z",
+        "head": "bank-icon-maintenance/16216",
+        "headCommit": "73c8524c2e8be08d318e8a6f6b878842eda880e1",
+        "mergeCommit": "51fecf80368e6047e0ad78b3c170225e67108368",
+        "mergedAt": "2026-12-04T13:27:34Z",
+        "number": 217,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Nubank (Company.id 16216)",
         "url": "https://github.com/zenmoney/banks/pull/217"
@@ -103,7 +144,7 @@
           "url": "https://blog.nu.com.mx/nubank/tarjeta-de-credito-nu-banco/"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "8c0905287213f832060979bf5a0f03062ddec4e3510cc61e45bad6aa419f0079",
       "verification": {
         "checkedAt": "2026-11-24T20:27:28.124429Z",
