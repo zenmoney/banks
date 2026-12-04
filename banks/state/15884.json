@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2026-10-29T15:08:38.687646Z",
+  "lastAttemptAt": "2026-12-04T14:16:05.742107Z",
   "lastAttemptResult": "unconfirmed",
   "proposals": [
     {
@@ -58,7 +58,7 @@
         "head": "bank-icon-maintenance/15884",
         "headCommit": "2dca1ada9e9a592af97f4da2f127f5bd26112dc2",
         "number": 185,
-        "observedAt": "2026-10-29T15:00:25.801170Z",
+        "observedAt": "2026-12-04T14:00:48.287985Z",
         "state": "closed",
         "target": "zenmoney/banks",
         "title": "Bank icon: Santander (Company.id 15884)",
@@ -134,7 +134,7 @@
           "number": 185,
           "url": "https://github.com/zenmoney/banks/pull/185"
         },
-        "rationale": "The reviewer says the proposed circular backing is unnecessary. Investigate an applicable original-vector presentation without the circle and whether a supported change to the existing transparent flame is warranted; the comment does not select a color or approve a replacement.",
+        "rationale": "The reviewer objects to the proposed circular backing. Investigate an applicable original-vector presentation without the circle and whether a supported change to the existing transparent flame is warranted; the comment does not select a color or approve a replacement.",
         "requirements": [
           {
             "quote": "no need to place logo in circle here",
@@ -206,6 +206,133 @@
       }
     }
   ],
+  "retiredLocalCandidates": [
+    {
+      "completion": {
+        "evidence": [
+          {
+            "path": "evidence/15884/admission-input-15a1a099c62b46d09b142867a5f3f10f/admission.json",
+            "sha256": "9d19b6c6b9956e6f998ad1e06e927f545a032e99532117f81a33af57f16dc360"
+          }
+        ],
+        "finishedAt": "2026-12-04T14:16:05.742107Z",
+        "outcome": "unconfirmed",
+        "reason": "The transparent official group flame passes desktop visual checks, but current applicability to Santander Brazil is not established: the Brazilian asset directory is undated and current Brazilian pages returned 403. Admission blocked applicability; no icon was published.",
+        "stage": "admission"
+      },
+      "proposal": {
+        "agentAssessment": {
+          "path": "evidence/15884/assessed-ddedf115a5710ce4bf1c13a69c05deb9fa9b51ac16e122213d81624770503ad2.json",
+          "sha256": "ddedf115a5710ce4bf1c13a69c05deb9fa9b51ac16e122213d81624770503ad2"
+        },
+        "agentVisualAssessment": "suitable",
+        "assessment": {
+          "currency": {
+            "basis": "The official Santander Group page currently uses the same transparent symbol; the Brazilian hosted asset corroborates the design for this bank, though its publication date is not established.",
+            "finding": "confirmed"
+          },
+          "identity": {
+            "basis": "Santander Brazil hosts the corresponding flame and the participant directory identifies Banco Santander Brasil.",
+            "finding": "confirmed"
+          },
+          "independenceRationale": "Group and Brazilian bank sources support the matching design; a third-party participant directory independently identifies the Brazilian institution, though the group and subsidiary are related.",
+          "uncertainties": [
+            "The Brazilian participant directory publication date was not established; exact path equivalence between Brazilian and group artwork has not been established."
+          ],
+          "variant": {
+            "basis": "The selected official transparent red standalone symbol visually matches the Brazilian hosted symbol and avoids circular backing.",
+            "finding": "confirmed"
+          }
+        },
+        "baseIconHash": "3b09a659cc0309bbf6e57e52e3066390526d7cbd65568f2feb8abe7ad88a6430",
+        "candidate": {
+          "detailsJudgement": "Original and final retain the full red flame, oval base and transparent negative spaces; no backing or clipping observed on either theme.",
+          "faithful": true,
+          "iconHash": "963f2925fbf46074aa1c8cfbea5f17de10bd19f4749e15a3a7ccac5bfb2b3598",
+          "path": "evidence/15884/candidate-963f2925fbf46074aa1c8cfbea5f17de10bd19f4749e15a3a7ccac5bfb2b3598.svg",
+          "proportionsJudgement": "The original path is uniformly reframed to use the square cell, preserving its shape. The exported mark is comparable in size to the base and recognizable on both themes.",
+          "rationale": "Correct the accepted icon red to the source-supported Santander #EC0000 using a genuine transparent symbol without the rejected circle.",
+          "role": "Standalone bank flame symbol",
+          "sha256": "963f2925fbf46074aa1c8cfbea5f17de10bd19f4749e15a3a7ccac5bfb2b3598",
+          "sourceAssetUrl": "https://www.santander.com/content/dam/santander-com/images/logo/recursos-back-up/logo_red_mobile_part1.svg",
+          "sourceUrl": "https://www.santander.com/en/press-room/media-resources",
+          "transforms": [
+            "Reframe the original transparent symbol uniformly in a square viewBox, preserving complete path geometry and transparency.",
+            "SVGO 4.1.0 optimized a separate copy from 1742 to 800 bytes; independent light and dark comparisons show no visible loss."
+          ],
+          "variant": "Transparent red standalone flame with no circular backing",
+          "visibleDiff": true,
+          "visibleDiffExplanation": "The flame stays transparent and similarly sized while red changes from #EA1D25 to source #EC0000; contours also differ slightly."
+        },
+        "candidateIconHash": "963f2925fbf46074aa1c8cfbea5f17de10bd19f4749e15a3a7ccac5bfb2b3598",
+        "checkedAt": "2026-12-04T14:09:36.856085Z",
+        "humanReview": "pending",
+        "reason": "A currently used official transparent red flame avoids the rejected circular backing; its #EC0000 color differs from the accepted #EA1D25 icon. The Brazilian bank-hosted flame corroborates the design. Exact final visual and platform checks remain required.",
+        "reviewPackage": {
+          "path": "evidence/15884/candidate-c0de7ead4cde25940e0c5283604aeab73670bee271a92c6da54804799eed7d9e.json",
+          "sha256": "c0de7ead4cde25940e0c5283604aeab73670bee271a92c6da54804799eed7d9e"
+        },
+        "sourceCandidate": {
+          "iconHash": "64d50b5a92d727ba42d4c2cbf6a9695cd9c489f6f906316a50a064ebf08846a9",
+          "path": "evidence/15884/research-d1faf4533ded462587fa7e7687317bd0/fetch-9d70c506d1c143929bd798cb961d0367/attempt-1/body.bin",
+          "rationale": "Official transparent red standalone flame avoids the rejected circular field and provides the brand red rather than the baseline red.",
+          "retrieval": {
+            "path": "evidence/15884/research-d1faf4533ded462587fa7e7687317bd0/fetch-9d70c506d1c143929bd798cb961d0367/receipt.json",
+            "sha256": "288a01f4c055007ae35abc3cdb0e4d8140fdd6c8431deac45fc0f190c03f58a4"
+          },
+          "sourceAssetUrl": "https://www.santander.com/content/dam/santander-com/images/logo/recursos-back-up/logo_red_mobile_part1.svg",
+          "sourceMaterial": {
+            "path": "evidence/15884/source-material-2f347869fea74b98a994032e35b6a4aa/material.json",
+            "sha256": "75d2e9dadd0f7bbeca74cd6af6d1a6275afec53565e4994b823927e1cf5396e6"
+          },
+          "sourceUrl": "https://www.santander.com/en/press-room/media-resources"
+        },
+        "sources": [
+          {
+            "assetUrl": "https://www.santander.com/content/dam/santander-com/images/logo/recursos-back-up/logo_red_mobile_part1.svg",
+            "checkedAt": "2026-12-04T14:09:27Z",
+            "independenceGroup": "Santander Group",
+            "kind": "official",
+            "observation": "The live Santander Group media-resources page uses this transparent standalone flame SVG in its mobile header with alt Banco Santander. The SVG is a single red #EC0000 path without a backing.",
+            "url": "https://www.santander.com/en/press-room/media-resources"
+          },
+          {
+            "assetUrl": "https://cms.santander.com.br/sites/WPS/imagem/santander_chama/23-10-31_194829_P_santander_chama.svg",
+            "checkedAt": "2026-12-04T14:09:27Z",
+            "independenceGroup": "Santander Brazil",
+            "kind": "official",
+            "observation": "Santander Brazil hosts an original red flame vector on a white square. Independent source renders show matching overall flame, oval base and negative spaces to the group transparent symbol; the field is not carried into the selected independently published transparent vector.",
+            "url": "https://cms.santander.com.br/sites/WPS/imagem/santander_chama/23-10-31_194829_P_santander_chama.svg"
+          },
+          {
+            "assetUrl": null,
+            "checkedAt": "2026-12-04T14:09:27Z",
+            "independenceGroup": "Open Finance participant directory",
+            "kind": "third-party",
+            "observation": "Open Finance participant directory identifies the Brazilian asset for Banco Santander Brasil and lists it as active; the directory date was not established.",
+            "url": "https://www.sdk.falecidosnobrasil.org.br/sdk-php-apis-efi/examples/open-finance/participants/ofListParticipants.php"
+          }
+        ],
+        "status": "pending",
+        "supersedesMR": "https://github.com/zenmoney/banks/pull/185",
+        "taskKey": "027ed5ac76ad2ebd4fecd32fbd5b72fdb3d966b0a63a1d4d742291e269729aa7",
+        "taskResponse": [
+          {
+            "quote": "no need to place logo in circle here",
+            "resolution": "The replacement uses a directly published transparent Santander flame and adds no circle or other backing.",
+            "url": "https://github.com/zenmoney/banks/pull/185#issuecomment-6499680550"
+          }
+        ],
+        "verification": {
+          "checkedAt": "2026-12-04T14:14:10.045687Z",
+          "compose": "1.12.0",
+          "converter": "com.android.tools:sdk-common:32.4.0",
+          "sourceSha256": "963f2925fbf46074aa1c8cfbea5f17de10bd19f4749e15a3a7ccac5bfb2b3598",
+          "xmlSha256": "904a09a5c325ba4656d4307759897fb45e63528eac128460dbb8d5e399c605d1"
+        }
+      }
+    }
+  ],
   "schemaVersion": 1,
   "taskResults": [
     {
@@ -234,15 +361,146 @@
       "task": "update-existing"
     },
     {
+      "completion": {
+        "candidateIconHash": "963f2925fbf46074aa1c8cfbea5f17de10bd19f4749e15a3a7ccac5bfb2b3598",
+        "evidence": [
+          {
+            "path": "evidence/15884/admission-input-15a1a099c62b46d09b142867a5f3f10f/admission.json",
+            "sha256": "9d19b6c6b9956e6f998ad1e06e927f545a032e99532117f81a33af57f16dc360"
+          }
+        ],
+        "finishedAt": "2026-12-04T14:16:05.742107Z",
+        "outcome": "unconfirmed",
+        "reason": "The transparent official group flame passes desktop visual checks, but current applicability to Santander Brazil is not established: the Brazilian asset directory is undated and current Brazilian pages returned 403. Admission blocked applicability; no icon was published.",
+        "stage": "admission"
+      },
+      "history": [
+        {
+          "key": "027ed5ac76ad2ebd4fecd32fbd5b72fdb3d966b0a63a1d4d742291e269729aa7",
+          "outcome": "unconfirmed",
+          "processedAt": "2026-10-29T15:08:38.687646Z",
+          "reason": "The reviewer objected to the proposed circle. A Santander Brazil CMS SVG supplies a red flame on a white field, but the evidence does not establish whether that field is incidental for this exact variant; omitting it is therefore unsupported. A transparent third-party SVG resembles the baseline but its original-vector provenance is not established. No suitable non-circular replacement or verified unchanged result was established.",
+          "review": {
+            "action": "repair",
+            "assessedAt": "2026-10-29T15:01:09.357463Z",
+            "key": "027ed5ac76ad2ebd4fecd32fbd5b72fdb3d966b0a63a1d4d742291e269729aa7",
+            "rationale": "The reviewer says the proposed circular backing is unnecessary. Investigate an applicable original-vector presentation without the circle and whether a supported change to the existing transparent flame is warranted; the comment does not select a color or approve a replacement.",
+            "requirements": [
+              {
+                "quote": "no need to place logo in circle here",
+                "url": "https://github.com/zenmoney/banks/pull/185#issuecomment-6499680550"
+              }
+            ],
+            "selectedUrl": null,
+            "sources": [
+              {
+                "attachments": [],
+                "author": {
+                  "__typename": "User",
+                  "login": "b3er"
+                },
+                "body": "no need to place logo in circle here",
+                "bodySha256": "0145f330d099353915eb4085d3eba7c4336a3b50fe2120bcd05b2cae0af3272e",
+                "createdAt": "2026-10-29T14:38:54Z",
+                "editor": {
+                  "__typename": "User",
+                  "login": "b3er"
+                },
+                "kind": "comment",
+                "lastEditedAt": null,
+                "nodeId": "IC_kwDOU2-MbM8AAAABg2lBJg",
+                "text": "no need to place logo in circle here",
+                "textSha256": "0145f330d099353915eb4085d3eba7c4336a3b50fe2120bcd05b2cae0af3272e",
+                "trust": {
+                  "login": "b3er",
+                  "permission": "write"
+                },
+                "url": "https://github.com/zenmoney/banks/pull/185#issuecomment-6499680550"
+              }
+            ]
+          },
+          "sourceMR": {
+            "base": "main",
+            "baseCommit": "c041c08dfc64aaaa2d2d3f86b3efde3c38cbe50d",
+            "bodySha256": "b0eb00ae3d7ab0019dc976298fc92bc36ee400b7f2fae0ddec58e3d54f7d2e2e",
+            "head": "bank-icon-maintenance/15884",
+            "headCommit": "2dca1ada9e9a592af97f4da2f127f5bd26112dc2",
+            "number": 185,
+            "state": "closed",
+            "target": "zenmoney/banks",
+            "title": "Bank icon: Santander (Company.id 15884)",
+            "url": "https://github.com/zenmoney/banks/pull/185"
+          },
+          "task": "rework-rejected"
+        },
+        {
+          "key": "027ed5ac76ad2ebd4fecd32fbd5b72fdb3d966b0a63a1d4d742291e269729aa7",
+          "outcome": "candidate",
+          "processedAt": "2026-12-04T14:09:36.856085Z",
+          "reason": "A currently used official transparent red flame avoids the rejected circular backing; its #EC0000 color differs from the accepted #EA1D25 icon. The Brazilian bank-hosted flame corroborates the design. Exact final visual and platform checks remain required.",
+          "review": {
+            "action": "repair",
+            "assessedAt": "2026-12-04T14:02:50.288635Z",
+            "key": "027ed5ac76ad2ebd4fecd32fbd5b72fdb3d966b0a63a1d4d742291e269729aa7",
+            "rationale": "The reviewer objects to the proposed circular backing. Investigate an applicable original-vector presentation without the circle and whether a supported change to the existing transparent flame is warranted; the comment does not select a color or approve a replacement.",
+            "requirements": [
+              {
+                "quote": "no need to place logo in circle here",
+                "url": "https://github.com/zenmoney/banks/pull/185#issuecomment-6499680550"
+              }
+            ],
+            "selectedUrl": null,
+            "sources": [
+              {
+                "attachments": [],
+                "author": {
+                  "__typename": "User",
+                  "login": "b3er"
+                },
+                "body": "no need to place logo in circle here",
+                "bodySha256": "0145f330d099353915eb4085d3eba7c4336a3b50fe2120bcd05b2cae0af3272e",
+                "createdAt": "2026-10-29T14:38:54Z",
+                "editor": {
+                  "__typename": "User",
+                  "login": "b3er"
+                },
+                "kind": "comment",
+                "lastEditedAt": null,
+                "nodeId": "IC_kwDOU2-MbM8AAAABg2lBJg",
+                "text": "no need to place logo in circle here",
+                "textSha256": "0145f330d099353915eb4085d3eba7c4336a3b50fe2120bcd05b2cae0af3272e",
+                "trust": {
+                  "login": "b3er",
+                  "permission": "write"
+                },
+                "url": "https://github.com/zenmoney/banks/pull/185#issuecomment-6499680550"
+              }
+            ]
+          },
+          "sourceMR": {
+            "base": "main",
+            "baseCommit": "c041c08dfc64aaaa2d2d3f86b3efde3c38cbe50d",
+            "bodySha256": "b0eb00ae3d7ab0019dc976298fc92bc36ee400b7f2fae0ddec58e3d54f7d2e2e",
+            "head": "bank-icon-maintenance/15884",
+            "headCommit": "2dca1ada9e9a592af97f4da2f127f5bd26112dc2",
+            "number": 185,
+            "state": "closed",
+            "target": "zenmoney/banks",
+            "title": "Bank icon: Santander (Company.id 15884)",
+            "url": "https://github.com/zenmoney/banks/pull/185"
+          },
+          "task": "rework-rejected"
+        }
+      ],
       "key": "027ed5ac76ad2ebd4fecd32fbd5b72fdb3d966b0a63a1d4d742291e269729aa7",
       "outcome": "unconfirmed",
-      "processedAt": "2026-10-29T15:08:38.687646Z",
-      "reason": "The reviewer objected to the proposed circle. A Santander Brazil CMS SVG supplies a red flame on a white field, but the evidence does not establish whether that field is incidental for this exact variant; omitting it is therefore unsupported. A transparent third-party SVG resembles the baseline but its original-vector provenance is not established. No suitable non-circular replacement or verified unchanged result was established.",
+      "processedAt": "2026-12-04T14:16:05.742107Z",
+      "reason": "The transparent official group flame passes desktop visual checks, but current applicability to Santander Brazil is not established: the Brazilian asset directory is undated and current Brazilian pages returned 403. Admission blocked applicability; no icon was published.",
       "review": {
         "action": "repair",
-        "assessedAt": "2026-10-29T15:01:09.357463Z",
+        "assessedAt": "2026-12-04T14:02:50.288635Z",
         "key": "027ed5ac76ad2ebd4fecd32fbd5b72fdb3d966b0a63a1d4d742291e269729aa7",
-        "rationale": "The reviewer says the proposed circular backing is unnecessary. Investigate an applicable original-vector presentation without the circle and whether a supported change to the existing transparent flame is warranted; the comment does not select a color or approve a replacement.",
+        "rationale": "The reviewer objects to the proposed circular backing. Investigate an applicable original-vector presentation without the circle and whether a supported change to the existing transparent flame is warranted; the comment does not select a color or approve a replacement.",
         "requirements": [
           {
             "quote": "no need to place logo in circle here",
