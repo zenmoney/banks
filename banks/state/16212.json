@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "153a31d3114d6a456feefb42fad9681ba2550fea",
+      "acceptedIconHash": "098437f02927c62f2ba362772a1a3f8436cf60451826589ea96e438058952786",
       "agentAssessment": {
         "path": "evidence/16212/assessed-73b25d7dd98d2b87a045e68f08421d91d6ab9f0de5780c94d202a39f35d58954.json",
         "sha256": "73b25d7dd98d2b87a045e68f08421d91d6ab9f0de5780c94d202a39f35d58954"
@@ -54,15 +56,54 @@
       "candidateIconHash": "098437f02927c62f2ba362772a1a3f8436cf60451826589ea96e438058952786",
       "checkedAt": "2026-11-24T20:41:19.068099Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "153a31d3114d6a456feefb42fad9681ba2550fea",
+        "mergeCommit": "544ff76be4e87b2a039dc43374b7eab32a80e452",
+        "mergedAt": "2026-12-04T13:25:57Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "cd966adf5f8b1c4baa9111d5ebad29efd2ac9ac539d0a48737dbe8542f6d4cfa",
+        "closedAt": "2026-12-04T13:25:57Z",
         "head": "bank-icon-maintenance/16212",
         "headCommit": "153a31d3114d6a456feefb42fad9681ba2550fea",
+        "mergeCommit": "544ff76be4e87b2a039dc43374b7eab32a80e452",
+        "mergedAt": "2026-12-04T13:25:57Z",
         "number": 218,
-        "observedAt": "2026-11-24T20:45:56.854797Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:25:57Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Santander (Company.id 16212)",
+        "url": "https://github.com/zenmoney/banks/pull/218"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "cd966adf5f8b1c4baa9111d5ebad29efd2ac9ac539d0a48737dbe8542f6d4cfa",
+          "head": "bank-icon-maintenance/16212",
+          "headCommit": "153a31d3114d6a456feefb42fad9681ba2550fea",
+          "number": 218,
+          "observedAt": "2026-11-24T20:45:56.854797Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Santander (Company.id 16212)",
+          "url": "https://github.com/zenmoney/banks/pull/218"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "cd966adf5f8b1c4baa9111d5ebad29efd2ac9ac539d0a48737dbe8542f6d4cfa",
+        "closedAt": "2026-12-04T13:25:57Z",
+        "head": "bank-icon-maintenance/16212",
+        "headCommit": "153a31d3114d6a456feefb42fad9681ba2550fea",
+        "mergeCommit": "544ff76be4e87b2a039dc43374b7eab32a80e452",
+        "mergedAt": "2026-12-04T13:25:57Z",
+        "number": 218,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Santander (Company.id 16212)",
         "url": "https://github.com/zenmoney/banks/pull/218"
@@ -109,7 +150,7 @@
           "url": "https://www.eleconomista.com.mx/sectorfinanciero/banco-santander-mexico-reporto-utilidad-32-364-millones-pesos-2025-crecimiento-12-20260205-798636.html?facet=app&mode=light"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "dcad7f8b81a69e43224ad259f3e1e5cf8297e6a8651e0edc88f1540b7c54b554",
       "verification": {
         "checkedAt": "2026-11-24T20:42:41.875820Z",
