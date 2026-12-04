@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "f26852fa74d896b435218a4c513a9dc566044287",
+      "acceptedIconHash": "cb24a10c2bb0cc7b654e12f8a1c4f15cd56ab02ffc497f6aa89bfd97adacceec",
       "agentAssessment": {
         "path": "evidence/16175/assessed-9650b585479be7ef626a9202ddfce33cfe83b0f01e803b829dd644dd8fb863a6.json",
         "sha256": "9650b585479be7ef626a9202ddfce33cfe83b0f01e803b829dd644dd8fb863a6"
@@ -51,15 +53,54 @@
       "candidateIconHash": "cb24a10c2bb0cc7b654e12f8a1c4f15cd56ab02ffc497f6aa89bfd97adacceec",
       "checkedAt": "2026-10-29T14:53:35.025253Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "f26852fa74d896b435218a4c513a9dc566044287",
+        "mergeCommit": "26e7e4bebaf4d30aa449a4da27a787d19927d103",
+        "mergedAt": "2026-12-04T14:25:00Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "111867d18d238ce2c10493dd8addee18ea400e3f",
         "bodySha256": "4a867ef5d9d7b8096e66def88ff9be789cff8cf4da9d5192569558c3e705272b",
+        "closedAt": "2026-12-04T14:25:00Z",
         "head": "bank-icon-maintenance/16175",
         "headCommit": "f26852fa74d896b435218a4c513a9dc566044287",
+        "mergeCommit": "26e7e4bebaf4d30aa449a4da27a787d19927d103",
+        "mergedAt": "2026-12-04T14:25:00Z",
         "number": 187,
-        "observedAt": "2026-10-29T14:57:57.425820Z",
-        "state": "open",
+        "observedAt": "2026-12-04T14:25:00Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Triodos (Company.id 16175)",
+        "url": "https://github.com/zenmoney/banks/pull/187"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "111867d18d238ce2c10493dd8addee18ea400e3f",
+          "bodySha256": "4a867ef5d9d7b8096e66def88ff9be789cff8cf4da9d5192569558c3e705272b",
+          "head": "bank-icon-maintenance/16175",
+          "headCommit": "f26852fa74d896b435218a4c513a9dc566044287",
+          "number": 187,
+          "observedAt": "2026-10-29T14:57:57.425820Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Triodos (Company.id 16175)",
+          "url": "https://github.com/zenmoney/banks/pull/187"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "111867d18d238ce2c10493dd8addee18ea400e3f",
+        "bodySha256": "4a867ef5d9d7b8096e66def88ff9be789cff8cf4da9d5192569558c3e705272b",
+        "closedAt": "2026-12-04T14:25:00Z",
+        "head": "bank-icon-maintenance/16175",
+        "headCommit": "f26852fa74d896b435218a4c513a9dc566044287",
+        "mergeCommit": "26e7e4bebaf4d30aa449a4da27a787d19927d103",
+        "mergedAt": "2026-12-04T14:25:00Z",
+        "number": 187,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Triodos (Company.id 16175)",
         "url": "https://github.com/zenmoney/banks/pull/187"
@@ -98,7 +139,7 @@
           "url": "https://www.triodos.es/es/notas-de-prensa/2026/triodos-bank-refresca-su-identidad-visual"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "6e2f22fba9f9de9e46634aa53d3802e19f3248a8267a4707a694d0e069f422f4",
       "verification": {
         "checkedAt": "2026-10-29T14:55:41.143180Z",
