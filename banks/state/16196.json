@@ -1,0 +1,49 @@
+{
+  "proposals": [
+    {
+      "acceptedHeadCommit": "a9e3cea0becbbc9b2a7d6187410524506d4450eb",
+      "acceptedIconHash": "e1b82ca5ee8a06f4230b8c9e10b3bc1d141328d6c2151e458b5dd05289dd15e2",
+      "baseIconHash": null,
+      "candidateIconHash": "e1b82ca5ee8a06f4230b8c9e10b3bc1d141328d6c2151e458b5dd05289dd15e2",
+      "mergeReceipt": {
+        "headCommit": "a9e3cea0becbbc9b2a7d6187410524506d4450eb",
+        "mergeCommit": "3a78ac5a9a481f46b4032358e5f5850b45328e85",
+        "mergedAt": "2026-12-04T14:28:37Z",
+        "method": "squash"
+      },
+      "mr": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "d6a9d2c34f30f3598a3e4dee5c41941b90125d2bce6c6b3ca0782bbd3feaf49b",
+        "closedAt": "2026-12-04T14:28:37Z",
+        "head": "bank-icon-maintenance/16196",
+        "headCommit": "a9e3cea0becbbc9b2a7d6187410524506d4450eb",
+        "mergeCommit": "3a78ac5a9a481f46b4032358e5f5850b45328e85",
+        "mergedAt": "2026-12-04T14:28:37Z",
+        "number": 171,
+        "observedAt": "2026-12-04T14:28:37Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Freedom Bank (Company.id 16196)",
+        "url": "https://github.com/zenmoney/banks/pull/171"
+      },
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "d6a9d2c34f30f3598a3e4dee5c41941b90125d2bce6c6b3ca0782bbd3feaf49b",
+        "closedAt": "2026-12-04T14:28:37Z",
+        "head": "bank-icon-maintenance/16196",
+        "headCommit": "a9e3cea0becbbc9b2a7d6187410524506d4450eb",
+        "mergeCommit": "3a78ac5a9a481f46b4032358e5f5850b45328e85",
+        "mergedAt": "2026-12-04T14:28:37Z",
+        "number": 171,
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Freedom Bank (Company.id 16196)",
+        "url": "https://github.com/zenmoney/banks/pull/171"
+      },
+      "status": "accepted"
+    }
+  ],
+  "schemaVersion": 1
+}
