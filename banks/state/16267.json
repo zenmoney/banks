@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "5700a86fd7e5b96dec2d409875a00c15bc8bbc0c",
+      "acceptedIconHash": "ddb1502f51d26bd7f0ee0d97861402f4c1bfaa5df09001dad45f7cae83c538c0",
       "agentAssessment": {
         "path": "evidence/16267/assessed-6709427826f34e657f1886d08fe3a48fbcd7602d72ac079309c10b57b140d915.json",
         "sha256": "6709427826f34e657f1886d08fe3a48fbcd7602d72ac079309c10b57b140d915"
@@ -51,15 +53,54 @@
       "candidateIconHash": "ddb1502f51d26bd7f0ee0d97861402f4c1bfaa5df09001dad45f7cae83c538c0",
       "checkedAt": "2026-11-24T16:29:03.623158Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "5700a86fd7e5b96dec2d409875a00c15bc8bbc0c",
+        "mergeCommit": "c6c91f2e7bdf1bb4e7bcbeaecbc8344cfa50c320",
+        "mergedAt": "2026-12-04T14:24:00Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "0f4c8975ccc8a930e0abdf8928e99acc0dc1d35c029372003291db492bd2c88f",
+        "closedAt": "2026-12-04T14:24:00Z",
         "head": "bank-icon-maintenance/16267",
         "headCommit": "5700a86fd7e5b96dec2d409875a00c15bc8bbc0c",
+        "mergeCommit": "c6c91f2e7bdf1bb4e7bcbeaecbc8344cfa50c320",
+        "mergedAt": "2026-12-04T14:24:00Z",
         "number": 204,
-        "observedAt": "2026-11-24T16:36:21.872962Z",
-        "state": "open",
+        "observedAt": "2026-12-04T14:24:00Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Banco W (Company.id 16267)",
+        "url": "https://github.com/zenmoney/banks/pull/204"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "0f4c8975ccc8a930e0abdf8928e99acc0dc1d35c029372003291db492bd2c88f",
+          "head": "bank-icon-maintenance/16267",
+          "headCommit": "5700a86fd7e5b96dec2d409875a00c15bc8bbc0c",
+          "number": 204,
+          "observedAt": "2026-11-24T16:36:21.872962Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Banco W (Company.id 16267)",
+          "url": "https://github.com/zenmoney/banks/pull/204"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "0f4c8975ccc8a930e0abdf8928e99acc0dc1d35c029372003291db492bd2c88f",
+        "closedAt": "2026-12-04T14:24:00Z",
+        "head": "bank-icon-maintenance/16267",
+        "headCommit": "5700a86fd7e5b96dec2d409875a00c15bc8bbc0c",
+        "mergeCommit": "c6c91f2e7bdf1bb4e7bcbeaecbc8344cfa50c320",
+        "mergedAt": "2026-12-04T14:24:00Z",
+        "number": 204,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: Banco W (Company.id 16267)",
         "url": "https://github.com/zenmoney/banks/pull/204"
@@ -102,7 +143,7 @@
           "url": "https://www.bancow.com.co/quienes-somos"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "c59752cd87325c9cd1e3e0c39a66d2e92da97ef346669ebf2257b3c64bc71db5",
       "verification": {
         "checkedAt": "2026-11-24T16:33:05.216839Z",
