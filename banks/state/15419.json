@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "784b5a3aade0ea381e35b1130c6c8d7ee9981c13",
+      "acceptedIconHash": "8b74fd90dbe50c0a4e6e2c4b3fb0e4fe1f142ad906236c89c2c4f4711b1d2799",
       "agentAssessment": {
         "path": "evidence/15419/assessed-ee1645afe9558051c41dd228094b48abf6196cf73fd35c304f3f653075263316.json",
         "sha256": "ee1645afe9558051c41dd228094b48abf6196cf73fd35c304f3f653075263316"
@@ -51,15 +53,54 @@
       "candidateIconHash": "8b74fd90dbe50c0a4e6e2c4b3fb0e4fe1f142ad906236c89c2c4f4711b1d2799",
       "checkedAt": "2026-10-29T07:29:07.463039Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "784b5a3aade0ea381e35b1130c6c8d7ee9981c13",
+        "mergeCommit": "ef6a086e902b701356c86e4289eeb80058de0837",
+        "mergedAt": "2026-12-04T14:29:39Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
         "bodySha256": "51d4309466ffbf72cefe5d92a1d4e7b711bfba4adcf4b79223bead7269a90024",
+        "closedAt": "2026-12-04T14:29:39Z",
         "head": "bank-icon-maintenance/task-8facd66d0a23-15419",
         "headCommit": "784b5a3aade0ea381e35b1130c6c8d7ee9981c13",
+        "mergeCommit": "ef6a086e902b701356c86e4289eeb80058de0837",
+        "mergedAt": "2026-12-04T14:29:39Z",
         "number": 168,
-        "observedAt": "2026-10-29T07:34:27.427478Z",
-        "state": "open",
+        "observedAt": "2026-12-04T14:29:39Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: КРЕДІ АГРІКОЛЬ БАНК (Company.id 15419)",
+        "url": "https://github.com/zenmoney/banks/pull/168"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+          "bodySha256": "51d4309466ffbf72cefe5d92a1d4e7b711bfba4adcf4b79223bead7269a90024",
+          "head": "bank-icon-maintenance/task-8facd66d0a23-15419",
+          "headCommit": "784b5a3aade0ea381e35b1130c6c8d7ee9981c13",
+          "number": 168,
+          "observedAt": "2026-10-29T07:34:27.427478Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: КРЕДІ АГРІКОЛЬ БАНК (Company.id 15419)",
+          "url": "https://github.com/zenmoney/banks/pull/168"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "51d4309466ffbf72cefe5d92a1d4e7b711bfba4adcf4b79223bead7269a90024",
+        "closedAt": "2026-12-04T14:29:39Z",
+        "head": "bank-icon-maintenance/task-8facd66d0a23-15419",
+        "headCommit": "784b5a3aade0ea381e35b1130c6c8d7ee9981c13",
+        "mergeCommit": "ef6a086e902b701356c86e4289eeb80058de0837",
+        "mergedAt": "2026-12-04T14:29:39Z",
+        "number": 168,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: КРЕДІ АГРІКОЛЬ БАНК (Company.id 15419)",
         "url": "https://github.com/zenmoney/banks/pull/168"
@@ -102,7 +143,7 @@
           "url": "https://credit-agricole.ua/"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "8facd66d0a236628aff321fa61e1fe924ad223ceef5511ebc12dc3821573ff50",
       "verification": {
         "checkedAt": "2026-10-29T07:33:06.123914Z",
