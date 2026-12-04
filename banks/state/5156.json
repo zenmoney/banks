@@ -58,13 +58,90 @@
         "head": "bank-icon-maintenance/task-55f568ccb517-5156",
         "headCommit": "80b43308743f65bb7c24ebf6556679ae874aa775",
         "number": 167,
-        "observedAt": "2026-10-29T07:31:09.691782Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:41:51.514143Z",
+        "state": "closed",
         "target": "zenmoney/banks",
         "title": "Bank icon: Райффайзенбанк (Company.id 5156)",
         "url": "https://github.com/zenmoney/banks/pull/167"
       },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+          "bodySha256": "c5d23b9ba5966ef7358a7aad294a2c99eed81763276e2143990a91bbdce9e00f",
+          "head": "bank-icon-maintenance/task-55f568ccb517-5156",
+          "headCommit": "80b43308743f65bb7c24ebf6556679ae874aa775",
+          "number": 167,
+          "observedAt": "2026-10-29T07:31:09.691782Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Райффайзенбанк (Company.id 5156)",
+          "url": "https://github.com/zenmoney/banks/pull/167"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "c5d23b9ba5966ef7358a7aad294a2c99eed81763276e2143990a91bbdce9e00f",
+        "closedAt": "2026-11-05T12:15:12Z",
+        "head": "bank-icon-maintenance/task-55f568ccb517-5156",
+        "headCommit": "80b43308743f65bb7c24ebf6556679ae874aa775",
+        "mergeCommit": null,
+        "mergedAt": null,
+        "number": 167,
+        "state": "closed",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Райффайзенбанк (Company.id 5156)",
+        "url": "https://github.com/zenmoney/banks/pull/167"
+      },
+      "outcomeSync": {
+        "currentVerification": "not-renewed",
+        "observedAt": "2026-12-04T13:41:51.514143Z",
+        "proof": null,
+        "provider": {
+          "base": "main",
+          "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+          "bodySha256": "c5d23b9ba5966ef7358a7aad294a2c99eed81763276e2143990a91bbdce9e00f",
+          "closedAt": "2026-11-05T12:15:12Z",
+          "head": "bank-icon-maintenance/task-55f568ccb517-5156",
+          "headCommit": "80b43308743f65bb7c24ebf6556679ae874aa775",
+          "mergeCommit": null,
+          "mergedAt": null,
+          "number": 167,
+          "state": "closed",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Райффайзенбанк (Company.id 5156)",
+          "url": "https://github.com/zenmoney/banks/pull/167"
+        },
+        "schemaVersion": 1,
+        "sourceStateCommit": "c746dcc489629f34728b30a1f84ab15774665f76"
+      },
       "reason": "The operating Russian bank's official vector favicon has a large unboxed crossed-horse-head mark and yellow and dark colors distinct from the accepted smaller emblem enclosed in a thin square; this is a visible source-supported geometry and color correction.",
+      "rejectionReason": {
+        "action": "keep-current",
+        "candidateIconHash": "96e97367f13fb623c5d0ed9f16e853e39f946703e2ee166c3e41005095b02a4d",
+        "category": "not-now",
+        "comment": {
+          "author": "b3er",
+          "body": "Closing in favor of https://github.com/zenmoney/banks/pull/192",
+          "createdAt": "2026-11-05T12:15:12Z",
+          "kind": "comment",
+          "updatedAt": "2026-11-05T12:15:59Z",
+          "url": "https://github.com/zenmoney/banks/pull/167#issuecomment-6657731975"
+        },
+        "explanation": "Closing in favor of https://github.com/zenmoney/banks/pull/192",
+        "mr": {
+          "number": 167,
+          "url": "https://github.com/zenmoney/banks/pull/167"
+        },
+        "rationale": "Предпочтённый PR 192 уже слит в main и включён в замороженный base; он изменил иконку именно записи 5156. Сохранить принятое решение, новый поиск не выполнялся.",
+        "requirements": [
+          {
+            "quote": "Closing in favor of https://github.com/zenmoney/banks/pull/192",
+            "url": "https://github.com/zenmoney/banks/pull/167#issuecomment-6657731975"
+          }
+        ]
+      },
       "reviewPackage": {
         "path": "evidence/5156/candidate-d4389ef16bcbb65aed3de98ddca16cf28dda759cb3f0c6ba513ae78713b4b873.json",
         "sha256": "d4389ef16bcbb65aed3de98ddca16cf28dda759cb3f0c6ba513ae78713b4b873"
@@ -114,7 +191,7 @@
           "url": "https://www.cbr.ru/finorg/foinfo/?ogrn=1027739326449"
         }
       ],
-      "status": "open",
+      "status": "rejected",
       "taskKey": "55f568ccb5177204cf71a7ea42913dcc8e9749d2b0e7b53843eee187a1d0ff6b",
       "verification": {
         "checkedAt": "2026-10-29T07:29:39.251256Z",
@@ -151,6 +228,64 @@
       "review": null,
       "sourceMR": null,
       "task": "update-existing"
+    },
+    {
+      "key": "f8d4df1d3ca3d94a1a6949b04d58896b2498ff2093399157219dbca76480697e",
+      "outcome": "keep-current",
+      "processedAt": "2026-12-04T13:43:33.227286Z",
+      "reason": "Предпочтённый PR 192 уже слит в main и включён в замороженный base; он изменил иконку именно записи 5156. Сохранить принятое решение, новый поиск не выполнялся.",
+      "review": {
+        "action": "keep-current",
+        "assessedAt": "2026-12-04T13:43:33.227286Z",
+        "key": "f8d4df1d3ca3d94a1a6949b04d58896b2498ff2093399157219dbca76480697e",
+        "rationale": "Предпочтённый PR 192 уже слит в main и включён в замороженный base; он изменил иконку именно записи 5156. Сохранить принятое решение, новый поиск не выполнялся.",
+        "requirements": [
+          {
+            "quote": "Closing in favor of https://github.com/zenmoney/banks/pull/192",
+            "url": "https://github.com/zenmoney/banks/pull/167#issuecomment-6657731975"
+          }
+        ],
+        "selectedUrl": null,
+        "sources": [
+          {
+            "attachments": [],
+            "author": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "body": "Closing in favor of https://github.com/zenmoney/banks/pull/192",
+            "bodySha256": "ba3aa5539aad1d8ea621297f6c41fa16df3c25004ecd7471ac36fdbaa2f9d263",
+            "createdAt": "2026-11-05T12:15:12Z",
+            "editor": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "kind": "comment",
+            "lastEditedAt": "2026-11-05T12:15:59Z",
+            "nodeId": "IC_kwDOU2-MbM8AAAABjNTthw",
+            "text": "Closing in favor of https://github.com/zenmoney/banks/pull/192",
+            "textSha256": "ba3aa5539aad1d8ea621297f6c41fa16df3c25004ecd7471ac36fdbaa2f9d263",
+            "trust": {
+              "login": "b3er",
+              "permission": "write"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/167#issuecomment-6657731975"
+          }
+        ]
+      },
+      "sourceMR": {
+        "base": "main",
+        "baseCommit": "c0876b17461e242ed3d7dabde7fe99521142f8e0",
+        "bodySha256": "c5d23b9ba5966ef7358a7aad294a2c99eed81763276e2143990a91bbdce9e00f",
+        "head": "bank-icon-maintenance/task-55f568ccb517-5156",
+        "headCommit": "80b43308743f65bb7c24ebf6556679ae874aa775",
+        "number": 167,
+        "state": "closed",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Райффайзенбанк (Company.id 5156)",
+        "url": "https://github.com/zenmoney/banks/pull/167"
+      },
+      "task": "rework-rejected"
     }
   ]
 }
