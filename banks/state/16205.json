@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "1a435d4aaccbe32ee9b7b1148cb28404432a847f",
+      "acceptedIconHash": "392364c13f3701b0203d91bdb691e37fec6e33c75c217774d3ab94238cf235cc",
       "agentAssessment": {
         "path": "evidence/16205/assessed-2ca90ce82b072be4d69a452b04c7c54f64d79b233d4ab09f35458b29903db3d5.json",
         "sha256": "2ca90ce82b072be4d69a452b04c7c54f64d79b233d4ab09f35458b29903db3d5"
@@ -51,15 +53,54 @@
       "candidateIconHash": "392364c13f3701b0203d91bdb691e37fec6e33c75c217774d3ab94238cf235cc",
       "checkedAt": "2026-11-24T21:08:44.404693Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "1a435d4aaccbe32ee9b7b1148cb28404432a847f",
+        "mergeCommit": "4a70d38e6ec34e727c538a0215598d57d32e83a1",
+        "mergedAt": "2026-12-04T12:54:03Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "3083c03df06b7dbb7e6081531a481d83c1c4127462c206e4327167c60d8080a5",
+        "closedAt": "2026-12-04T12:54:04Z",
         "head": "bank-icon-maintenance/task-8564369db15f-16205",
         "headCommit": "1a435d4aaccbe32ee9b7b1148cb28404432a847f",
+        "mergeCommit": "4a70d38e6ec34e727c538a0215598d57d32e83a1",
+        "mergedAt": "2026-12-04T12:54:03Z",
         "number": 221,
-        "observedAt": "2026-11-24T21:12:59.181982Z",
-        "state": "open",
+        "observedAt": "2026-12-04T12:54:03Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: amobank (Company.id 16205)",
+        "url": "https://github.com/zenmoney/banks/pull/221"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "3083c03df06b7dbb7e6081531a481d83c1c4127462c206e4327167c60d8080a5",
+          "head": "bank-icon-maintenance/task-8564369db15f-16205",
+          "headCommit": "1a435d4aaccbe32ee9b7b1148cb28404432a847f",
+          "number": 221,
+          "observedAt": "2026-11-24T21:12:59.181982Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: amobank (Company.id 16205)",
+          "url": "https://github.com/zenmoney/banks/pull/221"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "3083c03df06b7dbb7e6081531a481d83c1c4127462c206e4327167c60d8080a5",
+        "closedAt": "2026-12-04T12:54:04Z",
+        "head": "bank-icon-maintenance/task-8564369db15f-16205",
+        "headCommit": "1a435d4aaccbe32ee9b7b1148cb28404432a847f",
+        "mergeCommit": "4a70d38e6ec34e727c538a0215598d57d32e83a1",
+        "mergedAt": "2026-12-04T12:54:03Z",
+        "number": 221,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: amobank (Company.id 16205)",
         "url": "https://github.com/zenmoney/banks/pull/221"
@@ -102,7 +143,7 @@
           "url": "https://apps.apple.com/ua/app/amobank-%D1%82%D0%B2%D1%96%D0%B9-%D0%BC%D0%BE%D0%B1%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9-%D0%B1%D0%B0%D0%BD%D0%BA/id6745878256"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "8564369db15f077d8ed85a3cb05126895583d93e2b6443f2f6040541a823f83c",
       "verification": {
         "checkedAt": "2026-11-24T21:09:54.306503Z",
