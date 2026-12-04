@@ -3,6 +3,8 @@
   "lastAttemptResult": "candidate",
   "proposals": [
     {
+      "acceptedHeadCommit": "1cf90da8107340850449f4382ed4ad09a67a6242",
+      "acceptedIconHash": "a21e2bedeb9e583c6108e6716c9c6eb2cffa272bb2a02c265f38ac462abec5f1",
       "agentAssessment": {
         "path": "evidence/16242/assessed-d0f76be461e38108196317623ce07e6a47af609548422dd63422304607ec2299.json",
         "sha256": "d0f76be461e38108196317623ce07e6a47af609548422dd63422304607ec2299"
@@ -51,15 +53,54 @@
       "candidateIconHash": "a21e2bedeb9e583c6108e6716c9c6eb2cffa272bb2a02c265f38ac462abec5f1",
       "checkedAt": "2026-11-24T18:11:08.344225Z",
       "humanReview": "pending",
+      "mergeReceipt": {
+        "headCommit": "1cf90da8107340850449f4382ed4ad09a67a6242",
+        "mergeCommit": "97540d464f8f4eb66e4882596b8de5034550326d",
+        "mergedAt": "2026-12-04T13:56:52Z",
+        "method": "squash"
+      },
       "mr": {
         "base": "main",
         "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
         "bodySha256": "e8e6d5608da210753e0ee322892078794a49d8f113321bd1374fa3a92cd02c73",
+        "closedAt": "2026-12-04T13:56:52Z",
         "head": "bank-icon-maintenance/add-missing-16242",
         "headCommit": "1cf90da8107340850449f4382ed4ad09a67a6242",
+        "mergeCommit": "97540d464f8f4eb66e4882596b8de5034550326d",
+        "mergedAt": "2026-12-04T13:56:52Z",
         "number": 208,
-        "observedAt": "2026-11-24T18:18:24.557165Z",
-        "state": "open",
+        "observedAt": "2026-12-04T13:56:52Z",
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: DiDi Finanzas (Company.id 16242)",
+        "url": "https://github.com/zenmoney/banks/pull/208"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+          "bodySha256": "e8e6d5608da210753e0ee322892078794a49d8f113321bd1374fa3a92cd02c73",
+          "head": "bank-icon-maintenance/add-missing-16242",
+          "headCommit": "1cf90da8107340850449f4382ed4ad09a67a6242",
+          "number": 208,
+          "observedAt": "2026-11-24T18:18:24.557165Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: DiDi Finanzas (Company.id 16242)",
+          "url": "https://github.com/zenmoney/banks/pull/208"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "e2a40017d8bb32a0c4e27cf3050b5a67800dac54",
+        "bodySha256": "e8e6d5608da210753e0ee322892078794a49d8f113321bd1374fa3a92cd02c73",
+        "closedAt": "2026-12-04T13:56:52Z",
+        "head": "bank-icon-maintenance/add-missing-16242",
+        "headCommit": "1cf90da8107340850449f4382ed4ad09a67a6242",
+        "mergeCommit": "97540d464f8f4eb66e4882596b8de5034550326d",
+        "mergedAt": "2026-12-04T13:56:52Z",
+        "number": 208,
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: DiDi Finanzas (Company.id 16242)",
         "url": "https://github.com/zenmoney/banks/pull/208"
@@ -90,7 +131,7 @@
           "url": "https://didifinance.com/"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "a609a337849019e90b4f2914a927645bcc6a44fe3305e4ab20e009d851a920cb",
       "verification": {
         "checkedAt": "2026-11-24T18:15:49.671781Z",
