@@ -1,0 +1,157 @@
+{
+  "lastAttemptAt": "2026-12-24T15:54:41.211527Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16279/assessed-595e218ac16cd0d6383bdf39069ee55c45c734729776ff8c615aaaffc0718a33.json",
+        "sha256": "595e218ac16cd0d6383bdf39069ee55c45c734729776ff8c615aaaffc0718a33"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "An operating Belgian retail brand, not a historical or successor selection: the local bank reported current retail app services in November 2026 and uses the complete lion in its current newsroom masthead and official local media kit. The current group SVG shows the same full animal, with the even more directly local evidence of press-kit orange and masthead cutouts. The app-store seasonal rendering does not alter the bank symbol shown by the local newsroom.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "Pinned Company.id 16279 has title ING, no full title, country BE and ing.be. The local official newsroom names ING Belgique S.A./N.V. and describes its banking in Belgium. The Belgian storefront names the same legal publisher and identifies the ING Banking app for private and professional clients. Group and Dutch-bank records are not being substituted.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The official local newsroom establishes country, bank lifecycle and local use; its header and media kit are one publishing group. The official group site supplies the original SVG only. Apple's independently hosted Belgian storefront corroborates publisher and service scope, but carries the bank's artwork and is not counted as an independent geometry source.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The SVG's second path is the original whole orange lion: the face, mane, paws, striped body and curling tail remain intact without the separate name. The local main-logo and newsroom examples support its form and paint choice. The lion is a separable compact symbol with transparent negative space and no imposed backing; the source lockup itself is not an icon. Preserve the original single-path paint and shape and verify the exact final presentation at preparation.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/bee8cfbb17d329a1c6aeee58b7ec6f67c965865518b2b45ba99a6381d9282e3b.json",
+        "sha256": "bee8cfbb17d329a1c6aeee58b7ec6f67c965865518b2b45ba99a6381d9282e3b"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The whole outline, front and back paws, mane, tail tip and facial and stripe cutouts remain visible in the source/final pairs.",
+        "faithful": true,
+        "iconHash": "e49abf424420f53094d690d619eb48a465765ca93d7fd0d5379e1b93878a39ca",
+        "path": "evidence/16279/candidate-e49abf424420f53094d690d619eb48a465765ca93d7fd0d5379e1b93878a39ca.svg",
+        "proportionsJudgement": "Centered whole animal with generous vertical space and enough width for the silhouette, including the raised tail, at 24 px. Nothing hits the viewport edges.",
+        "rationale": "First icon for ING Belgium, using the original vector lion visibly supported by its local banking newsroom and primary logo.",
+        "role": "Standalone full orange lion, no separate lettering.",
+        "sha256": "e49abf424420f53094d690d619eb48a465765ca93d7fd0d5379e1b93878a39ca",
+        "sourceAssetUrl": "https://ing.com/webfiles/1796242409331/images/ing-logo.svg",
+        "sourceUrl": "https://ing.com/",
+        "transforms": [
+          "Kept the complete #FF6200 lion path from the original header lockup and excluded the separate navy letter path. Preserved the face, coat, paws, raised tail and original cutout transparency.",
+          "Centered the whole lion with translate(-84.25 12.75) in a 60-unit square with no scale distortion or backing.",
+          "Selected SVGO 4.1.0 with config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e, 29,037 to 18,072 bytes, final SHA-256 e49abf424420f53094d690d619eb48a465765ca93d7fd0d5379e1b93878a39ca. Both independent theme renders retained all details; minor edge antialiasing differences did not change the visible artwork."
+        ],
+        "variant": "Complete #FF6200 lion on transparency, not seasonal ING Banking app artwork.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "No icon.svg exists at the frozen base. These are the first actual icon frames, not a replacement or a comparison against rendered baseline pixels."
+      },
+      "candidateIconHash": "e49abf424420f53094d690d619eb48a465765ca93d7fd0d5379e1b93878a39ca",
+      "checkedAt": "2026-12-24T15:54:41.211527Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "cb06017eff938cedd9f1df55e3756290b8eaf7b2",
+        "bodySha256": "f89e933d9d7c606fb1a549f78c0a69a8a3bbb2c9cdf3d80941cf40aa42249ecc",
+        "head": "bank-icon-maintenance/16279",
+        "headCommit": "b721f8c1965c8db1786706eb2320f1bc4d774dc9",
+        "number": 249,
+        "observedAt": "2026-12-24T16:08:31.184464Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: ING (Company.id 16279)",
+        "url": "https://github.com/zenmoney/banks/pull/249"
+      },
+      "reason": "First addition for the pinned ING record in Belgium. The bank's Belgian newsroom and app listing confirm active retail banking, and the local press artwork and live header confirm the complete orange lion design. ING's live corporate website supplies an original vector lockup with the lion encoded as a separate path; no words or bank-name letters are part of that path.",
+      "reviewPackage": {
+        "path": "evidence/16279/candidate-3025304e8bb2f3f9f1cee269f304b0e12ab03387bd4941a9d467040c0a55ba11.json",
+        "sha256": "3025304e8bb2f3f9f1cee269f304b0e12ab03387bd4941a9d467040c0a55ba11"
+      },
+      "sourceCandidate": {
+        "iconHash": "6e2a19f26018c591803ef5cc16de3790285a2ced061f62b054508cf394ff20be",
+        "path": "evidence/16279/research-a0cfe2392d0d41b5ab70f7e783ca65aa/fetch-d6acfbe5f3564566be6658a5bbb772c5/attempt-1/body.bin",
+        "rationale": "Official original SVG used by ING's live corporate site. The single orange path provides the complete text-free lion, supported for this Belgian catalog entry by the bank's current local masthead and primary press artwork. Exclude only the independent navy ING path; do not recreate the seasonal raster app variant or change the lion's orange or cutouts.",
+        "retrieval": {
+          "path": "evidence/16279/research-a0cfe2392d0d41b5ab70f7e783ca65aa/fetch-d6acfbe5f3564566be6658a5bbb772c5/receipt.json",
+          "sha256": "d74f816a3bd17b97ccfad795c5b3e8d64e0c3c6a683208f789293a16e8352088"
+        },
+        "sourceAssetUrl": "https://ing.com/webfiles/1796242409331/images/ing-logo.svg",
+        "sourceUrl": "https://ing.com/"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://theme-assets.prezly.com/theme-nextjs-ing/_next/static/media/ing-logo.89624b1b.png",
+          "checkedAt": "2026-12-24T15:51:54.282569Z",
+          "independenceGroup": "ING Belgium newsroom and local press assets",
+          "kind": "official",
+          "observation": "ING Belgium's 16 November 2026 press release says it is actively updating the banking app, which has 1.7 million active users in Belgium. It identifies ING Belgique S.A./N.V. as a subsidiary and a universal bank serving individuals, businesses and institutions, separate from its parent. The live newsroom masthead image shows the complete orange lion beside separate navy lettering, with transparent lion details; in this raster the solid orange is slightly different from the selected vector.",
+          "url": "https://newsroom.ing.be/activer-son-app-en-quelques-secondes-obtenir-une-garantie-bancaire-en-10-minutes-ing-belgium-fait-evoluer-son-app-pour-simplifier-lexperience-bancaire"
+        },
+        {
+          "assetUrl": "https://cdn.assets.prezly.com/54e22cdb-1eed-4dd8-8b7b-a0e27e0f9199/-/preview/-/format/auto/ING_Primary_Logo_RGB.png",
+          "checkedAt": "2026-12-24T15:49:59.289741Z",
+          "independenceGroup": "ING Belgium newsroom and local press assets",
+          "kind": "official",
+          "observation": "Belgian bank's official ING Logo album gives a primary RGB logo with the full orange #FF6200 lion next to navy ING lettering, corroborating the selected vector's orange and lion anatomy. The animal's highlights are white in this press raster whereas the live local masthead uses transparent cutouts. The album archive contained only a PNG; no raster is being used for candidate geometry.",
+          "url": "https://newsroom.ing.be/en/media/album/4bb251e0-0f12-48b1-8779-81e11fe59d4a"
+        },
+        {
+          "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/f5/f4/f8f5f494-bd46-cb27-2b66-84147b5629b3/Placeholder.mill/400x400Icon.ApSiOS01-75.webp",
+          "checkedAt": "2026-12-24T15:51:54.267182Z",
+          "independenceGroup": "Apple Belgian storefront carrying the Belgian bank's listing",
+          "kind": "third-party",
+          "observation": "Belgian App Store identifies ING Banking as ING Belgium's app, shows ING BELGIUM and ING Belgium SA/NV, and lists payments and account management for private and professional customers. The current store artwork displays BE, a cropped white lion face, lights and snow on orange. This seasonal product rendition is raster and is not the candidate, a geometry source, or evidence of a backing for the full lion.",
+          "url": "https://apps.apple.com/be/app/ing-banking/id1364967778"
+        },
+        {
+          "assetUrl": "https://ing.com/webfiles/1796242409331/images/ing-logo.svg",
+          "checkedAt": "2026-12-24T15:51:12.394953Z",
+          "independenceGroup": "ING corporate website, same group but distinct publishing context",
+          "kind": "official",
+          "observation": "ING's corporate site uses this exact linked SVG in its live header and footer. The original SVG has separate filled paths for the navy letters and for the complete #FF6200 lion, with transparent negative space and no other content or dependencies. This is an original publishing source for geometry, not an inference that the corporate entity owns this catalog record.",
+          "url": "https://ing.com/"
+        }
+      ],
+      "status": "open",
+      "taskKey": "1729045611ddc7f8524210ee69d82f86f3849be19f44c70f7e295a06baf1a3e5",
+      "verification": {
+        "checkedAt": "2026-12-24T15:59:31.080626Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "e49abf424420f53094d690d619eb48a465765ca93d7fd0d5379e1b93878a39ca",
+        "xmlSha256": "ac51fde54fc271d37961799bd23ce046504c3aa54cad7b1876b89732254ffedf"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "1729045611ddc7f8524210ee69d82f86f3849be19f44c70f7e295a06baf1a3e5",
+      "outcome": "published",
+      "processedAt": "2026-12-24T15:54:41.211527Z",
+      "publication": {
+        "candidateIconHash": "e49abf424420f53094d690d619eb48a465765ca93d7fd0d5379e1b93878a39ca",
+        "mr": {
+          "base": "main",
+          "baseCommit": "cb06017eff938cedd9f1df55e3756290b8eaf7b2",
+          "bodySha256": "f89e933d9d7c606fb1a549f78c0a69a8a3bbb2c9cdf3d80941cf40aa42249ecc",
+          "head": "bank-icon-maintenance/16279",
+          "headCommit": "b721f8c1965c8db1786706eb2320f1bc4d774dc9",
+          "number": 249,
+          "observedAt": "2026-12-24T16:08:31.184464Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: ING (Company.id 16279)",
+          "url": "https://github.com/zenmoney/banks/pull/249"
+        }
+      },
+      "reason": "First addition for the pinned ING record in Belgium. The bank's Belgian newsroom and app listing confirm active retail banking, and the local press artwork and live header confirm the complete orange lion design. ING's live corporate website supplies an original vector lockup with the lion encoded as a separate path; no words or bank-name letters are part of that path.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
