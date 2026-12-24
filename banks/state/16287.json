@@ -1,0 +1,166 @@
+{
+  "lastAttemptAt": "2026-12-24T15:09:14.974505Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16287/assessed-8d624f31b80da523ab5872df0ddad7eecb8b1cb23646a8b6c3381af7580e0085.json",
+        "sha256": "8d624f31b80da523ab5872df0ddad7eecb8b1cb23646a8b6c3381af7580e0085"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The named bank is actively using this design on its French retail service homepage and institutional material. Its current French consumer banking app listing independently surfaces that use in a different publication context, although the graphic itself is bank-supplied. No historical catalog purpose or claimed precise rebrand date is needed.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The catalog country and bank hostname match the French banking site. The branded header explicitly labels the artwork La Banque Postale, the same name depicted by the original vector's separately outlined wordmark, and the institutional press page names that bank's official materials. This is not a parent La Poste or affiliated product logo.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The live retail header is direct self-published evidence of current use and original geometry. The press page and bank-supplied imagery in the independently hosted Apple listing corroborate that role and use but are not independent authorship. The Commons listing discloses an official bank source and was not counted as independent provenance. The search-suggested designer portfolio and old release returned HTTP 403 and HTTP 404 respectively; neither was counted as verified evidence.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "An actual independent reference render of the official source shows the complete broad three-part postal bird, separable without redrawing from the bank-name outlines. The source uses no fill backing, so prefer the same #39A8E5 mark on transparency and retain all original contours and gaps. It is not an interface glyph or a pinned-tab mask. Full fidelity, fit and light/dark small-size contrast remain preparation checks, not a source-search approval.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/95c993e6d1df024f900cdeb2936851cf6507dd4577872aa36687d1498961d70e.json",
+        "sha256": "95c993e6d1df024f900cdeb2936851cf6507dd4577872aa36687d1498961d70e"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The full lockup reference and final show matching complete top bar, pointed central sweep and smaller lower contour. Only name outlines and surplus clipping machinery were removed. The light-header blue and both gaps remain unchanged.",
+        "faithful": true,
+        "iconHash": "8a87fd4afb6743b81725e6fc9292531363b1acbe667f4e4578db704ee8b63507",
+        "path": "evidence/16287/candidate-8a87fd4afb6743b81725e6fc9292531363b1acbe667f4e4578db704ee8b63507.svg",
+        "proportionsJudgement": "The naturally shallow mark is uniformly positioned in a square viewport with clearance around the outer tips. No stretch, crop or backing. All three sections remain readable on both themes at catalog diagnostic sizes.",
+        "rationale": "First icon from the official current retail header, extracting the complete original postal bird and omitting the separate bank name.",
+        "role": "Standalone postal bird symbol extracted from a lockup",
+        "sha256": "8a87fd4afb6743b81725e6fc9292531363b1acbe667f4e4578db704ee8b63507",
+        "sourceAssetUrl": "https://www.labanquepostale.fr/content/dam/lbp/iconographie/assets-specifiques/logos-group/lbp/light/LOGO-LBP-digital-fd-clair-RVB.svg",
+        "sourceUrl": "https://www.labanquepostale.fr/",
+        "transforms": [
+          "Extracted the complete st0 bird contour by copying all three original path segments unchanged apart from whitespace and resolving its source paint to literal #39A8E5; removed st1 bank-name outlines.",
+          "Removed the source clipPath, use and rect as redundant. The bird's Bézier control bounds [0.10, 41.4, 258, 156] lie wholly inside clip rectangle [-28.4, -21.6, 324.3, 285.2]. An isolated emblem render at the identical native-source viewport showed zero changed pixels with or without the clip.",
+          "Placed the complete emblem by translate(11.559 42.475) in a 282 × 282 transparent viewBox without scaling it separately, stretching or changing internal gaps. Visible source bounds [0.88204, 41.4, 258, 155.64996] yield approximately 12.44 source units of clearance on each side in the final viewport, about 1 px at the 24 px diagnostic size. The square is only framing, not a backing.",
+          "Selected the 386-byte SVGO 4.1.0 trial over the 454-byte working SVG using frozen config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e. Lowercase hex and path serialization change neither paint nor geometry; both themes at 24, 32, 48 and 162 pixels matched the working reference. Selected final SHA-256 8a87fd4afb6743b81725e6fc9292531363b1acbe667f4e4578db704ee8b63507."
+        ],
+        "variant": "Official light-header blue bird, used without a backing. The square viewport is transparent framing, not a tile.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "No icon.svg exists at the frozen base; the first icon supplies the complete standalone postal bird."
+      },
+      "candidateIconHash": "8a87fd4afb6743b81725e6fc9292531363b1acbe667f4e4578db704ee8b63507",
+      "checkedAt": "2026-12-24T15:09:14.974505Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "1237d3bd41c1773b75a289e4fc928ab40905cab21f3b359e4ff3988dbc3b35eb",
+        "head": "bank-icon-maintenance/16287",
+        "headCommit": "92841c5afe1ea933620d5fb36216a86838bf7ef2",
+        "number": 245,
+        "observedAt": "2026-12-24T15:24:37.327825Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: La Banque Postale (Company.id 16287)",
+        "url": "https://github.com/zenmoney/banks/pull/245"
+      },
+      "reason": "The frozen catalog record for La Banque Postale (FR, ID 16287) has no baseline icon. The active French retail bank's official header publishes an Illustrator SVG whose blue three-part postal bird is a complete path separate from the bank-name lettering. The unchanged bird geometry and its original light-header paint supply a suitable first-addition source; the complete downloaded lockup is not suitable as the final icon.",
+      "reviewPackage": {
+        "path": "evidence/16287/candidate-c502a0bea56b17278c643d0366f5d226f52f67e359a4a762c6cd3b0c4386b6ea.json",
+        "sha256": "c502a0bea56b17278c643d0366f5d226f52f67e359a4a762c6cd3b0c4386b6ea"
+      },
+      "sourceCandidate": {
+        "iconHash": "739104b5349ad414323b0f821b747b55af29af684d47f6c6a189edb08b76b4e3",
+        "path": "evidence/16287/research-a8f7fd764ec84c03ade9c83ccaab7198/fetch-b738ca1cad1a4083b851517a295f9bd3/attempt-1/body.bin",
+        "rationale": "Use the genuine Illustrator vector published in the active bank's responsive header, preserving the entire st0 bird path and its solid source paint. Remove only the separate st1 lettering and unneeded non-clipping canvas machinery in preparation, keeping the download immutable for whole-source comparison. A pure raster favicon, App Store tile, or the full lockup is not the candidate icon.",
+        "retrieval": {
+          "path": "evidence/16287/research-a8f7fd764ec84c03ade9c83ccaab7198/fetch-b738ca1cad1a4083b851517a295f9bd3/receipt.json",
+          "sha256": "5ec5c10c771fad45f2d2f3eb7f6fbb9b33619f5d47f0f355f25e3a0dcb00e0aa"
+        },
+        "sourceAssetUrl": "https://www.labanquepostale.fr/content/dam/lbp/iconographie/assets-specifiques/logos-group/lbp/light/LOGO-LBP-digital-fd-clair-RVB.svg",
+        "sourceUrl": "https://www.labanquepostale.fr/"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://www.labanquepostale.fr/content/dam/lbp/iconographie/assets-specifiques/logos-group/lbp/light/LOGO-LBP-digital-fd-clair-RVB.svg",
+          "checkedAt": "2026-12-24T15:04:43Z",
+          "independenceGroup": "La Banque Postale official brand publications and supplied artwork",
+          "kind": "official",
+          "observation": "The French retail homepage has live consumer account/card and credit navigation and names this responsive header image La Banque Postale at 56 × 56. The retrieved Adobe Illustrator SVG 22.1.0 is an original two-path vector. Its st0 path visibly draws the whole three-piece blue postal bird; st1 draws the separate navy LA BANQUE POSTALE name. The source canvas is transparent. The favicon is a 32 × 32 raster of the full lockup, not a standalone vector.",
+          "url": "https://www.labanquepostale.fr/"
+        },
+        {
+          "assetUrl": "https://www.labanquepostale.fr/content/dam/lbp/iconographie/assets-specifiques/logos-group/lbp/dark/LOGO-LaBanquePostale-digital-fd-fonceRVB.svg",
+          "checkedAt": "2026-12-24T15:05:02Z",
+          "independenceGroup": "La Banque Postale official brand publications and supplied artwork",
+          "kind": "official",
+          "observation": "The official footer displays a separate dark-context SVG. Its actual raster reference shows the same three-piece bird motif in a different blue with white bank-name lettering. It corroborates the emblem and the existence of deliberate alternate color treatments, not permission to recolor the selected light-header artwork.",
+          "url": "https://www.labanquepostale.fr/"
+        },
+        {
+          "assetUrl": "https://www.labanquepostale.com/content/dam/lbp/iconographie/assets-specifiques/logos-group/lbp/light/vignette-logo-lbp.png",
+          "checkedAt": "2026-12-24T15:05:35Z",
+          "independenceGroup": "La Banque Postale official brand publications and supplied artwork",
+          "kind": "official",
+          "observation": "The institutional press page explicitly presents official visual identity materials under Logo de La Banque Postale. Its observed download link is PNG, not a brand-vector package. The institutional page also uses the matching SVG filename in its own header; the selected original SVG was retrieved from the retail site.",
+          "url": "https://www.labanquepostale.com/newsroom-publications/espace-presse/identite-de-marque.html"
+        },
+        {
+          "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/1e/fb/801efb38-a805-ad3f-dab4-86ed397e9ca2/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1200x630wa.png",
+          "checkedAt": "2026-12-24T15:06:56Z",
+          "independenceGroup": "La Banque Postale official brand publications and supplied artwork",
+          "kind": "third-party",
+          "observation": "The French App Store listing linked by the bank's official mobile page identifies La Banque Postale as the developer. Its primary app art visibly uses the cyan three-piece bird and navy name on a white tile, consistent with the active retail site. This is raster context only and does not establish a backing for the extracted bird or replace its vector geometry.",
+          "url": "https://apps.apple.com/fr/app/la-banque-postale-mon-compte/id409362880"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T15:07:40Z",
+          "independenceGroup": "La Banque Postale official brand publications and supplied artwork",
+          "kind": "third-party",
+          "observation": "The Commons page dates this lockup upload to March 2, 2022 and explicitly credits a previous official bank SVG path. It is a dated mirror, not an independent original or a separately released emblem.",
+          "url": "https://commons.wikimedia.org/wiki/File%3ALogo_La_Banque_postale_2022.svg"
+        }
+      ],
+      "status": "open",
+      "taskKey": "70c5d19869e918be19bf0e0a8cacb467971d87c0e6943d173228db6ae0fdd334",
+      "verification": {
+        "checkedAt": "2026-12-24T15:13:12.869870Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "8a87fd4afb6743b81725e6fc9292531363b1acbe667f4e4578db704ee8b63507",
+        "xmlSha256": "d93f987211430b97800f1ee0c18032ccde221c86e01cabe5deff27d10585f0c3"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "70c5d19869e918be19bf0e0a8cacb467971d87c0e6943d173228db6ae0fdd334",
+      "outcome": "published",
+      "processedAt": "2026-12-24T15:09:14.974505Z",
+      "publication": {
+        "candidateIconHash": "8a87fd4afb6743b81725e6fc9292531363b1acbe667f4e4578db704ee8b63507",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "1237d3bd41c1773b75a289e4fc928ab40905cab21f3b359e4ff3988dbc3b35eb",
+          "head": "bank-icon-maintenance/16287",
+          "headCommit": "92841c5afe1ea933620d5fb36216a86838bf7ef2",
+          "number": 245,
+          "observedAt": "2026-12-24T15:24:37.327825Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: La Banque Postale (Company.id 16287)",
+          "url": "https://github.com/zenmoney/banks/pull/245"
+        }
+      },
+      "reason": "The frozen catalog record for La Banque Postale (FR, ID 16287) has no baseline icon. The active French retail bank's official header publishes an Illustrator SVG whose blue three-part postal bird is a complete path separate from the bank-name lettering. The unchanged bird geometry and its original light-header paint supply a suitable first-addition source; the complete downloaded lockup is not suitable as the final icon.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
