@@ -1,0 +1,180 @@
+{
+  "lastAttemptAt": "2026-12-24T14:12:21.015534Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16297/assessed-135949241dbb230428d6d2d5a178959ae6d8056cd3853c549118d3eabe13bb94.json",
+        "sha256": "135949241dbb230428d6d2d5a178959ae6d8056cd3853c549118d3eabe13bb94"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The operating bank actively uses this exact positive artwork on the current Irish retail homepage. Its current header shield, declared favicon, and current Irish mobile banking app also use the three-chevron symbol, albeit in different presentations. Nothing in the catalog metadata identifies this as a historical record.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The catalog’s Bank of Ireland name, Irish country and official domain match the current Irish personal-banking homepage, Irish App Store developer, and regulator’s resident credit-institution entry. The original positive art is used directly on that consumer site and applies to this catalog record, not only to a holding company, foreign operation or predecessor.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The bank’s live asset and DOM are primary evidence of original geometry and exact current positive use. Apple’s Irish storefront corroborates current retail product and text-free emblem use, but the app artwork is bank-supplied, not independent vector authorship. The Central Bank independently corroborates operating Irish-bank identity. Adworld documents the earlier styling and recent platform and is not counted twice for independence.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The selected official source is a stacked lockup but its complete three-chevron emblem is isolated by three contiguous terminal path subpaths, separate from all wordmark geometry. The outlined original mark is near-square, without a required enclosing contour in this positive variant. Preserve the factory blue fill and open spaces and omit the accompanying text. White is the exact live context for this positive artwork; any needed catalog field would address dark contrast, not alter the emblem or represent the different shield/app variants.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/65244d93999faa76c3670df164325da130f5c8102caed635f622d37d15465fa5.json",
+        "sha256": "65244d93999faa76c3670df164325da130f5c8102caed635f622d37d15465fa5"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "All three saturated blue chevrons, their tapered ends and clear internal gaps are intact; the bank name and different shield are absent.",
+        "faithful": true,
+        "iconHash": "4d65a85f79b29b5f74eb618695b4d3414e64286250b427f7499169db345ddb50",
+        "path": "evidence/16297/candidate-4d65a85f79b29b5f74eb618695b4d3414e64286250b427f7499169db345ddb50.svg",
+        "proportionsJudgement": "The full emblem is centered, with clear circular clearance all around. All three bands remain distinct at 24/32/48 px.",
+        "rationale": "Add the source-supported standalone symbol to the existing bank record, whose icon is absent at the frozen base.",
+        "role": "symbol",
+        "sha256": "4d65a85f79b29b5f74eb618695b4d3414e64286250b427f7499169db345ddb50",
+        "sourceAssetUrl": "https://boi-public-assets.s3-eu-west-1.amazonaws.com/images/logos/bank-of-ireland-logo-new-branding-positive.svg",
+        "sourceUrl": "https://www.bankofireland.com/",
+        "transforms": [
+          "Isolated the three terminal chevron subpaths, preserving the #00f fill and evenodd rule. Removed the name, translated the complete emblem by (-28.0495, +7.0005) into a 40-unit square without rescaling, and added a centered white circle. No clipping; the shield variant is not used.",
+          "SVGO 4.1.0, config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e, 727 B working to 699 B trial. Selected trial SHA-256 4d65a85f79b29b5f74eb618695b4d3414e64286250b427f7499169db345ddb50 following matching independent light/dark renders at 162/48/32/24 px."
+        ],
+        "variant": "Positive blue chevrons in the current Irish retail footer, with a white circular catalog field for contrast.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "First addition: the frozen record has no icon.svg; the exact final frames show the proposed standalone symbol, with no baseline frame."
+      },
+      "candidateIconHash": "4d65a85f79b29b5f74eb618695b4d3414e64286250b427f7499169db345ddb50",
+      "checkedAt": "2026-12-24T14:12:21.015534Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "88ec68af4fed9b4e6d0197d07921460b2300a2e1cf0e906a9cfc95a2cd49508e",
+        "head": "bank-icon-maintenance/add-missing-AUNj1R-16297",
+        "headCommit": "c73852163d502d665f641277e3947c74839015c6",
+        "number": 236,
+        "observedAt": "2026-12-24T14:25:00.433981Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Bank of Ireland (Company.id 16297)",
+        "url": "https://github.com/zenmoney/banks/pull/236"
+      },
+      "reason": "The frozen catalog has no icon for Company.id 16297. The Irish Bank of Ireland retail homepage serves an original positive SVG containing the complete blue three-chevron emblem, separately identifiable from the bank name. The bank also uses shield and reversed mobile presentations; both corroborate the recurring chevrons but are not the selected artwork.",
+      "reviewPackage": {
+        "path": "evidence/16297/candidate-d4d73d4ec6b573b4190d46fd312aae51d98b521f3f38ffe55c842cf78e9f4c6d.json",
+        "sha256": "d4d73d4ec6b573b4190d46fd312aae51d98b521f3f38ffe55c842cf78e9f4c6d"
+      },
+      "sourceCandidate": {
+        "iconHash": "fe1bb9a358eedfce0d51337a29c33f5a8b5e63196e2dc974e53c70a1a534bb7d",
+        "path": "evidence/16297/research-7605067a80554151a21f786ce0aa882a/fetch-956f4f2488b240ba89959f1fe60f55a3/attempt-1/body.bin",
+        "rationale": "Direct bank-hosted outline SVG in live use on the Irish retail homepage. Select only the three closed chevron subpaths beginning at the absolute M61.522.666 in the final path; preserve the two later relative m subpath starts and all drawing commands, #0000FF paint and even-odd rule. Leave the downloaded source untouched and exclude all accompanying wordmark contours. The contemporaneous shield and reversed mobile art are context only.",
+        "retrieval": {
+          "path": "evidence/16297/research-7605067a80554151a21f786ce0aa882a/fetch-956f4f2488b240ba89959f1fe60f55a3/receipt.json",
+          "sha256": "3971ee34618c6f5c9faf9f331e332e82d19fcdf2d1d8e642a52259e3312edb49"
+        },
+        "sourceAssetUrl": "https://boi-public-assets.s3-eu-west-1.amazonaws.com/images/logos/bank-of-ireland-logo-new-branding-positive.svg",
+        "sourceUrl": "https://www.bankofireland.com/"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://boi-public-assets.s3-eu-west-1.amazonaws.com/images/logos/bank-of-ireland-logo-new-branding-positive.svg",
+          "checkedAt": "2026-12-24T14:08:34Z",
+          "independenceGroup": "Bank of Ireland official retail and corporate web publishing",
+          "kind": "official",
+          "observation": "The live Irish retail homepage title is Bank of Ireland - Right with you. Its footer loads this exact stacked blue logo in an image labelled Bank of Ireland logo, on a white background. The header links to 365 online and the footer identifies Central Bank of Ireland regulation. The downloaded bank-hosted SVG has no backing and has the three stacked swept chevrons above the separate name; the three terminal closed subpaths in the third path are the complete emblem. The same SVG was observed on the official Press Images page, distinct from its downloadable stacked press JPEG.",
+          "url": "https://www.bankofireland.com/"
+        },
+        {
+          "assetUrl": "https://www.bankofireland.com/app/uploads/assets/BOI-logo-shield-blue-rgb-stacked.svg",
+          "checkedAt": "2026-12-24T14:08:34Z",
+          "independenceGroup": "Bank of Ireland official retail and corporate web publishing",
+          "kind": "official",
+          "observation": "The header uses a different contemporaneous vector: a pointed blue shield containing the white chevrons and a separate two-line bank name. It confirms the three-chevron emblem but is a lockup, not the selected text-free mark; its shield contour is meaningful.",
+          "url": "https://www.bankofireland.com/"
+        },
+        {
+          "assetUrl": "https://boi-public-assets.s3-eu-west-1.amazonaws.com/images/icons/favicon-96x96.png",
+          "checkedAt": "2026-12-24T14:10:01Z",
+          "independenceGroup": "Bank of Ireland official retail and corporate web publishing",
+          "kind": "official",
+          "observation": "The retail page declares this favicon. The downloaded image shows white chevrons in a blue shield without accompanying text. It reinforces that the chevrons identify the bank without its name, but it is raster, uses different composition from the shield header, and is not a geometry source.",
+          "url": "https://www.bankofireland.com/"
+        },
+        {
+          "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/37/ed/6437ed52-9618-7958-9ee6-0cf2e6af13d6/Placeholder.mill/400x400Icon.ApSiOS01-75.jpg",
+          "checkedAt": "2026-12-24T14:10:01Z",
+          "independenceGroup": "Apple Ireland storefront, app artwork supplied by Bank of Ireland",
+          "kind": "third-party",
+          "observation": "Apple’s Ireland storefront lists Bank of Ireland as developer of Bank of Ireland Mobile Banking and version 7.0.25 dated 22 December 2026. The displayed app image has three white chevrons on a blue rounded square with shading, visibly without separate lettering. It corroborates present Irish retail emblem use, not the positive SVG’s exact colourway or any circle treatment; no raster geometry is used.",
+          "url": "https://apps.apple.com/ie/app/bank-of-ireland-mobile-banking/id520821023"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:10:01Z",
+          "independenceGroup": "Central Bank of Ireland regulator",
+          "kind": "third-party",
+          "observation": "The Central Bank of Ireland’s list of credit institutions resident in the Republic of Ireland, with data as at end-September 2026, lists The Governor and Company of the Bank of Ireland. This corroborates the operating Irish bank entity, not the logo artwork.",
+          "url": "https://www.centralbank.ie/docs/default-source/statistics/data-and-analysis/credit-and-banking-statistics/bank-balance-sheets/credit-institutions-resident-in-the-republic-of-ireland88f816144644629bacc1ff0000269695.pdf"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:10:01Z",
+          "independenceGroup": "Adworld Irish trade press",
+          "kind": "third-party",
+          "observation": "The report dated 31 January 2020 says the refreshed identity kept the chevron emblem and adopted a more vibrant blue. This explains the styling; current use comes from the live bank page rather than the report’s date.",
+          "url": "https://www.adworld.ie/2020/01/31/bank-of-ireland-unveils-new-brand-identity-and-launches-new-mortgage-campaign/"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:10:01Z",
+          "independenceGroup": "Adworld Irish trade press",
+          "kind": "third-party",
+          "observation": "The report dated 27 March 2026 identifies Right With You as the bank’s new long-term brand platform. It does not establish that the chevrons were superseded. The current retail page still uses those chevrons in both lockups.",
+          "url": "https://www.adworld.ie/2026/03/27/bank-of-ireland-launches-new-brand-platform-with-four-new-campaigns/"
+        }
+      ],
+      "status": "open",
+      "taskKey": "9ef9229744ac6765f157d6656cf87a1a997aff47cba396de2db9fe81a51c861f",
+      "verification": {
+        "checkedAt": "2026-12-24T14:20:03.466508Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "4d65a85f79b29b5f74eb618695b4d3414e64286250b427f7499169db345ddb50",
+        "xmlSha256": "c420a128fa70c3cd03ab3e908a44805d7064acb1ef8de8d96387391367cc651b"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "9ef9229744ac6765f157d6656cf87a1a997aff47cba396de2db9fe81a51c861f",
+      "outcome": "published",
+      "processedAt": "2026-12-24T14:12:21.015534Z",
+      "publication": {
+        "candidateIconHash": "4d65a85f79b29b5f74eb618695b4d3414e64286250b427f7499169db345ddb50",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "88ec68af4fed9b4e6d0197d07921460b2300a2e1cf0e906a9cfc95a2cd49508e",
+          "head": "bank-icon-maintenance/add-missing-AUNj1R-16297",
+          "headCommit": "c73852163d502d665f641277e3947c74839015c6",
+          "number": 236,
+          "observedAt": "2026-12-24T14:25:00.433981Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Bank of Ireland (Company.id 16297)",
+          "url": "https://github.com/zenmoney/banks/pull/236"
+        }
+      },
+      "reason": "The frozen catalog has no icon for Company.id 16297. The Irish Bank of Ireland retail homepage serves an original positive SVG containing the complete blue three-chevron emblem, separately identifiable from the bank name. The bank also uses shield and reversed mobile presentations; both corroborate the recurring chevrons but are not the selected artwork.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
