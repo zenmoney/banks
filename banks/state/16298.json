@@ -1,0 +1,180 @@
+{
+  "lastAttemptAt": "2026-12-24T14:14:32.994481Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16298/assessed-abfacebd905e7df79d8db95662a63289028c29fbeb7ec26263ea50ac1558aba1.json",
+        "sha256": "abfacebd905e7df79d8db95662a63289028c29fbeb7ec26263ea50ac1558aba1"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The bank's November 2026 Retail Update is contemporaneous bank use of the full-color emblem; the September 2026 mission profile publishes the same emblem for the Dutch bank. The active app uses a different wordmark-only presentation and does not displace the contemporaneous corporate design evidence.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The pinned NL Rabobank record's title and Rabobank.nl website agree with DNB's trade names for Coöperatieve Rabobank U.A. and the identically named Dutch participant on RVO page 19. The bank is an active legal entity and an active bank brand; this is a current catalog record, not a former bank, parent substitution or a Belgian variant.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "DNB independently establishes the regulated Dutch entity; RVO's 2026 mission booklet corroborates current applicability, and the bank's authored 2026 report establishes actual bank use. The vector archive supplies original vector geometry; it is not independent evidence of current bank operations. The historical article and app listing are Rabobank sources and are used for separate claims, not counted as independent confirmations.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The complete person-on-sundial symbol is an integral, distinct vector emblem inside the retrieved transparent stacked lockup. Its figure, orange beveled disc, white directional marks and shadow match the current corporate design. It can occupy a square cell without the separated Rabobank name; the orange disc itself is emblem geometry, not a backing. The source has no backing or attached text in the emblem portion; preserve its contours and check dark-theme figure legibility before accepting the final presentation.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/0d8a8885ce144fa6ea0e73bf64c5321f8280830b96cf40d5292d3b156d565ea7.json",
+        "sha256": "0d8a8885ce144fa6ea0e73bf64c5321f8280830b96cf40d5292d3b156d565ea7"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The blue walking figure, warm perimeter edge, white compass lines and ticks, orange bevel and diagonal cast shadow match the source.",
+        "faithful": true,
+        "iconHash": "91704c1c80e1649adbef08e48b6bce988b8866218eb0773370f1080e9564c7fb",
+        "path": "evidence/16298/candidate-91704c1c80e1649adbef08e48b6bce988b8866218eb0773370f1080e9564c7fb.svg",
+        "proportionsJudgement": "The figure and oval dial fit with clear space on all sides. At 24 px, the dial highlights simplify and the dark blue is subdued, but the warm outline, figure and bright dial remain recognizable; larger previews show more detail.",
+        "rationale": "Add the source-supported standalone symbol to the existing bank record, whose icon is absent at the frozen base.",
+        "role": "symbol",
+        "sha256": "91704c1c80e1649adbef08e48b6bce988b8866218eb0773370f1080e9564c7fb",
+        "sourceAssetUrl": "https://logo-index.com/wp-content/uploads/2026/05/rabobank.svg",
+        "sourceUrl": "https://logo-index.com/banking-and-finance/rabobank/",
+        "transforms": [
+          "Removed only the separate wordmark. Set a square viewBox 185.125 73.25 188 188 with original emblem geometry, including all 18 paths and four gradients unchanged. No backing, clipping, recoloring or path scaling.",
+          "SVGO 4.1.0, config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e: 31345 B working, 35741 B trial. Both independently rendered on light/dark; kept the smaller working file, SHA-256 91704c1c80e1649adbef08e48b6bce988b8866218eb0773370f1080e9564c7fb."
+        ],
+        "variant": "Full-color Dutch corporate sundial, figure and compass with original transparent exterior.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "First addition: the frozen record has no icon.svg; the exact final frames show the proposed standalone symbol, with no baseline frame."
+      },
+      "candidateIconHash": "91704c1c80e1649adbef08e48b6bce988b8866218eb0773370f1080e9564c7fb",
+      "checkedAt": "2026-12-24T14:14:32.994481Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "fd300a41e83293e90de6c3c934adc460ee289856ac72b0792a5a1e10afeb9ebf",
+        "head": "bank-icon-maintenance/add-missing-AUNj1R-16298",
+        "headCommit": "ca7b0fd99e31a2aba67dfac7095d05a656bb76dc",
+        "number": 237,
+        "observedAt": "2026-12-24T14:26:33.881145Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Rabobank (Company.id 16298)",
+        "url": "https://github.com/zenmoney/banks/pull/237"
+      },
+      "reason": "Company 16298 is the existing Dutch Rabobank record and its pinned icon baseline is absent. The dark-blue figure on an orange sundial/compass is still used in Rabobank's November 2026 Retail Update and the September 2026 Dutch trade mission profile. The complete emblem is separable from its accompanying lettering in the retrieved transparent SVG lockup. The contemporary blue app artwork is a different product-specific wordmark treatment, not evidence that the corporate emblem is retired.",
+      "reviewPackage": {
+        "path": "evidence/16298/candidate-7304f50f6e0d9ce977a7b9196ade95dee62e85c4480993386b3fc8fe32549466.json",
+        "sha256": "7304f50f6e0d9ce977a7b9196ade95dee62e85c4480993386b3fc8fe32549466"
+      },
+      "sourceCandidate": {
+        "iconHash": "0dd3c289c62623ba42d1cf02edc3efb567d8f55943440c372ef816a22b584818",
+        "path": "evidence/16298/research-60cb602285bd407d919b4ca2a7842234/fetch-ed5578835bac4f049deb4b0aa57d7c0b/attempt-1/body.bin",
+        "rationale": "First addition using the complete original sundial emblem from the retrieved SVG. The figure, orange compass, shadows and small negative-space features remain intact. Only the separately authored Rabobank wordmark and incidental transparent padding are excluded in the working render; neither the app icon nor the full wordmark lockup fits this catalog's emblem role.",
+        "retrieval": {
+          "path": "evidence/16298/research-60cb602285bd407d919b4ca2a7842234/fetch-ed5578835bac4f049deb4b0aa57d7c0b/receipt.json",
+          "sha256": "169c03f3b0b80a513c600bdc1673c695cace82b2aaecfdc2cbc20e7ba010ad54"
+        },
+        "sourceAssetUrl": "https://logo-index.com/wp-content/uploads/2026/05/rabobank.svg",
+        "sourceUrl": "https://logo-index.com/banking-and-finance/rabobank/"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://logo-index.com/wp-content/uploads/2026/05/rabobank.svg",
+          "checkedAt": "2026-12-24T14:12:26Z",
+          "independenceGroup": "Logo Index vector archive",
+          "kind": "third-party",
+          "observation": "The page serves a transparent stacked Rabobank SVG lockup. The complete emblem shows the walking dark-blue figure with warm edge, white compass rose and ticks, layered orange disc, bevel and cast shadow. Its layered curve paths, purpose-made gradients, and distinct wordmark path preserve the original vector artwork, not a raster embedding or a traced silhouette. The complete contours and detail placements agree with the bank's recent publication and the Dutch mission profile. The asset is an archive copy, not a claimed first-party download.",
+          "url": "https://logo-index.com/banking-and-finance/rabobank/"
+        },
+        {
+          "assetUrl": "https://agfstorage.blob.core.windows.net/misc/W360_nl/2026/11/11/Rabobank.pdf?versionId=2026-11-11T07%3A17%3A06.2281195Z",
+          "checkedAt": "2026-12-24T14:12:54Z",
+          "independenceGroup": "Rabobank corporate publications",
+          "kind": "official",
+          "observation": "Rabobank's Dutch-language Retail Update dated November 2026, mirrored by a trade publisher, places the full-color figure and orange compass disc at the right of its wordmark on the cover. On inspection, the walking stance, compass and ticks, orange bevel and diagonal shadow are retained. The PDF is current-use and visual evidence, not the candidate geometry source.",
+          "url": "https://agfstorage.blob.core.windows.net/misc/W360_nl/2026/11/11/Rabobank.pdf?versionId=2026-11-11T07%3A17%3A06.2281195Z"
+        },
+        {
+          "assetUrl": "https://www.rvo.nl/sites/default/files/2026-09/FINAL%20Missiebook%20Economische%20Missie%20Belgi%C3%AB%202026.pdf",
+          "checkedAt": "2026-12-24T14:12:54Z",
+          "independenceGroup": "Netherlands Enterprise Agency",
+          "kind": "third-party",
+          "observation": "Page 19 of the Netherlands Enterprise Agency's September 2026 trade mission booklet explicitly identifies Coöperatieve Rabobank U.A., its Utrecht address and Rabobank.nl, describes active banking for individuals and businesses, and places the full-color orange-and-blue sundial over the Rabobank wordmark. The fact that this is a mission to Belgium does not change the Dutch origin of the organization profiled.",
+          "url": "https://www.rvo.nl/sites/default/files/2026-09/FINAL%20Missiebook%20Economische%20Missie%20Belgi%C3%AB%202026.pdf#page=19"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:12:54Z",
+          "independenceGroup": "De Nederlandsche Bank public register",
+          "kind": "third-party",
+          "observation": "The Dutch central bank's public register identifies Coöperatieve Rabobank U.A. (B0600, chamber of commerce 30046259), lists Rabobank and Rabobank Nederland among its trade names and classifies it as a bank and payment institution in the Netherlands.",
+          "url": "https://www.dnb.nl/openbaar-register/registerdetailpagina?registerCode=WFTDG&relationNumber=B0600"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:12:54Z",
+          "independenceGroup": "Rabobank corporate publications",
+          "kind": "official",
+          "observation": "Rabobank's corporate-history article by its Head of Corporate History credits Newell en Sorell with the figurative design and explains that the moving human represents the customer and the circular object is both a compass and a sundial. The article history identifies the emblem but is not the sole evidence of current use.",
+          "url": "https://rabo.elements.memorix.nl/artikelen/de-evolutie-van-het-beeldmerk-van-abstracte-lijn-naar-mensfiguur"
+        },
+        {
+          "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/26/99/462699ea-83ae-769a-f822-a358a1c85868/Placeholder.mill/400x400Icon.ApSiOS01-75.webp",
+          "checkedAt": "2026-12-24T14:12:54Z",
+          "independenceGroup": "Rabobank Nederland app listing",
+          "kind": "official",
+          "observation": "The Netherlands App Store lists current finance app version 8.3.0 dated 10 November 2026 from Rabobank Nederland. Its blue rounded-square icon contains a white Rabobank wordmark and no sundial. This is retail-app-specific use; no claim is made that the candidate is the store icon or has a bank-issued circular backing.",
+          "url": "https://apps.apple.com/nl/app/rabobank/id346790636"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:12:54Z",
+          "independenceGroup": "Rabobank corporate publications",
+          "kind": "official",
+          "observation": "The official media-kit transfer received HTTP 403 and timed out; isolated headless Chromium reached an error page titled Looks like something went wrong. The dedicated Dutch press page also returned 403. The candidate is not represented as coming from the inaccessible media kit.",
+          "url": "https://www.rabobank.com/about-us/press/media-kit"
+        }
+      ],
+      "status": "open",
+      "taskKey": "eab27d8e48d68cd406d8662c23e4720a19cbea6b3ee9ade5bdfe67ad267c6e0b",
+      "verification": {
+        "checkedAt": "2026-12-24T14:20:04.012621Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "91704c1c80e1649adbef08e48b6bce988b8866218eb0773370f1080e9564c7fb",
+        "xmlSha256": "264b887295d22b90d30380a83263a8f90f6c0cc5b8236ff99a8ba9f7d84b4065"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "eab27d8e48d68cd406d8662c23e4720a19cbea6b3ee9ade5bdfe67ad267c6e0b",
+      "outcome": "published",
+      "processedAt": "2026-12-24T14:14:32.994481Z",
+      "publication": {
+        "candidateIconHash": "91704c1c80e1649adbef08e48b6bce988b8866218eb0773370f1080e9564c7fb",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "fd300a41e83293e90de6c3c934adc460ee289856ac72b0792a5a1e10afeb9ebf",
+          "head": "bank-icon-maintenance/add-missing-AUNj1R-16298",
+          "headCommit": "ca7b0fd99e31a2aba67dfac7095d05a656bb76dc",
+          "number": 237,
+          "observedAt": "2026-12-24T14:26:33.881145Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Rabobank (Company.id 16298)",
+          "url": "https://github.com/zenmoney/banks/pull/237"
+        }
+      },
+      "reason": "Company 16298 is the existing Dutch Rabobank record and its pinned icon baseline is absent. The dark-blue figure on an orange sundial/compass is still used in Rabobank's November 2026 Retail Update and the September 2026 Dutch trade mission profile. The complete emblem is separable from its accompanying lettering in the retrieved transparent SVG lockup. The contemporary blue app artwork is a different product-specific wordmark treatment, not evidence that the corporate emblem is retired.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
