@@ -1,0 +1,8 @@
+--- /dev/null
++++ candidate/16288/icon.svg
+@@ -0,0 +1,5 @@
++<svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42.0002 42.0002">
++    <path fill="#e60028" d="M0 0h42.0002v18.9001H0z"/>
++    <path d="M0 23.0999h42.0002V42H0z"/>
++    <path fill="#fff" d="M0 18.9h42.0002v4.2H0z"/>
++</svg>
