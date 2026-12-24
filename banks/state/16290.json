@@ -1,0 +1,185 @@
+{
+  "lastAttemptAt": "2026-12-24T14:38:08.362777Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16290/assessed-60705975ac5cd7d9026306c784f47adcb4c5f21512d681c019d39d1c82010956.json",
+        "sha256": "60705975ac5cd7d9026306c784f47adcb4c5f21512d681c019d39d1c82010956"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The Athens-based current Eurobank Mobile App, updated in December 2026 in Google Play, and its Greek App Store listing visibly display the same emblem as the retrieved original November 2021 site SVG.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The record's Eurobank title, GR country and eurobank.gr domain match the Greek retail developer and website in the product listings. ECB evidence identifies the active same-country Eurobank S.A. and shows that it survived the absorption of its former Holdings parent.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "Commons preserves the bank-attributed site vector, while the separate current retail app publishing channel corroborates recognizable standalone use. Apple and Google host the same bank-supplied product artwork and are counted as one publisher family. ECB is independent evidence of the legal entity and lifecycle only. The editorial source repeats the bank's launch and is not counted as independent vector provenance.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The lockup has a complete, naturally separable standalone symbol: two #ea002a shapes form an open triangular motif on a transparent canvas with no lettering within the emblem. The bank independently uses the same red symbol without a wordmark on its Greek retail app tile. Start from the transparent original lockup emblem without inventing another backing; confirm legibility and complete fit at final render. The rounded white storefront tile is contextual evidence, not a circular-avatar or final-platform pass.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/717653d7ed1f663e54bd48e0e16248bbbd7589c4c3d1c7aacc4d3400a4b64e81.json",
+        "sha256": "717653d7ed1f663e54bd48e0e16248bbbd7589c4c3d1c7aacc4d3400a4b64e81"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The red chevron, bent left contour, sharp ends and negative-space channels are preserved without the navy letters.",
+        "faithful": true,
+        "iconHash": "f5ddc0d6f517684befd030d93deaa574b146941514dffa336e58755828c552c3",
+        "path": "evidence/16290/candidate-f5ddc0d6f517684befd030d93deaa574b146941514dffa336e58755828c552c3.svg",
+        "proportionsJudgement": "The geometry is centered with transparent margins and neither side clipped beyond the original emblem edge. The red shape and open channels read at 24, 32 and 48 px on both canvases.",
+        "rationale": "The original bank-attributed lockup contains the current red Eurobank emblem confirmed by the Greek retail app. Both red contours can stand alone on either theme.",
+        "role": "Standalone bank symbol without the bank name or tagline",
+        "sha256": "f5ddc0d6f517684befd030d93deaa574b146941514dffa336e58755828c552c3",
+        "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Eurobank_logo_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurobank_logo_2021.svg",
+        "transforms": [
+          "Removed eight separate navy wordmark paths; preserved the two red original contours and effective clipping of the left contour.",
+          "Translated the complete emblem by (4.305, 5.5) without changing scale in a 34-unit square viewport.",
+          "SVGO 4.1.0 with frozen config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e tried 719 to 679 bytes. Selected SHA-256 f5ddc0d6f517684befd030d93deaa574b146941514dffa336e58755828c552c3: independent working and trial renders match at all checked sizes apart from a one-channel-level difference in one pixel at 48 px."
+        ],
+        "variant": "Transparent red two-part Eurobank symbol, with no additional white backing or wordmark.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "The frozen bank record has no icon.svg. This supplies the first bank symbol; there are no baseline images."
+      },
+      "candidateIconHash": "f5ddc0d6f517684befd030d93deaa574b146941514dffa336e58755828c552c3",
+      "checkedAt": "2026-12-24T14:38:08.362777Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "be570d2e7066aee8494bfb009bd69c3c7bd7f5d535743eb4e079c7fad1572c0b",
+        "head": "bank-icon-maintenance/16290",
+        "headCommit": "ddb06dee14a4bbd84eb959e71ae3fd01a1263dad",
+        "number": 240,
+        "observedAt": "2026-12-24T14:49:41.992838Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Eurobank (Company.id 16290)",
+        "url": "https://github.com/zenmoney/banks/pull/240"
+      },
+      "reason": "The pinned Greek Eurobank record has no icon. The red two-part geometric emblem in a bank-attributed original SVG lockup is independently corroborated as current for the Greek retail bank by its mobile storefront artwork. The full lockup is not suitable; its complete emblem, without the bank name, is suitable for preparation and exact-render review.",
+      "reviewPackage": {
+        "path": "evidence/16290/candidate-a0aabc886e079fee155ae59091af2870c7516afe56b49ebbca10eea29cf30076.json",
+        "sha256": "a0aabc886e079fee155ae59091af2870c7516afe56b49ebbca10eea29cf30076"
+      },
+      "sourceCandidate": {
+        "iconHash": "7558089effa447c6622b0f79b67acd6595bba0d870c726b96131762f69ef934d",
+        "path": "evidence/16290/research-dae88f992c624e52b75027794c8a7c6f/fetch-62115b838dba4e58af1646ae308d8279/attempt-1/body.bin",
+        "rationale": "Prepare the complete original red emblem without the separately drawn navy EUROBANK text. It is the mark of the active Greek retail bank and adds a first icon without changing metadata. Preserve both original red contours, the existing clip, proportions, and transparency; only isolate the emblem and fit it uniformly to the square cell on a separate working SVG.",
+        "retrieval": {
+          "path": "evidence/16290/research-dae88f992c624e52b75027794c8a7c6f/fetch-62115b838dba4e58af1646ae308d8279/receipt.json",
+          "sha256": "8aa11f241c85c00113e8e956ab09fca9a2b189867d461742aa5c4e4403c849fb"
+        },
+        "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Eurobank_logo_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "sourceMaterial": {
+          "path": "evidence/16290/source-material-d4de30d65d7742cebf2b6b6f5c37f0c1/material.json",
+          "sha256": "f2b88cba8e224c3c7ede13e63604b93166c58c6cb60855c85b22b773508aa047"
+        },
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurobank_logo_2021.svg"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Eurobank_logo_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+          "checkedAt": "2026-12-24T14:36:36Z",
+          "independenceGroup": "Wikimedia Commons mirror of Eurobank website SVG",
+          "kind": "third-party",
+          "observation": "Commons attributes the SVG to Eurobank and records its 11 November 2021 upload from the Greek eurobank.gr site. The original 174 × 23 SVG has a transparent canvas, two separate red filled paths at left and independent navy wordmark paths at right. Its visible red emblem agrees with the independently retrieved Greek retail app artwork. The original contains native curves, numeric paths and an emblem clip, not a raster or an asserted redraw.",
+          "url": "https://commons.wikimedia.org/wiki/File:Eurobank_logo_2021.svg"
+        },
+        {
+          "assetUrl": "https://play-lh.googleusercontent.com/mhwT4FDSCeEhG_oGyiXQojL_3kcgP8N9uzl3FMlAU30tSygwz5bh1AQeXRhBawJZQpDRzdIhUHpG3EpUoEq-cQ=s0-br30",
+          "checkedAt": "2026-12-24T14:36:36Z",
+          "independenceGroup": "Eurobank Greece mobile product artwork through its app storefronts",
+          "kind": "official",
+          "observation": "The bank-published Eurobank Mobile App listing identifies the developer as EUROBANK S.A. in Athens, Greece, links its Greek retail product page on eurobank.gr, and shows an update date of 11 December 2026. The fetched artwork displays the same two-part red emblem by itself on a white rounded app tile. This raster proves visible current Greek consumer use, not vector geometry or a circular bank avatar.",
+          "url": "https://play.google.com/store/apps/details?id=com.EurobankEFG"
+        },
+        {
+          "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/1e/ed/541eed35-58a9-6f69-ba31-f6b1485ceee7/AppIcon-0-0-1x_U007emarketing-0-11-0-0-sRGB-85-220.png/1200x630wa.png",
+          "checkedAt": "2026-12-24T14:36:36Z",
+          "independenceGroup": "Eurobank Greece mobile product artwork through its app storefronts",
+          "kind": "official",
+          "observation": "The Greek App Store listing names Eurobank Ergasias S.A. as the publisher, points to eurobank.gr and references this primary app image in its SoftwareApplication markup. The fetched image shows the same complete red open-triangular emblem alone on white. Another raster embedded in the same page belongs to a different Eurobank app and is not the primary listing artwork.",
+          "url": "https://apps.apple.com/gr/app/eurobank-mobile-app/id364587747"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:36:36Z",
+          "independenceGroup": "ECB Banking Supervision",
+          "kind": "third-party",
+          "observation": "The ECB December 2026 supervised entities list, PDF page 4, identifies Eurobank S.A. as a Greek credit institution, LEI 213800KGF4EFNUQKAT69. It is not evidence for artwork geometry.",
+          "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.listofsupervisedentities202612.en.pdf#page=4"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:36:36Z",
+          "independenceGroup": "ECB Banking Supervision",
+          "kind": "third-party",
+          "observation": "ECB page 84 records that the former Holdings entity merged into Eurobank S.A. on 12 December 2025; Eurobank S.A. continued as the directly supervised bank and became the top consolidated entity. The Greek bank did not become a historical record or require a Holdings identity substitution.",
+          "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.listofsupervisedentities202604.en.pdf?dea8b054403b83fd0fdd58a80e35473b=#page=84"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:36:36Z",
+          "independenceGroup": "Secondary reporting of Eurobank's November 2021 brand announcement",
+          "kind": "third-party",
+          "observation": "The editorial comparison dates the redesigned symbol and wordmark to the November 2021 bank announcement. It cites the bank's launch and reproduces the bank's pictures, so it is secondary historical context, not independent artwork provenance or evidence of today's use.",
+          "url": "https://rebrandlog.com/rebrand/eurobank-2021/"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:36:36Z",
+          "independenceGroup": "Eurobank Greek website access attempts",
+          "kind": "official",
+          "observation": "Verified HTTPS attempts to the bank homepage, English and Greek retail/app pages, 2021 identity release, recent press material and the indexed official logo lead returned HTTP 403. Their contents were not used as retrieved direct-artwork evidence; the Commons file supplies the vector and Greek product storefronts corroborate it.",
+          "url": "https://www.eurobank.gr/"
+        }
+      ],
+      "status": "open",
+      "taskKey": "39b179eadd04659b88ab517b34edf7dc9686ef3162559193b7d1dc9dfcd75fe7",
+      "verification": {
+        "checkedAt": "2026-12-24T14:43:12.167480Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "f5ddc0d6f517684befd030d93deaa574b146941514dffa336e58755828c552c3",
+        "xmlSha256": "7384a6d7bc5733495231d31b2206b745ed99e5109986997298812dca96433cf4"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "39b179eadd04659b88ab517b34edf7dc9686ef3162559193b7d1dc9dfcd75fe7",
+      "outcome": "published",
+      "processedAt": "2026-12-24T14:38:08.362777Z",
+      "publication": {
+        "candidateIconHash": "f5ddc0d6f517684befd030d93deaa574b146941514dffa336e58755828c552c3",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "be570d2e7066aee8494bfb009bd69c3c7bd7f5d535743eb4e079c7fad1572c0b",
+          "head": "bank-icon-maintenance/16290",
+          "headCommit": "ddb06dee14a4bbd84eb959e71ae3fd01a1263dad",
+          "number": 240,
+          "observedAt": "2026-12-24T14:49:41.992838Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Eurobank (Company.id 16290)",
+          "url": "https://github.com/zenmoney/banks/pull/240"
+        }
+      },
+      "reason": "The pinned Greek Eurobank record has no icon. The red two-part geometric emblem in a bank-attributed original SVG lockup is independently corroborated as current for the Greek retail bank by its mobile storefront artwork. The full lockup is not suitable; its complete emblem, without the bank name, is suitable for preparation and exact-render review.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
