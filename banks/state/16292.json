@@ -1,0 +1,153 @@
+{
+  "lastAttemptAt": "2026-12-24T14:35:46.897131Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16292/assessed-aaa644330d3aabd9053892718247888d8b0293cf0c71b7c992878c16a6fd2538.json",
+        "sha256": "aaa644330d3aabd9053892718247888d8b0293cf0c71b7c992878c16a6fd2538"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The 2023 Croatian announcement identifies the modernization; the live Croatian retail site still uses the same S and separate dot in its navigation brand and independently in its favicon. This establishes the operating local brand's current use, with no indication that this is a historical record.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The pinned HR record's own hostname identifies the current local retail brand as Erste banka / Erste & Steiermärkische Bank d.d., and its own Croatian identity announcement links the exact vector to this entity. The use is record-specific, not assumed from its similarity to an Austrian or group mark.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The dated identity release and the live site/favicons are separate kinds of evidence from one first-party Croatian bank publisher, not independent publishers. Their direct local role makes them stronger than group-logo mirrors. The Croatian National Bank listing was discovered but a direct request failed and is not relied on.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The lockup SVG contains the complete two-contour white S-and-dot emblem separately from the ERSTE lettering and Bank descriptor, and the same local website publishes the emblem alone in its favicon on the same #2870ED blue. The white mark needs that plain backing for light-theme contrast; a circle would be a catalog adaptation, not an observed official circular icon. The two paths, detached dot, internal gaps and relative geometry are source material; the type-1 placement and exact rendering remain to be checked.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/44b26cad08697dfd06bb32e342f39dd9d8194256d17710167590c3846eb48ab1.json",
+        "sha256": "44b26cad08697dfd06bb32e342f39dd9d8194256d17710167590c3846eb48ab1"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The detached dot, S silhouette and two rectangular openings remain distinct; no extra text or lost geometry.",
+        "faithful": true,
+        "iconHash": "57a30e83c5699d5dd4c183ffa228034a82f73ddd9161061f9a6a37713d245b3e",
+        "path": "evidence/16292/candidate-57a30e83c5699d5dd4c183ffa228034a82f73ddd9161061f9a6a37713d245b3e.svg",
+        "proportionsJudgement": "The whole two-part mark is centered with visible clearance from the circle. The white slots and dot remain readable at 24, 32 and 48 px on either theme.",
+        "rationale": "The bank-published Croatian identity lockup contains the complete current local Erste emblem. The live Croatian favicon confirms standalone white-on-blue use.",
+        "role": "Standalone bank symbol without the bank name or tagline",
+        "sha256": "57a30e83c5699d5dd4c183ffa228034a82f73ddd9161061f9a6a37713d245b3e",
+        "sourceAssetUrl": "https://cdn.erstegroup.com/content/dam/hr/ebc/www_erstebank_hr/gradani/multimedia/press/EBC_Special_screen.svg",
+        "sourceUrl": "https://www.erstebank.hr/hr/press/priopcenja-za-medije/2023/1/31/novi-vizualni-korporativni-identitet-erste-groupa-i-erste-banke",
+        "transforms": [
+          "Extracted both original white emblem paths with their internal spaces; omitted separate ERSTE and Bank lettering.",
+          "Applied uniform scale 0.53 and translation (-296.7468033167, -42.2358788967) to both paths, centering their complete visible bounds on the #2870ED circular catalog backing.",
+          "SVGO 4.1.0 with frozen config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e reduced 820 to 749 bytes. Selected SHA-256 57a30e83c5699d5dd4c183ffa228034a82f73ddd9161061f9a6a37713d245b3e after both-theme librsvg comparisons matched at 24, 32, 48 and 162 px."
+        ],
+        "variant": "White S-and-dot emblem on a blue catalog circle; the official favicon corroborates color and symbol, not a circular presentation.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "The frozen bank record has no icon.svg. This supplies the first bank symbol; there are no baseline images."
+      },
+      "candidateIconHash": "57a30e83c5699d5dd4c183ffa228034a82f73ddd9161061f9a6a37713d245b3e",
+      "checkedAt": "2026-12-24T14:35:46.897131Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "e29512066670d35fea44e27c88d917643905f674258d939bb31f3cd3fea21022",
+        "head": "bank-icon-maintenance/16292",
+        "headCommit": "7dbd1667d5a43df96ef5ce5a8e0db495fd591b4b",
+        "number": 238,
+        "observedAt": "2026-12-24T14:43:29.483772Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Erste (Company.id 16292)",
+        "url": "https://github.com/zenmoney/banks/pull/238"
+      },
+      "reason": "The frozen Croatian Erste record has no icon. The bank's own identity announcement supplies an original, local Illustrator vector with the complete current standalone S-and-dot emblem as its own two-path group; the live Croatian retail site also uses the same emblem alone and the same white-on-blue treatment in its favicon.",
+      "reviewPackage": {
+        "path": "evidence/16292/candidate-90776884bfd01ee5075ea4087906aef6403f3a179127cfd03ba36aadba86e260.json",
+        "sha256": "90776884bfd01ee5075ea4087906aef6403f3a179127cfd03ba36aadba86e260"
+      },
+      "sourceCandidate": {
+        "iconHash": "6abaa054fad8de39f21bbe593469e2ddf3ead987c6331ad6c2581bb842667cf6",
+        "path": "evidence/16292/research-7d35e542171f435e818de974066b5d42/fetch-bc9a01bdf0b0409984f0e5812978ea26/attempt-1/body.bin",
+        "rationale": "Use the bank's original Illustrator lockup as the geometry source. Isolate the two existing S-and-dot paths without any wordmark/descriptor, keep #FFFFFF contours and the supported #2870ED backing, then evaluate the full emblem at catalog size. The live favicon is corroboration only, never the geometry source.",
+        "retrieval": {
+          "path": "evidence/16292/research-7d35e542171f435e818de974066b5d42/fetch-bc9a01bdf0b0409984f0e5812978ea26/receipt.json",
+          "sha256": "394fa30759a4ed65a4951c389141514f9d6cc01c8481c9de40994fccdad2151e"
+        },
+        "sourceAssetUrl": "https://cdn.erstegroup.com/content/dam/hr/ebc/www_erstebank_hr/gradani/multimedia/press/EBC_Special_screen.svg",
+        "sourceMaterial": {
+          "path": "evidence/16292/source-material-85a6bff0c4bf4fa595fe9815167ee41e/material.json",
+          "sha256": "5c2aec61dd75d7455650b2ec8dfe58851f674457c1e4fed8df4c9764d9a58afd"
+        },
+        "sourceUrl": "https://www.erstebank.hr/hr/press/priopcenja-za-medije/2023/1/31/novi-vizualni-korporativni-identitet-erste-groupa-i-erste-banke"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://cdn.erstegroup.com/content/dam/hr/ebc/common/favicon.ico",
+          "checkedAt": "2026-12-24T14:34:35Z",
+          "independenceGroup": "Erste Bank Croatia first-party publications",
+          "kind": "official",
+          "observation": "The record's domain leads to the active Croatian retail page, which identifies its organization as Erste banka, legal name Erste & Steiermärkische Bank d.d., and offers accounts/cards, loans and branch/ATM services. Its live rel=icon and apple-touch-icon-precomposed reference the same 256px ICO. The decoded image shows only a white stylized S and separate white dot on a uniform #2870ED rounded blue field, with transparent corners. The ICO corroborates actual local icon use, placement and coloring, not vector geometry.",
+          "url": "https://www.erstebank.hr/hr/gradjanstvo"
+        },
+        {
+          "assetUrl": "https://cdn.erstegroup.com/content/dam/hr/ebc/www_erstebank_hr/gradani/multimedia/press/EBC_Special_screen.svg",
+          "checkedAt": "2026-12-24T14:34:35Z",
+          "independenceGroup": "Erste Bank Croatia first-party publications",
+          "kind": "official",
+          "observation": "The Croatian bank's 31 January 2023 corporate identity announcement explicitly includes Erste Bank in Croatia and explains the digitally optimized, monochrome redesign. It directly embeds this local Adobe Illustrator SVG. The rendered source is a white ERSTE Bank lockup, with a complete white Sparkassen-derived S-and-dot emblem separated in its own two-path group, on a #2870ED plain rounded rectangular field. The source is an original lockup, not a dedicated app icon or a raster trace.",
+          "url": "https://www.erstebank.hr/hr/press/priopcenja-za-medije/2023/1/31/novi-vizualni-korporativni-identitet-erste-groupa-i-erste-banke"
+        },
+        {
+          "assetUrl": "https://cdn.erstegroup.com/content/dam/hr/ebc/common/logos/erste-bank-white.svg",
+          "checkedAt": "2026-12-24T14:34:35Z",
+          "independenceGroup": "Erste Bank Croatia first-party publications",
+          "kind": "official",
+          "observation": "The live Croatian site's header and footer configuration references this original white vector lockup. The independently rendered SVG shows the same white S with its detached dot beside the ERSTE wordmark, corroborating that the mark in the dated press artwork remains in active use.",
+          "url": "https://www.erstebank.hr/hr/gradjanstvo"
+        }
+      ],
+      "status": "open",
+      "taskKey": "46dc134242c0611dfc0e8ee0073207182f3be58f51ed481e01f303e64c102686",
+      "verification": {
+        "checkedAt": "2026-12-24T14:40:50.682752Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "57a30e83c5699d5dd4c183ffa228034a82f73ddd9161061f9a6a37713d245b3e",
+        "xmlSha256": "83ca959db1910f2ff4fa5b07b28067038681944e6e040b748d7e1d67677e0de6"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "46dc134242c0611dfc0e8ee0073207182f3be58f51ed481e01f303e64c102686",
+      "outcome": "published",
+      "processedAt": "2026-12-24T14:35:46.897131Z",
+      "publication": {
+        "candidateIconHash": "57a30e83c5699d5dd4c183ffa228034a82f73ddd9161061f9a6a37713d245b3e",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "e29512066670d35fea44e27c88d917643905f674258d939bb31f3cd3fea21022",
+          "head": "bank-icon-maintenance/16292",
+          "headCommit": "7dbd1667d5a43df96ef5ce5a8e0db495fd591b4b",
+          "number": 238,
+          "observedAt": "2026-12-24T14:43:29.483772Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Erste (Company.id 16292)",
+          "url": "https://github.com/zenmoney/banks/pull/238"
+        }
+      },
+      "reason": "The frozen Croatian Erste record has no icon. The bank's own identity announcement supplies an original, local Illustrator vector with the complete current standalone S-and-dot emblem as its own two-path group; the live Croatian retail site also uses the same emblem alone and the same white-on-blue treatment in its favicon.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
