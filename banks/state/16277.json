@@ -1,7 +1,143 @@
 {
-  "lastAttemptAt": "2026-12-24T16:37:06.264608Z",
-  "lastAttemptResult": "error",
-  "proposals": [],
+  "lastAttemptAt": "2026-12-24T16:40:16.974258Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16277/assessed-3435d7d62ffd2b3a150eee6b4b22d573c5d096d8706816e2dcce951a1a4a8469.json",
+        "sha256": "3435d7d62ffd2b3a150eee6b4b22d573c5d096d8706816e2dcce951a1a4a8469"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The bank currently offers the RGB logo through its own Brand Portal and displays the same emblem/lockup variant in the live portal header. The active retail site and its mobile listing corroborate continued use of the bank and its equals-sign motif, not a transition date.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "Company.id 16277, country BE, and belfius.be match the operating Belgian Belfius retail bank. The domain itself carries the referenced retail site and Belfius Brand Portal; the linked app listing names Belfius Bank and a Brussels location.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The official Brand Portal and corporate header are first-party uses of the same visual system, not two independent authors. Apple is a separate distribution context for bank-supplied artwork and corroborates the active retail product and standalone motif, not the geometry or color of the press SVG; that comes from the bank's original artwork and official header use.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The original SVG's Calque_1 group contains the complete compact symbol independently of the separate Belfius lettering. Keep the #C30045 contour (three rounded corners and a squared lower-right) and both #FFFFFF bars; the contour is the emblem's meaningful outer shape, not a surrounding canvas or separable plain field. The original exterior is already transparent. The store artwork only corroborates standalone motif use, and is not a prescription for its app-specific rounding or finish.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/516673b74e1cf73e464f672f4e4154020048202ffb3d1a1a9e3dae8fbbb7494e.json",
+        "sha256": "516673b74e1cf73e464f672f4e4154020048202ffb3d1a1a9e3dae8fbbb7494e"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The official RGB reference and final both have the same three rounded crimson corners, squared lower-right corner, and two distinct rounded solid-white bars. There is no added boundary, mask, recoloring or filled cutout.",
+        "faithful": true,
+        "iconHash": "bf0d902a0388081a1015b35e5c019ea26fccaf680035acb4810173a06581b9b5",
+        "path": "evidence/16277/candidate-bf0d902a0388081a1015b35e5c019ea26fccaf680035acb4810173a06581b9b5.svg",
+        "proportionsJudgement": "The complete emblem fits the square area, without clipping or squeezing the bars. The crimson contour is recognizable on both backgrounds and its bars remain separate at 24, 32 and 48 px in resized diagnostics.",
+        "rationale": "Add the current Belfius emblem used in the official RGB lockup; the complete emblem is recognizable without the accompanying wordmark.",
+        "role": "Standalone Belfius symbol, with no wordmark or slogan.",
+        "sha256": "bf0d902a0388081a1015b35e5c019ea26fccaf680035acb4810173a06581b9b5",
+        "sourceAssetUrl": "https://www.belfius.be/about-us/dam/corporate/press-room/content-images/graphical-elements/Belfius-RGB.zip",
+        "sourceUrl": "https://www.belfius.be/about-us/en/press-room/media-gallery/brand-portal/",
+        "transforms": [
+          "Select all three emblem paths from the original lockup group; omit the separate wordmark and invisible guides, and carry the original CSS paints into direct path fills.",
+          "Frame the original 89.1 by 89.1 emblem bounds in a square viewport; no change to relative geometry, exterior alpha, or backing.",
+          "SVGO 4.1.0 with config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e reduced 553 to 485 bytes. Selected output SHA-256 bf0d902a0388081a1015b35e5c019ea26fccaf680035acb4810173a06581b9b5 after matching working and optimized librsvg renders on both themes."
+        ],
+        "variant": "Flat RGB emblem: original crimson asymmetrical contour and two solid white bars on a transparent exterior. This is the lockup's emblem, not the differently finished app-store edition or a plain-field backing.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "The frozen base contains no icon.svg; the new standalone emblem provides the first catalog icon for this metadata record. The final theme frames are additions, not before-and-after pairs."
+      },
+      "candidateIconHash": "bf0d902a0388081a1015b35e5c019ea26fccaf680035acb4810173a06581b9b5",
+      "checkedAt": "2026-12-24T16:40:16.974258Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "cfbfee393041638a46298098d2051ca8eaf67b66",
+        "bodySha256": "c037d500c8bbb39d65040d14937db5d78d4acf18d1f492fef871e8106b021ae7",
+        "head": "bank-icon-maintenance/16277",
+        "headCommit": "d4d8d24800cc0b0e0050b6606a43def698448d46",
+        "number": 253,
+        "observedAt": "2026-12-24T16:45:02.662414Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Belfius (Company.id 16277)",
+        "url": "https://github.com/zenmoney/banks/pull/253"
+      },
+      "reason": "The pinned Belgian Belfius record has no icon. The bank's current Brand Portal supplies original RGB vector artwork whose complete emblem is separable from the wordmark. The same flat crimson and white emblem is displayed in the official site's current header, and the bank's linked mobile listing independently displays the same motif as a standalone app mark in a different finish.",
+      "reviewPackage": {
+        "path": "evidence/16277/candidate-e65de0376fb37aa5d2cd88e242d5e1d115922dd1dd9db2f568d258cfac47fe7e.json",
+        "sha256": "e65de0376fb37aa5d2cd88e242d5e1d115922dd1dd9db2f568d258cfac47fe7e"
+      },
+      "sourceCandidate": {
+        "iconHash": "bfe44cd3fec4a6fd51026a6417c584f22985bafdac3c4d45079a842e51041eb4",
+        "path": "evidence/16277/research-f4e5a8f7fb8043968715db5a886a40f2/fetch-87c8f54791c0423c83a3c70f9f8f7ab6/attempt-1/body.bin",
+        "rationale": "First addition of the current Belfius symbol using the original three paths selected by group from the press lockup. Omit the separate lettering and invisible clear-space guides; use an emblem-aligned square viewport, inline the original fill colors and retain transparency outside the original contour. Do not round, redraw, add a backing or change the white paint to holes. The product artwork and favicon remain corroborating context only.",
+        "retrieval": {
+          "path": "evidence/16277/research-f4e5a8f7fb8043968715db5a886a40f2/fetch-87c8f54791c0423c83a3c70f9f8f7ab6/receipt.json",
+          "sha256": "fb8531ad2afe568073f040e036c9dc12ee436dfc65bb99074fce5cbcc233cca9"
+        },
+        "sourceAssetUrl": "https://www.belfius.be/about-us/dam/corporate/press-room/content-images/graphical-elements/Belfius-RGB.zip",
+        "sourceMaterial": {
+          "path": "evidence/16277/source-material-2c6260eb45d14161b3f5c7f3737a9493/material.json",
+          "sha256": "f2ee815f2823c1840211efdae357e083c77ce3a8a20d2c7410c1f20c370a1c8d"
+        },
+        "sourceUrl": "https://www.belfius.be/about-us/en/press-room/media-gallery/brand-portal/"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://www.belfius.be/about-us/dam/corporate/press-room/content-images/graphical-elements/Belfius-RGB.zip",
+          "checkedAt": "2026-12-24T16:29:13.827Z",
+          "independenceGroup": "Belfius official publications",
+          "kind": "official",
+          "observation": "Belfius's Brand Portal explicitly links the archive as its RGB logo. Its exact SVG member is an Illustrator-exported, path-based lockup, not a raster or a recreation. The original rendered SVG visibly separates the crimson emblem with two white rounded bars at left from the dark Belfius wordmark; the complete three-path emblem is in its own group.",
+          "url": "https://www.belfius.be/about-us/en/press-room/media-gallery/brand-portal/"
+        },
+        {
+          "assetUrl": "https://www.belfius.be/about-us/dam/corporate/other/logos/Belfius-logo.png/_jcr_content/renditions/cq5dam.web.600.600.png",
+          "checkedAt": "2026-12-24T16:30:23.829Z",
+          "independenceGroup": "Belfius official publications",
+          "kind": "official",
+          "observation": "The fetched Brand Portal header references this visible logo. The retrieved image shows the same flat crimson, three-rounded-corner contour with a squared lower-right corner and two rounded white bars, beside Belfius lettering. This corroborates live official use of the press-art variant; the PNG is not a geometry source.",
+          "url": "https://www.belfius.be/about-us/en/press-room/media-gallery/brand-portal/"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T16:28:27.984Z",
+          "independenceGroup": "Belfius official publications",
+          "kind": "official",
+          "observation": "The stored belfius.be domain resolves to the Belgian retail bank's Dutch-language site for accounts, cards, loans, saving and insurance. Its page data names Belfius Bank & Verzekeringen and links the Belfius Mobile listing, grounding the brand in the operating bank rather than a subsidiary or successor.",
+          "url": "https://www.belfius.be/site/retail/nl"
+        },
+        {
+          "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/e5/cf/96e5cf2b-50ff-5c7d-39ed-2da0985f0750/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1200x630wa.png",
+          "checkedAt": "2026-12-24T16:29:59.417Z",
+          "independenceGroup": "Apple App Store distribution of Belfius-supplied artwork",
+          "kind": "third-party",
+          "observation": "The App Store listing linked from Belfius's own retail site names Belfius Bank as publisher, and its page data gives a Brussels address. The retrieved listing artwork shows the two white rounded bars standalone on a red field with an all-rounded app silhouette and highlight finish. This is current standalone motif use, not a match for the exact flat vector contour or a source for new color, rounding, or effects.",
+          "url": "https://apps.apple.com/nl/app/belfius-mobile/id572835707"
+        },
+        {
+          "assetUrl": "https://www.belfius.be/about-us/etc/designs/belfius/img/favicon.ico",
+          "checkedAt": "2026-12-24T16:29:59.997Z",
+          "independenceGroup": "Belfius official publications",
+          "kind": "official",
+          "observation": "The header declares a 16/32/48 px ICO; the largest decoded tile shows just the two red bars on transparency. This is another standalone use of the motif, but a reduced-color tab variant and raster only, not the selected emblem.",
+          "url": "https://www.belfius.be/about-us/en/press-room/media-gallery/brand-portal/"
+        }
+      ],
+      "status": "open",
+      "taskKey": "f4fc49fbb19fa9edecad68801cd0c360a621e37101aba62fa0bbf1e02510cfaf",
+      "verification": {
+        "checkedAt": "2026-12-24T16:42:08.140134Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "bf0d902a0388081a1015b35e5c019ea26fccaf680035acb4810173a06581b9b5",
+        "xmlSha256": "4d61db47408ba9e722e1d2e605e20d43737af5eed2f34922f393aa1caed88e25"
+      }
+    }
+  ],
   "retiredLocalCandidates": [
     {
       "completion": {
@@ -143,23 +279,6 @@
   "schemaVersion": 1,
   "taskResults": [
     {
-      "completion": {
-        "candidateIconHash": "bf0d902a0388081a1015b35e5c019ea26fccaf680035acb4810173a06581b9b5",
-        "evidence": [
-          {
-            "path": "evidence/16277/publication-base-stop.json",
-            "sha256": "e6a9f89f2233d0a3c196b9833bf801106d954054175529ab3d0ac43636865cca"
-          },
-          {
-            "path": "evidence/16277/publication-reconciliation.json",
-            "sha256": "eab15cdbe0d33dc59f55e289cb50ea088e90181a117a18c7a67066479da6a411"
-          }
-        ],
-        "finishedAt": "2026-12-24T16:37:06.264608Z",
-        "outcome": "error",
-        "reason": "Target main advanced after the asset package was frozen. The writer rejected the stale base, reconciliation observed neither ref and no PR, and the installed preparation command only reuses the immutable stale package within this session.",
-        "stage": "publication"
-      },
       "history": [
         {
           "key": "f4fc49fbb19fa9edecad68801cd0c360a621e37101aba62fa0bbf1e02510cfaf",
@@ -169,12 +288,54 @@
           "review": null,
           "sourceMR": null,
           "task": "add-missing"
+        },
+        {
+          "completion": {
+            "candidateIconHash": "bf0d902a0388081a1015b35e5c019ea26fccaf680035acb4810173a06581b9b5",
+            "evidence": [
+              {
+                "path": "evidence/16277/publication-base-stop.json",
+                "sha256": "e6a9f89f2233d0a3c196b9833bf801106d954054175529ab3d0ac43636865cca"
+              },
+              {
+                "path": "evidence/16277/publication-reconciliation.json",
+                "sha256": "eab15cdbe0d33dc59f55e289cb50ea088e90181a117a18c7a67066479da6a411"
+              }
+            ],
+            "finishedAt": "2026-12-24T16:37:06.264608Z",
+            "outcome": "error",
+            "reason": "Target main advanced after the asset package was frozen. The writer rejected the stale base, reconciliation observed neither ref and no PR, and the installed preparation command only reuses the immutable stale package within this session.",
+            "stage": "publication"
+          },
+          "key": "f4fc49fbb19fa9edecad68801cd0c360a621e37101aba62fa0bbf1e02510cfaf",
+          "outcome": "error",
+          "processedAt": "2026-12-24T16:37:06.264608Z",
+          "reason": "Target main advanced after the asset package was frozen. The writer rejected the stale base, reconciliation observed neither ref and no PR, and the installed preparation command only reuses the immutable stale package within this session.",
+          "review": null,
+          "sourceMR": null,
+          "task": "add-missing"
         }
       ],
       "key": "f4fc49fbb19fa9edecad68801cd0c360a621e37101aba62fa0bbf1e02510cfaf",
-      "outcome": "error",
-      "processedAt": "2026-12-24T16:37:06.264608Z",
-      "reason": "Target main advanced after the asset package was frozen. The writer rejected the stale base, reconciliation observed neither ref and no PR, and the installed preparation command only reuses the immutable stale package within this session.",
+      "outcome": "published",
+      "processedAt": "2026-12-24T16:40:16.974258Z",
+      "publication": {
+        "candidateIconHash": "bf0d902a0388081a1015b35e5c019ea26fccaf680035acb4810173a06581b9b5",
+        "mr": {
+          "base": "main",
+          "baseCommit": "cfbfee393041638a46298098d2051ca8eaf67b66",
+          "bodySha256": "c037d500c8bbb39d65040d14937db5d78d4acf18d1f492fef871e8106b021ae7",
+          "head": "bank-icon-maintenance/16277",
+          "headCommit": "d4d8d24800cc0b0e0050b6606a43def698448d46",
+          "number": 253,
+          "observedAt": "2026-12-24T16:45:02.662414Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Belfius (Company.id 16277)",
+          "url": "https://github.com/zenmoney/banks/pull/253"
+        }
+      },
+      "reason": "The pinned Belgian Belfius record has no icon. The bank's current Brand Portal supplies original RGB vector artwork whose complete emblem is separable from the wordmark. The same flat crimson and white emblem is displayed in the official site's current header, and the bank's linked mobile listing independently displays the same motif as a standalone app mark in a different finish.",
       "review": null,
       "sourceMR": null,
       "task": "add-missing"
