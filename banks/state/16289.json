@@ -1,0 +1,181 @@
+{
+  "lastAttemptAt": "2026-12-24T14:37:38.345094Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16289/assessed-5dec55d055e8afd6d6672aebf0bd65e8720783d1923ee5c92633399c83f8b22e.json",
+        "sha256": "5dec55d055e8afd6d6672aebf0bd65e8720783d1923ee5c92633399c83f8b22e"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "Current Greek retail header placement and the bank's identity announcement establish active use; the credited designer independently documents the newly redrawn roundel and central emblem for the Greek bank.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "Metadata binds Company.id 16289, Alpha Bank, GR, and alpha.gr. The exact SVG serves the bank's Greek retail homepage and the bank's current identity page. The company profile confirms Greek customers and branch operations. The mark is for the general bank, not the mobile app product, a historical identity, a holding company, or another country's bank.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The Alpha Bank site, CSS and media kit are evidence from one publisher. Pentagram is a separate publisher and direct creator of the design, corroborating the applicable Greek identity and geometry; the bank homepage establishes live retail use and supplies the actual bytes.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "A self-contained, square original SVG shows only the complete navy bank emblem. Its irregular roundel is emblem geometry, not a backing. At 24, 32 and 48 px an independent source diagnostic shows legible detail against white and poor contrast against #121212. The actual Greek retail header and official press materials establish the supported navy-on-white presentation. A white backing sized for the intact emblem is warranted for dark theme legibility; any circle is a catalog adaptation, not an official round app icon.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/df9e1530b665d11d688ccc18c1e2de99a36d9d7cec9d7af98da4757d6d8420d8.json",
+        "sha256": "df9e1530b665d11d688ccc18c1e2de99a36d9d7cec9d7af98da4757d6d8420d8"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The slightly asymmetric rim, central axis, descending arm and original negative space are preserved. The separate white backing shows through the gaps without changing the two navy paths.",
+        "faithful": true,
+        "iconHash": "ca4016b31cf5002c998c19230a9f0955a0b3ce2512792f443a4d806afebb74d1",
+        "path": "evidence/16289/candidate-ca4016b31cf5002c998c19230a9f0955a0b3ce2512792f443a4d806afebb74d1.svg",
+        "proportionsJudgement": "The entire rim is centered with breathing room from the white circle edge; at 24, 32 and 48 px, the outline and central details remain distinct.",
+        "rationale": "The Greek Alpha Bank homepage publishes the current standalone navy emblem. The white field used in Greek retail and press artwork restores dark-theme contrast.",
+        "role": "Standalone bank symbol without the bank name or tagline",
+        "sha256": "ca4016b31cf5002c998c19230a9f0955a0b3ce2512792f443a4d806afebb74d1",
+        "sourceAssetUrl": "https://www.alpha.gr/-/media/DevUploaded/Rebranding/Logos/Header/n/alphabank_logo_v2__small.svg?iar=0&hash=73ED53432DBECE1FE591579BFC08FC6E",
+        "sourceUrl": "https://www.alpha.gr/",
+        "transforms": [
+          "Retained the two original #10038C paths and their internal gaps; added a separate white circle matching the official white context.",
+          "Applied uniform matrix(0.875 0 0 0.875 3.2481975 3.249969375) to both original paths to center the complete emblem on the circle.",
+          "SVGO 4.1.0 with frozen config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e tried 861 to 695 bytes. Selected SHA-256 ca4016b31cf5002c998c19230a9f0955a0b3ce2512792f443a4d806afebb74d1: kept exact source path coordinates rather than the rounded trial; the independent light and dark checks at 24, 32, 48 and 162 px showed no visible regression."
+        ],
+        "variant": "Original navy Alpha Bank symbol on a separate white circular catalog field; no official circular asset is claimed.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "The frozen bank record has no icon.svg. This supplies the first bank symbol; there are no baseline images."
+      },
+      "candidateIconHash": "ca4016b31cf5002c998c19230a9f0955a0b3ce2512792f443a4d806afebb74d1",
+      "checkedAt": "2026-12-24T14:37:38.345094Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "95ccef1e4a616c68f8904cae377df711e2bc7104db228877addee689c2aecca6",
+        "head": "bank-icon-maintenance/16289",
+        "headCommit": "135e1b0f37c2b351baa8e368b64072b866780188",
+        "number": 241,
+        "observedAt": "2026-12-24T14:51:56.873243Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Alpha Bank (Company.id 16289)",
+        "url": "https://github.com/zenmoney/banks/pull/241"
+      },
+      "reason": "The pinned Greek Alpha Bank record has no icon. Its active Greek personal-banking homepage publishes a genuine standalone vector of the current Alpha Bank emblem. The original navy mark is low contrast directly on the catalog dark field; the official Greek header and the press-kit artwork support the same navy emblem on white.",
+      "reviewPackage": {
+        "path": "evidence/16289/candidate-04f3b1cd6d41badef215435361949aa73d483bea07366b140b18493c39889a9e.json",
+        "sha256": "04f3b1cd6d41badef215435361949aa73d483bea07366b140b18493c39889a9e"
+      },
+      "sourceCandidate": {
+        "iconHash": "c8679e038230ad5902d67d7f25443eb12004a08cac0324d9e9f2921aa94a8750",
+        "path": "evidence/16289/research-808080d1070e44e29f34fb0ac693cb0d/fetch-36d328dddc4f4b1ca9628084691b58fc/attempt-1/body.bin",
+        "rationale": "First addition from the Greek bank's standalone official mobile header vector. Keep the actual navy ring and angular central axis, without letters or a redraw. Use the bank-supported white field as a separate circular catalog backing, not the reversed raster touch icon; verify the new presentation at actual sizes on both themes.",
+        "retrieval": {
+          "path": "evidence/16289/research-808080d1070e44e29f34fb0ac693cb0d/fetch-36d328dddc4f4b1ca9628084691b58fc/receipt.json",
+          "sha256": "70a13370e357b2a86941e38cc1f364b2f177f91ca1ba4423ebd07a622a468835"
+        },
+        "sourceAssetUrl": "https://www.alpha.gr/-/media/DevUploaded/Rebranding/Logos/Header/n/alphabank_logo_v2__small.svg?iar=0&hash=73ED53432DBECE1FE591579BFC08FC6E",
+        "sourceUrl": "https://www.alpha.gr/"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://www.alpha.gr/-/media/DevUploaded/Rebranding/Logos/Header/n/alphabank_logo_v2__small.svg?iar=0&hash=73ED53432DBECE1FE591579BFC08FC6E",
+          "checkedAt": "2026-12-24T14:31:25Z",
+          "independenceGroup": "Alpha Bank corporate publications",
+          "kind": "official",
+          "observation": "The Greek Alpha Bank retail homepage selects the small image in the Alpha Bank home link on mobile, independent of the desktop lockup. The response is a self-contained 52-by-52 SVG with two solid navy (#10038C) paths: the irregular outer roundel, including its cutout, and the central orthogonal emblem with a diagonal arm. It has no wordmark, painted backing, external dependencies or raster data. The homepage offers current Greek retail banking and denotes the Greek locale.",
+          "url": "https://www.alpha.gr/"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:35:34Z",
+          "independenceGroup": "Alpha Bank corporate publications",
+          "kind": "official",
+          "observation": "The current Greek company profile identifies Alpha Bank as a longstanding part of the Greek banking system, serving individuals and businesses, with more than 250 branches in Greece. It links to the current brand identity. This corroborates the Greek operating bank and not a regional subsidiary or an old holding-company record.",
+          "url": "https://www.alpha.gr/el/omilos/i-etaireia/sxetika-me-tin-trapeza"
+        },
+        {
+          "assetUrl": "https://www.alpha.gr/-/media/DevUploaded/Rebranding/Logos/Header/n/alphabank_logo_v2__small.svg?iar=0&hash=73ED53432DBECE1FE591579BFC08FC6E",
+          "checkedAt": "2026-12-24T14:32:19Z",
+          "independenceGroup": "Alpha Bank corporate publications",
+          "kind": "official",
+          "observation": "Alpha Bank's Greek page for its new corporate identity uses the same exact mobile header SVG, corroborating the current redesign in the bank's own communications.",
+          "url": "https://www.alpha.gr/el/ena-neo-mazi"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:33:38Z",
+          "independenceGroup": "Pentagram design studio project documentation",
+          "kind": "third-party",
+          "observation": "The design studio's project page identifies the client as a Greek financial institution and documents redrawing the central axis from the silver stater of Aegina and retaining its subtle asymmetries in the surrounding roundel. This explains why the outline must not be regularized or treated as a background.",
+          "url": "https://www.pentagram.com/work/alpha-bank"
+        },
+        {
+          "assetUrl": "https://www.alpha.gr/styles/main.min.css?v=1",
+          "checkedAt": "2026-12-24T14:35:47Z",
+          "independenceGroup": "Alpha Bank corporate publications",
+          "kind": "official",
+          "observation": "The retail homepage places the standalone image inside its lower header row. The site's stylesheet gives that row a white background on the default retail theme: the primary-menu surface resolves to its monochrome white token (#FFFFFF). White is therefore an observed presentation field for the unchanged navy emblem, not an invented brand color.",
+          "url": "https://www.alpha.gr/"
+        },
+        {
+          "assetUrl": "https://www.alpha.gr/-/media/AlphaGr/Files/Group/grafeiou-typou/AB-Logo.zip",
+          "checkedAt": "2026-12-24T14:35:07Z",
+          "independenceGroup": "Alpha Bank corporate publications",
+          "kind": "official",
+          "observation": "The Alpha Bank press kit's six-page logo sheet shows the same navy ring-and-axis emblem on a plain white field, and the reversed white mark on navy. The checked ZIP contained a PDF and six JPEGs despite the site label mentioning SVG and EPS; its sheet is context only and supplies no candidate paths.",
+          "url": "https://www.alpha.gr/en/group/media-centre/dimosiografiko-uliko"
+        },
+        {
+          "assetUrl": "https://www.alpha.gr/favicon/apple-touch-icon.png?v=2",
+          "checkedAt": "2026-12-24T14:33:37Z",
+          "independenceGroup": "Alpha Bank corporate publications",
+          "kind": "official",
+          "observation": "The homepage also links to an official raster touch icon showing the same roundel and inner emblem in white on a solid #10038C square. This supports recognition of the new design but is not the chosen color variant or a vector source, and does not establish official circular presentation.",
+          "url": "https://www.alpha.gr/"
+        }
+      ],
+      "status": "open",
+      "taskKey": "9cff1ac3b582e49ac36bb29c48f8f339758c10a070141b081ae153d15389a191",
+      "verification": {
+        "checkedAt": "2026-12-24T14:43:12.827013Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "ca4016b31cf5002c998c19230a9f0955a0b3ce2512792f443a4d806afebb74d1",
+        "xmlSha256": "18d1b43df58c75a1aa70049badac481d9f02bbb1aa9c11902b22f38aa254dc86"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "9cff1ac3b582e49ac36bb29c48f8f339758c10a070141b081ae153d15389a191",
+      "outcome": "published",
+      "processedAt": "2026-12-24T14:37:38.345094Z",
+      "publication": {
+        "candidateIconHash": "ca4016b31cf5002c998c19230a9f0955a0b3ce2512792f443a4d806afebb74d1",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "95ccef1e4a616c68f8904cae377df711e2bc7104db228877addee689c2aecca6",
+          "head": "bank-icon-maintenance/16289",
+          "headCommit": "135e1b0f37c2b351baa8e368b64072b866780188",
+          "number": 241,
+          "observedAt": "2026-12-24T14:51:56.873243Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Alpha Bank (Company.id 16289)",
+          "url": "https://github.com/zenmoney/banks/pull/241"
+        }
+      },
+      "reason": "The pinned Greek Alpha Bank record has no icon. Its active Greek personal-banking homepage publishes a genuine standalone vector of the current Alpha Bank emblem. The original navy mark is low contrast directly on the catalog dark field; the official Greek header and the press-kit artwork support the same navy emblem on white.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
