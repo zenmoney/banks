@@ -1,0 +1,10 @@
+--- /dev/null
++++ candidate/16280/icon.svg
+@@ -0,0 +1,7 @@
++<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
++    <circle cx="80" cy="80" r="80" fill="#0097db"/>
++    <g fill="#fff" transform="translate(0 21.42)">
++        <path d="M92.51 66.31c-3.09 3.35-8.55 6.71-15.53 6.71-5.43 0-10.11-2.11-13.08-4.45C46.17 70.41 33 73.05 33 73.05v7.17l94-.01v-14.8s-16.11-.09-34.49.9"/>
++        <circle cx="80.53" cy="53.17" r="16.23"/>
++    </g>
++</svg>
