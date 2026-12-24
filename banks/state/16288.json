@@ -1,0 +1,169 @@
+{
+  "lastAttemptAt": "2026-12-24T15:14:12.153799Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16288/assessed-256ff2431d343cde9816c4144669273e23b50a03756c087b3cc2ef1137555473.json",
+        "sha256": "256ff2431d343cde9816c4144669273e23b50a03756c087b3cc2ef1137555473"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The June 2023 national rollout and current retail and branch mastheads confirm use of this emblem. The two live official mastheads support the full-width painted divider. The app listing corroborates standalone use of the same emblem structure, not an opaque white band.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The exact national French retail metadata host identifies the operating brand as SG. Its header and singular standalone Smart App Banner emblem, the linked official retail branch finder and the official L'Appli SG distribution all show the same three-band symbol without requiring any regional designation. The mirror's wordmark is not being proposed.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The official bank pages and SG press release are one publishing group. Apple provides a separate observed distribution surface, not an independent origin for its publisher-provided graphic. Commons current and archived files are one mirrored lineage, not two independent designs. The direct contemporary official evidence establishes national use without relying on mirror attribution alone; the archive comparison supports that the mirror contains original geometry and is not traced.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "Select the square, full-width three-band emblem from the source lockup, not the SG lettering or separate Société Générale wordmark. The genuine vector shapes are complete and their opaque white band maintains the distinct design against dark surfaces, with no field around the full-bleed branded shape. Keep the actual square contours, with no backing or mask; exact candidate legibility and conversion remain preparation checks.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/9430f07ed9d3d5d8fa03c51e2e0e88b569a3dd8a895ddd8a6f97adf789af9c90.json",
+        "sha256": "9430f07ed9d3d5d8fa03c51e2e0e88b569a3dd8a895ddd8a6f97adf789af9c90"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The three actual color bands retain their order, full widths, relative heights and square corners. The white divider is opaque; no separate wordmark, outline or backing remains.",
+        "faithful": true,
+        "iconHash": "f0a0165dd195cac45a6871f6ac1273f81e57c10957d6aacf104ce9308af4868b",
+        "path": "evidence/16288/candidate-f0a0165dd195cac45a6871f6ac1273f81e57c10957d6aacf104ce9308af4868b.svg",
+        "proportionsJudgement": "The intentional full-bleed square fits the square icon area without clipping. On dark the pure-black outer edge is faint at 24 px but the complete silhouette is still distinguishable, and the bright opaque stripe clearly separates the two large bands. The faint outer edge is inherent in the source paint on near-black.",
+        "rationale": "First addition of the current national French SG retail emblem, using original vector geometry and the painted divider confirmed in the bank’s current retail mastheads.",
+        "role": "Standalone national French SG retail emblem",
+        "sha256": "f0a0165dd195cac45a6871f6ac1273f81e57c10957d6aacf104ce9308af4868b",
+        "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Logo-SG-Soci%C3%A9t%C3%A9-G%C3%A9n%C3%A9rale.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALogo-SG-Soci%C3%A9t%C3%A9-G%C3%A9n%C3%A9rale.svg",
+        "transforms": [
+          "Extracted the three complete emblem rectangles from the original SVG, omitting both separate wordmarks and their unused metadata and styles. Preserved #E60028, black, and opaque white in the original paint order.",
+          "Translated all three rectangles by (-52.6744461, -0.0000336) in source units without scaling or moving individual parts. The square zero-origin working viewport is 42.0002403 by 42.0002403 source units: the right edge of the slightly offset black rectangle determines the width. Nominal SVG dimensions are 42×42.",
+          "SVGO 4.1.0 with frozen config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e reduced 353 bytes to 248; selected SHA-256 f0a0165dd195cac45a6871f6ac1273f81e57c10957d6aacf104ce9308af4868b. The trial expresses the rectangles as three paths and rounds tiny coordinate differences. Its independent output matched the working pixels in each theme and size, and both versions converted without diagnostics with the pinned SDK converter."
+        ],
+        "variant": "Three full-width red, opaque white and black bands in the current branded square, without a surrounding field, backing, outline or mask.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "No icon.svg exists at the frozen base. This first addition displays the complete current national SG banking emblem."
+      },
+      "candidateIconHash": "f0a0165dd195cac45a6871f6ac1273f81e57c10957d6aacf104ce9308af4868b",
+      "checkedAt": "2026-12-24T15:14:12.153799Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "39cea5f39c37a2cab4f7e6333a8e659c7ee6f43d56c1fb7f6575219182379a14",
+        "head": "bank-icon-maintenance/16288",
+        "headCommit": "f4fa132237fe174e146e38c2eb7bd11b9ea0ee5b",
+        "number": 246,
+        "observedAt": "2026-12-24T15:26:47.718005Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: SG (Company.id 16288)",
+        "url": "https://github.com/zenmoney/banks/pull/246"
+      },
+      "reason": "The frozen national French SG retail entry has no icon. The contemporary SG particuliers masthead and branch finder establish the complete square red-white-black emblem. A documented Commons mirror preserves original vector shapes and paints with an opaque white divider that remains visible on dark, unlike the transparent-divider vector used in the site's Smart App Banner.",
+      "reviewPackage": {
+        "path": "evidence/16288/candidate-467baf79f2ec3fe4c44fb231d2525270239d6ab0ab8659e0ecea74672850076a.json",
+        "sha256": "467baf79f2ec3fe4c44fb231d2525270239d6ab0ab8659e0ecea74672850076a"
+      },
+      "sourceCandidate": {
+        "iconHash": "73ddac8b5abae1b90b216b00b17d2e0a476b5825314a83353e730a1e35d719dc",
+        "path": "evidence/16288/research-e951b71a476e41bfab96975a4d459ff4/fetch-09e66f17770f4cffb270b142b2654e7e/attempt-1/body.bin",
+        "rationale": "First addition from a sourced original vector. Retain the top-level group’s three direct rectangle children only, in order red, default-black, white, with original x/y/width/height values and equivalent literal fills. The emblem's bounds from those retained elements are x=52.6744461 through 94.6746826 and y=0.0000336 through 42.0000324. A precise square viewport is 52.6744461 0.0000336 42.0002365 42.0002365. Remove nested left SG lettering and right Société Générale wordmark, shell metadata, unused Dark Reader custom properties/data, and non-paint root styles. Preserve each untransformed rectangle and the opaque white divider; neither tracing nor a newly drawn backing is needed.",
+        "retrieval": {
+          "path": "evidence/16288/research-e951b71a476e41bfab96975a4d459ff4/fetch-09e66f17770f4cffb270b142b2654e7e/receipt.json",
+          "sha256": "500ef6fe2049885e33753bf0d53cf84221a8986c66d7f2c8b0653e411a0a0cd5"
+        },
+        "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Logo-SG-Soci%C3%A9t%C3%A9-G%C3%A9n%C3%A9rale.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "sourceMaterial": {
+          "path": "evidence/16288/source-material-0b228f8032764052a1bc1fb0426ecce6/material.json",
+          "sha256": "ff0f1f6a868ffadee5a7f91ba20ae6dcfd4dd0fc50927a03702da510cc43ad43"
+        },
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALogo-SG-Soci%C3%A9t%C3%A9-G%C3%A9n%C3%A9rale.svg"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://particuliers.sg.fr/static/Resources/img/logo_SG.svg",
+          "checkedAt": "2026-12-24T15:11:00Z",
+          "independenceGroup": "SG official brand and retail publishing",
+          "kind": "official",
+          "observation": "Selected metadata host serves an operating site titled SG - Banque et Assurance au plus proche de vous and identifies SG as the result of the Société Générale and Crédit du Nord merger. Both masthead SVGs pair SG lettering with red, black and a full-width painted white stripe. Smart App Banner directly publishes a standalone original 48×48 SVG that matches the broad geometry but uses a transparent stripe. Independent source renders show its divider becomes the dark surface color; the painted divider better separates both blocks on dark. The favicon is PNG bytes, visual context only. The footer uses a different group lockup with an inset stripe.",
+          "url": "https://particuliers.sg.fr/"
+        },
+        {
+          "assetUrl": "https://agences.sg.fr/banque-assurance/UI/20260226-190140/img/hd/logo-sg.svg",
+          "checkedAt": "2026-12-24T15:11:00Z",
+          "independenceGroup": "SG official brand and retail publishing",
+          "kind": "official",
+          "observation": "The branch finder is linked directly from the particuliers homepage. Its SG header SVG links back to the same homepage and uses independent red, solid white and black rectangles with the same 45/10/45 band proportions. In the dark source image the white band stays bright. The Adobe Illustrator file contains a DOCTYPE and entities, so it is corroboration, not pipeline material.",
+          "url": "https://agences.sg.fr/banque-assurance/particulier/"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T15:11:00Z",
+          "independenceGroup": "SG official brand and retail publishing",
+          "kind": "official",
+          "observation": "The 12 June 2023 launch release distinguishes the national SG bank from ten regional identities and confirms its red and black design across the French branch network and digital applications after the merger. The live national retail site and branch finder establish continued use; the announcement date alone does not.",
+          "url": "https://www.societegenerale.com/fr/actualites/communiques-de-presse/la-banque-sg-deploie-sa-nouvelle-identite-de-marque?trk=public_post-text"
+        },
+        {
+          "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/75/81/9875812b-ae57-14ca-8264-43b77fbfc23c/Placeholder.mill/400x400Icon.ApSiOS01-75.webp",
+          "checkedAt": "2026-12-24T15:11:00Z",
+          "independenceGroup": "Apple storefront carrying publisher-provided SG app artwork",
+          "kind": "third-party",
+          "observation": "The French App Store listing links L’Appli SG to Société Générale as developer. The raster preview shows the current red-over-black emblem with a full-width separator and no lettering. The separator appears white on the light reference and takes the dark background on the dark reference, so this file does not establish an opaque divider. It corroborates the emblem role, not paint or vector geometry.",
+          "url": "https://apps.apple.com/fr/app/lappli-sg/id376991016"
+        },
+        {
+          "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Logo-SG-Soci%C3%A9t%C3%A9-G%C3%A9n%C3%A9rale.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+          "checkedAt": "2026-12-24T15:11:00Z",
+          "independenceGroup": "Wikimedia mirror of Société Générale original artwork",
+          "kind": "third-party",
+          "observation": "Commons identifies Société Générale as source and author; its history records a 13 January 2023 user upload attributed to the bank and an 8 December 2023 revision described as resize, crop. The retained original archive identifies Adobe Illustrator and Sketch export. Comparing both versions found identical path tokens throughout, exactly identical x/y/width/height attributes for all three emblem rectangles, and the same resolved #E60028, black and white fills. The current resize/crop resolves the source's Illustrator entities into literal styles; browser-extension data attributes and unused custom properties do not affect the emblem paints. Source reference on light and dark shows the complete painted divider. Only the three geometrically separate emblem rectangles are relevant, not the surrounding regional lockup lettering.",
+          "url": "https://commons.wikimedia.org/wiki/File%3ALogo-SG-Soci%C3%A9t%C3%A9-G%C3%A9n%C3%A9rale.svg"
+        }
+      ],
+      "status": "open",
+      "taskKey": "abe1712de8bcd47f716fd6057c7c2d72b8560812a368525fe62d07de87729368",
+      "verification": {
+        "checkedAt": "2026-12-24T15:18:36.640782Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "f0a0165dd195cac45a6871f6ac1273f81e57c10957d6aacf104ce9308af4868b",
+        "xmlSha256": "bc5f0bb464ffc9b87e087dbd806c4c23a2c1ffcb22eb7c77a4e86805d79836bc"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "abe1712de8bcd47f716fd6057c7c2d72b8560812a368525fe62d07de87729368",
+      "outcome": "published",
+      "processedAt": "2026-12-24T15:14:12.153799Z",
+      "publication": {
+        "candidateIconHash": "f0a0165dd195cac45a6871f6ac1273f81e57c10957d6aacf104ce9308af4868b",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "39cea5f39c37a2cab4f7e6333a8e659c7ee6f43d56c1fb7f6575219182379a14",
+          "head": "bank-icon-maintenance/16288",
+          "headCommit": "f4fa132237fe174e146e38c2eb7bd11b9ea0ee5b",
+          "number": 246,
+          "observedAt": "2026-12-24T15:26:47.718005Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: SG (Company.id 16288)",
+          "url": "https://github.com/zenmoney/banks/pull/246"
+        }
+      },
+      "reason": "The frozen national French SG retail entry has no icon. The contemporary SG particuliers masthead and branch finder establish the complete square red-white-black emblem. A documented Commons mirror preserves original vector shapes and paints with an opaque white divider that remains visible on dark, unlike the transparent-divider vector used in the site's Smart App Banner.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
