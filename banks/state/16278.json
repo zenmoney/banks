@@ -1,0 +1,165 @@
+{
+  "lastAttemptAt": "2026-12-24T16:40:45.259964Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16278/assessed-be03becaf05932ca0514cd0c3f02e2f4f075aafdf67d9be17abeea3f0fc3a159.json",
+        "sha256": "be03becaf05932ca0514cd0c3f02e2f4f075aafdf67d9be17abeea3f0fc3a159"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The active Belgian bank's newsroom continued publishing bank business into December 2026 and currently declares the matching standalone gradient variant as its favicon and Apple touch icon. The 2024 board-validated charter additionally shows the same gradient lockup and identifies the active bank as the Belgian NV/SA. Do not infer an exclusive logo variant, universal rollout, or transition date.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The Fortis-specific SVG lockup is published by BNP Paribas Fortis and ties directly to the matched Belgian record through its own newsroom and governance charter. The shared group stars are used by this bank itself as a standalone symbol; this is not a substitution based on the parent name.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The own-bank brand provenance, legal charter and current deployed newsroom symbol support different claims but share one publisher, so are not counted as independent confirmation. Blocked third-party listings are not confirming sources; no indirect attribution is needed for these first-party materials.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The emblem is a complete 45.35-by-45.35 square within the 211.43-by-45.35 lockup, separate from lettering and its red rule (starting at x=57.08). It includes four detached flying stars, shadow/underprint paths, a shaded outer square and an inset gradient highlight contour. That field is inseparable brand artwork, visible in the official standalone favicon, not a uniform plain field or disposable canvas. Preserve it as square and keep stars, shadows, colors and position unchanged. No circular official presentation is claimed.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/27a14ad71c2d14b7ab0a36e608b6804e18d39c44f9cfe3b3637f4c21fe53451f.json",
+        "sha256": "27a14ad71c2d14b7ab0a36e608b6804e18d39c44f9cfe3b3637f4c21fe53451f"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The full official SVG and final show the same four white stars, thin green underprint and layered green field with lighter upper highlight and darker middle. The exact Compose frames preserve these features and the square silhouette",
+        "faithful": true,
+        "iconHash": "60898da0c2325dc77000b2ca91d35d27d6eb5fc68efd13635827463796f95ebd",
+        "path": "evidence/16278/candidate-60898da0c2325dc77000b2ca91d35d27d6eb5fc68efd13635827463796f95ebd.svg",
+        "proportionsJudgement": "The retained original square fills the allocated icon cell without crop or stretch. The four separate stars remain visible against the field at 24, 32 and 48 px on both themes",
+        "rationale": "Add the standalone green gradient flying-stars mark used by BNP Paribas Fortis's current Belgian newsroom",
+        "role": "Standalone symbol with no wordmark or red rule",
+        "sha256": "60898da0c2325dc77000b2ca91d35d27d6eb5fc68efd13635827463796f95ebd",
+        "sourceAssetUrl": "https://www.bnpparibasfortis.com/ResourcePackages/HR/assets/dist/images/bnpf-logo.svg",
+        "sourceUrl": "https://www.bnpparibasfortis.com/fr/home",
+        "transforms": [
+          "Keep all seven original emblem path geometries in the original 45.35-square viewport portion; omit only the separate red rule and wordmark",
+          "Resolve three inherited gradient definitions explicitly while preserving original stops, user-space coordinates and reflected transforms",
+          "SVGO 4.1.0 with config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e produced 4917 bytes from 4933. Retained the working SVG (SHA-256 60898da0c2325dc77000b2ca91d35d27d6eb5fc68efd13635827463796f95ebd) to avoid rounding source arc radii for a 16-byte saving; independent comparisons on both themes showed no visually apparent benefit"
+        ],
+        "variant": "Original layered green square with inset highlight and four white flying stars over green underprint. The shaded field is integral brand artwork, not a separable plain field; the square is retained",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "The updated frozen base contains no icon.svg for this record. The final-only frames show the first standalone star emblem"
+      },
+      "candidateIconHash": "60898da0c2325dc77000b2ca91d35d27d6eb5fc68efd13635827463796f95ebd",
+      "checkedAt": "2026-12-24T16:40:45.259964Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "cfbfee393041638a46298098d2051ca8eaf67b66",
+        "bodySha256": "72c462a629d5de9595ff7bc8527c883709126cd3822b5d52163ae12510e04199",
+        "head": "bank-icon-maintenance/16278",
+        "headCommit": "88a1e3a8dbb9f48ea6010b98858caf63e2856024",
+        "number": 252,
+        "observedAt": "2026-12-24T16:43:41.648594Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: BNP Paribas Fortis (Company.id 16278)",
+        "url": "https://github.com/zenmoney/banks/pull/252"
+      },
+      "reason": "The pinned Belgian BNP Paribas Fortis record 16278 has no icon.svg. The bank's own retail-bank newsroom currently uses the standalone green-gradient, four-white-flying-stars square as its favicon, and the bank's own recruitment-site assets supply the complete matching original vector at the left of a Fortis-specific lockup. This is a first addition, not a rebrand or baseline verification.",
+      "reviewPackage": {
+        "path": "evidence/16278/candidate-e89afad4c2e68e1dd9e453be68f7ca0082ea8c7c405176d3cbf365e7f3202693.json",
+        "sha256": "e89afad4c2e68e1dd9e453be68f7ca0082ea8c7c405176d3cbf365e7f3202693"
+      },
+      "sourceCandidate": {
+        "iconHash": "f5421b1297ed6e0b60edc10a24b04dc2429b63e7b8dacc8703676793d8fcb304",
+        "path": "evidence/16278/research-2edd9e2408b2481a820be15dd7865390/fetch-154e68aed45e4ddb85a827ebb1133d23/attempt-1/body.bin",
+        "rationale": "Use the official Fortis lockup as original vector material and isolate only the complete gradient square flying-stars emblem already observed standalone in the bank's current official Belgian newsroom. The 45.35-square emblem comprises the first seven paths; the final two paths are the separated rule and lettering. Keep all internal paint and geometry, with a square 0 0 45.35 45.35 viewBox; check inherited gradients and their coordinate system against the exact original during preparation. Do not reshape its meaningful gradient square or present it as the separate flat green version.",
+        "retrieval": {
+          "path": "evidence/16278/research-2edd9e2408b2481a820be15dd7865390/fetch-154e68aed45e4ddb85a827ebb1133d23/receipt.json",
+          "sha256": "7cd80b833da995811b0b09ef8b6fba2c26f0aab784d19c7114f44e2a1ef92e68"
+        },
+        "sourceAssetUrl": "https://www.bnpparibasfortis.com/ResourcePackages/HR/assets/dist/images/bnpf-logo.svg",
+        "sourceUrl": "https://www.bnpparibasfortis.com/fr/home"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://www.bnpparibasfortis.com/ResourcePackages/HR/assets/dist/images/bnpf-logo.svg",
+          "checkedAt": "2026-12-24T16:31:18Z",
+          "independenceGroup": "BNP Paribas Fortis bank publications",
+          "kind": "official",
+          "observation": "The BNP Paribas Fortis Jobs page is linked as Jobs from the Belgian official newsroom. Its fetched main stylesheet includes the distinct .bnpf-logo:before background asset bnpf-logo.svg, separate from .bnp-logo and from the responsive .brand_logo sprite. The downloaded Illustrator-style original SVG contains 9 paths and 6 linear gradients; no image, font or script. Inspecting the full librsvg reference shows the four flying stars on the inset-highlighted green gradient square at left, then a separate red rule and the text BNP PARIBAS FORTIS at right. This specific stylesheet class is defined in the deployed bundle but not used as the Jobs homepage header; the visual style in present standalone use is established by the newsroom observation.",
+          "url": "https://www.bnpparibasfortis.com/fr/home"
+        },
+        {
+          "assetUrl": "https://cdn.uc.assets.prezly.com/9cfc7a39-52d5-471f-bee4-ee4c9efd4876/-/preview/180x180/favicon-180x180.png",
+          "checkedAt": "2026-12-24T16:32:50Z",
+          "independenceGroup": "BNP Paribas Fortis bank publications",
+          "kind": "official",
+          "observation": "The live Belgian BNP Paribas Fortis newsroom category has dated bank releases through 8 December 2026, including November savings products and the September first-half bank results. The newsroom links the .be retail website and declares the fetched 180 × 180 asset as both favicon and Apple touch icon. The actual decoded image is JPEG despite the URL suffix; it shows the same square green-gradient design, lighter bowed inset and the complete four white flying stars in the same positions as the SVG emblem, without accompanying lettering. It is context evidence only. The newsroom uses a different flat green header lockup as well; that does not supersede the specifically observed gradient standalone channel asset.",
+          "url": "https://newsroom.bnpparibasfortis.be/fr/category/bnp-paribas-fortis"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T16:32:50Z",
+          "independenceGroup": "BNP Paribas Fortis bank publications",
+          "kind": "official",
+          "observation": "The downloaded Corporate Governance Charter validated 5 September 2024 names BNP Paribas Fortis NV/SA, Belgian credit institution with Brussels registered office and company number BE 0403.199.702. Its inspected title page shows the same green gradient star emblem beside the Fortis lockup. This confirms entity/period context; the PDF is not used as vector material.",
+          "url": "https://www.bnpparibasfortis.com/docs/default-source/pdf-%28en%29/about-us/corporate-governance-charter---eng.pdf?utm_source=openai"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T16:29:18Z",
+          "independenceGroup": "BNP Paribas Fortis bank publications",
+          "kind": "official",
+          "observation": "Verified HTTPS on the retail landing page and root returned HTTP 503 BNP Paribas failover content. The unrelated group failover images were not used. The newsroom and Fortis recruitment assets were available independently of this retail route.",
+          "url": "https://www.bnpparibasfortis.be/fr/public/particuliers"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T16:29:55Z",
+          "independenceGroup": "Brandlogos vector listing",
+          "kind": "third-party",
+          "observation": "Search surfaced a vector listing, but its verified-HTTPS page retrieval returned HTTP 403. The Brandfetch Fortis listing similarly returned 403. Neither contributed source geometry or claims of use; search also surfaced a raster current Fortis lockup and an older predecessor Fortis SVG on Wikimedia, which are not replacement sources.",
+          "url": "https://brandlogos.net/bnp-paribas-fortis-vector-logo-109931.html"
+        }
+      ],
+      "status": "open",
+      "taskKey": "9f50f3d750bf542c465497b970b075b7fc73281142e127099b05a9439bb63a19",
+      "verification": {
+        "checkedAt": "2026-12-24T16:42:07.532721Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "60898da0c2325dc77000b2ca91d35d27d6eb5fc68efd13635827463796f95ebd",
+        "xmlSha256": "6a7ba99d77b21c179e68f59ef12d4721f3c8651e4d05c8530d97495b1e8e1375"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "9f50f3d750bf542c465497b970b075b7fc73281142e127099b05a9439bb63a19",
+      "outcome": "published",
+      "processedAt": "2026-12-24T16:40:45.259964Z",
+      "publication": {
+        "candidateIconHash": "60898da0c2325dc77000b2ca91d35d27d6eb5fc68efd13635827463796f95ebd",
+        "mr": {
+          "base": "main",
+          "baseCommit": "cfbfee393041638a46298098d2051ca8eaf67b66",
+          "bodySha256": "72c462a629d5de9595ff7bc8527c883709126cd3822b5d52163ae12510e04199",
+          "head": "bank-icon-maintenance/16278",
+          "headCommit": "88a1e3a8dbb9f48ea6010b98858caf63e2856024",
+          "number": 252,
+          "observedAt": "2026-12-24T16:43:41.648594Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: BNP Paribas Fortis (Company.id 16278)",
+          "url": "https://github.com/zenmoney/banks/pull/252"
+        }
+      },
+      "reason": "The pinned Belgian BNP Paribas Fortis record 16278 has no icon.svg. The bank's own retail-bank newsroom currently uses the standalone green-gradient, four-white-flying-stars square as its favicon, and the bank's own recruitment-site assets supply the complete matching original vector at the left of a Fortis-specific lockup. This is a first addition, not a rebrand or baseline verification.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
