@@ -1,6 +1,6 @@
 {
-  "lastAttemptAt": "2026-12-24T14:38:08.362777Z",
-  "lastAttemptResult": "candidate",
+  "lastAttemptAt": "2026-12-24T17:02:59.603993Z",
+  "lastAttemptResult": "unconfirmed",
   "proposals": [
     {
       "agentAssessment": {
@@ -180,6 +180,64 @@
       "review": null,
       "sourceMR": null,
       "task": "add-missing"
+    },
+    {
+      "key": "76a43ec6322901c80610fa5f0433847f421279e8d7d11e9ab1249082f5510883",
+      "outcome": "unconfirmed",
+      "processedAt": "2026-12-24T17:02:59.603993Z",
+      "reason": "No current original white-on-red Eurobank emblem was verified. The Greek retail apps show red on white and its official social avatar has red on navy; the historic white-on-red vector predates the 2021 geometry. The located current original is red and cannot be recolored under the original-vector policy.",
+      "review": {
+        "action": "repair",
+        "assessedAt": "2026-12-24T16:55:32.776201Z",
+        "key": "76a43ec6322901c80610fa5f0433847f421279e8d7d11e9ab1249082f5510883",
+        "rationale": "Find evidence for the requested white Eurobank emblem on a red circular field, retaining both original shapes and their openings.",
+        "requirements": [
+          {
+            "quote": "Need to invert it. A white sign inside a red circle.",
+            "url": "https://github.com/zenmoney/banks/pull/240#pullrequestreview-6498406485"
+          }
+        ],
+        "selectedUrl": null,
+        "sources": [
+          {
+            "attachments": [],
+            "author": {
+              "__typename": "User",
+              "login": "afedosin"
+            },
+            "body": "Need to invert it. A white sign inside a red circle.",
+            "bodySha256": "50449f7693430564ba4b741a4a4f504fb9411f780fa8b35516b90f34c4bc17c5",
+            "createdAt": "2026-12-24T15:57:31Z",
+            "editor": {
+              "__typename": "User",
+              "login": "afedosin"
+            },
+            "kind": "review",
+            "lastEditedAt": null,
+            "nodeId": "PRR_kwDOU2-MbM8AAAABg1XQVQ",
+            "text": "Need to invert it. A white sign inside a red circle.",
+            "textSha256": "50449f7693430564ba4b741a4a4f504fb9411f780fa8b35516b90f34c4bc17c5",
+            "trust": {
+              "login": "afedosin",
+              "permission": "admin"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/240#pullrequestreview-6498406485"
+          }
+        ]
+      },
+      "sourceMR": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "be570d2e7066aee8494bfb009bd69c3c7bd7f5d535743eb4e079c7fad1572c0b",
+        "head": "bank-icon-maintenance/16290",
+        "headCommit": "ddb06dee14a4bbd84eb959e71ae3fd01a1263dad",
+        "number": 240,
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Eurobank (Company.id 16290)",
+        "url": "https://github.com/zenmoney/banks/pull/240"
+      },
+      "task": "rework-changes"
     }
   ]
 }
