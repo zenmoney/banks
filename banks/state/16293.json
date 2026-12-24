@@ -1,0 +1,161 @@
+{
+  "lastAttemptAt": "2026-12-24T14:56:12.674469Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16293/assessed-a69a52293873e8964a7acf978ea177599a65f32db4c4e09188a1656072fa0ef9.json",
+        "sha256": "a69a52293873e8964a7acf978ea177599a65f32db4c4e09188a1656072fa0ef9"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The Croatian bank’s current customer-navigation lockup and banking app use the same white bridge on the green introduced by the bank’s identity rollout.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The HR PBZ record and pbz.hr match the Croatian retail site, the PBZ-published Croatian app, and the Croatian National Bank’s listing of Privredna banka Zagreb d.d. in Zagreb.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The bank’s site and app are complementary evidence from the same publisher. The Croatian National Bank independently corroborates entity and country. Only the bank’s SVG supplies emblem geometry.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The SVG supplies the complete white boxed bridge without a name or group designation; the retail site and local app corroborate the dark green field needed for contrast on light. The frame and open interior are part of the emblem.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/8e8d45fda17f068659c7fc9c5bfa05b46e171d6d11d82aa7e7a9a8e1a4c320f1.json",
+        "sha256": "8e8d45fda17f068659c7fc9c5bfa05b46e171d6d11d82aa7e7a9a8e1a4c320f1"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "All three arch contours, the upper bridge deck and the complete white square remain visible, with open gaps. Separate bank and group lettering is absent.",
+        "faithful": true,
+        "iconHash": "006d4ccd3c54162025e1c06eed4492513eacc85b19dd9e2ad216e8c42293ce0b",
+        "path": "evidence/16293/candidate-006d4ccd3c54162025e1c06eed4492513eacc85b19dd9e2ad216e8c42293ce0b.svg",
+        "proportionsJudgement": "All four corners of the centered square frame clear the circle. The bridge lines soften at 24 px but remain visible, and the frame and deck are clear at 24, 32 and 48 px on both backgrounds.",
+        "rationale": "The complete white framed bridge is the active Croatian PBZ emblem. The observed #0b4a35 presentation supplies the necessary contrast on light.",
+        "role": "Standalone framed bridge symbol without accompanying bank, group, or app-country lettering",
+        "sha256": "006d4ccd3c54162025e1c06eed4492513eacc85b19dd9e2ad216e8c42293ce0b",
+        "sourceAssetUrl": "https://res.cloudinary.com/pbz-bank/image/upload/prod/publicportal/logo/PBZ/SVG/PBZ_White.svg",
+        "sourceUrl": "https://www.pbz.hr/",
+        "transforms": [
+          "Isolated the five original white bridge and frame paths; omitted the separate bank and group text.",
+          "Translated the whole square-framed emblem by (31.915, 31.92) without scaling; centered it on a 180-unit #0b4a35 catalog circle. The white square remains part of the emblem.",
+          "SVGO 4.1.0 using frozen config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e reduced 14,288 to 13,636 bytes. Selected SHA-256 006d4ccd3c54162025e1c06eed4492513eacc85b19dd9e2ad216e8c42293ce0b after 24, 32, 48 and 162 px working/trial rasters matched exactly and both theme comparisons preserved all details. At 648 px, 21 antialiased pixels changed by at most four channel levels."
+        ],
+        "variant": "White three-arch bridge and square frame on a dark-green catalog circle; the circle is not an observed official app icon shape.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "Adds the first icon to a frozen metadata-only record. No accepted icon or baseline frame exists."
+      },
+      "candidateIconHash": "006d4ccd3c54162025e1c06eed4492513eacc85b19dd9e2ad216e8c42293ce0b",
+      "checkedAt": "2026-12-24T14:56:12.674469Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "9efa5815e0a663c9e55a76c7c43c55f888dd56ff6be173a7dffab252d04409a0",
+        "head": "bank-icon-maintenance/16293",
+        "headCommit": "432636b33a823d2739843d3de2e1cab9b1f960d4",
+        "number": 242,
+        "observedAt": "2026-12-24T15:00:01.207680Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: PBZ (Company.id 16293)",
+        "url": "https://github.com/zenmoney/banks/pull/242"
+      },
+      "reason": "The frozen Croatian PBZ record has no icon. The current Croatian bank homepage and app use a white bridge emblem on dark green, and the homepage supplies an original SVG with the complete emblem distinct from its wordmarks. The tokenless public regulator bulletin independently confirms the entity.",
+      "reviewPackage": {
+        "path": "evidence/16293/candidate-6034e46ad1ba45a9e3aaaa1e225070ea27daa5eb5fd8a54194eb8d5cbb855f45.json",
+        "sha256": "6034e46ad1ba45a9e3aaaa1e225070ea27daa5eb5fd8a54194eb8d5cbb855f45"
+      },
+      "sourceCandidate": {
+        "iconHash": "fa1c3c8f99dbe05a999db444cc844bb2ff1c7ef35f61418181b4fc03f5fb38ec",
+        "path": "evidence/16293/research-fde770a85012432eb838fae5e713e756/fetch-bf683bde43b040a3a602ad7c0371236e/attempt-1/body.bin",
+        "rationale": "The complete square-framed bridge is separable native vector artwork from the live Croatian bank’s original lockup. Keep the same white and green presentation without separate lettering.",
+        "retrieval": {
+          "path": "evidence/16293/research-fde770a85012432eb838fae5e713e756/fetch-bf683bde43b040a3a602ad7c0371236e/receipt.json",
+          "sha256": "d58bb26408d95e9d4b9b58b89b8329b1907150d58ac30ffc1c27dc31e2b83d09"
+        },
+        "sourceAssetUrl": "https://res.cloudinary.com/pbz-bank/image/upload/prod/publicportal/logo/PBZ/SVG/PBZ_White.svg",
+        "sourceMaterial": {
+          "path": "evidence/16293/source-material-91b381cc60754781b2e311e592cc6950/material.json",
+          "sha256": "e416f42bac113f82632317459e0a39600d7f505283ff51a68527195aa85f8b76"
+        },
+        "sourceUrl": "https://www.pbz.hr/"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://res.cloudinary.com/pbz-bank/image/upload/prod/publicportal/logo/PBZ/SVG/PBZ_White.svg",
+          "checkedAt": "2026-12-24T14:55:02.024577Z",
+          "independenceGroup": "PBZ first-party web and app publishing",
+          "kind": "official",
+          "observation": "PBZ’s current Croatian retail site labels the logo Privredna Banka Zagreb Logo and names the Cloudinary SVG in its image URL. The downloaded original has a complete five-path white three-arch bridge and square frame, independent of the PBZ and group lettering. The linked homepage stylesheet sets the navigation field to #0b4a35.",
+          "url": "https://www.pbz.hr/"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:55:03.820292Z",
+          "independenceGroup": "PBZ first-party web and app publishing",
+          "kind": "official",
+          "observation": "PBZ’s identity announcement describes the rollout beginning in mid-October 2025 and establishes dark green as the primary brand color. The current homepage and app confirm actual continued use.",
+          "url": "https://www.pbz.hr/en/gradjani/novi-vizualni-identitet.html"
+        },
+        {
+          "assetUrl": "https://play-lh.googleusercontent.com/TdCWZmrI83qMQVIG5FYIMDIwBLIewkM4fGpwXOAAGcV9n-dbzzSDoRFzBvywYFsZriPZbCK7_kcbW_owFwtB04E=s0-br30",
+          "checkedAt": "2026-12-24T14:55:02.058876Z",
+          "independenceGroup": "PBZ first-party web and app publishing",
+          "kind": "official",
+          "observation": "The current listing names Privredna banka Zagreb d.d. as publisher and shows the banking app updated December 10, 2026. Its artwork shows the same white framed bridge on #0b4a35. HR is a separate app-country label. The raster confirms palette and current standalone use, not geometry or a circular design.",
+          "url": "https://play.google.com/store/apps/details?id=hr.asseco.android.intesa.isbd.pbz"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:55:03.219213Z",
+          "independenceGroup": "Croatian National Bank regulator",
+          "kind": "third-party",
+          "observation": "The Croatian National Bank bulletin lists Privredna banka Zagreb d.d., Zagreb among Croatian banks on PDF page 95. The PDF was retrieved through the tokenless public URL and its page text independently confirms the entity, not the artwork.",
+          "url": "https://www.hnb.hr/c/document_library/get_file?groupId=20182&uuid=77b572ff-6a3c-eefc-3393-3e4d21e46c2e#page=95"
+        }
+      ],
+      "status": "open",
+      "taskKey": "e9a7707130e115d26b2db6238ebc21f14d2a17d92a867ec2da751438de6f94f3",
+      "verification": {
+        "checkedAt": "2026-12-24T14:57:38.483579Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "006d4ccd3c54162025e1c06eed4492513eacc85b19dd9e2ad216e8c42293ce0b",
+        "xmlSha256": "9bacfda452cec0998a520de5e239adfb4f90bbea833243c47306f6a9feaf8fef"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "e9a7707130e115d26b2db6238ebc21f14d2a17d92a867ec2da751438de6f94f3",
+      "outcome": "published",
+      "processedAt": "2026-12-24T14:56:12.674469Z",
+      "publication": {
+        "candidateIconHash": "006d4ccd3c54162025e1c06eed4492513eacc85b19dd9e2ad216e8c42293ce0b",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "9efa5815e0a663c9e55a76c7c43c55f888dd56ff6be173a7dffab252d04409a0",
+          "head": "bank-icon-maintenance/16293",
+          "headCommit": "432636b33a823d2739843d3de2e1cab9b1f960d4",
+          "number": 242,
+          "observedAt": "2026-12-24T15:00:01.207680Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: PBZ (Company.id 16293)",
+          "url": "https://github.com/zenmoney/banks/pull/242"
+        }
+      },
+      "reason": "The frozen Croatian PBZ record has no icon. The current Croatian bank homepage and app use a white bridge emblem on dark green, and the homepage supplies an original SVG with the complete emblem distinct from its wordmarks. The tokenless public regulator bulletin independently confirms the entity.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
