@@ -1,0 +1,149 @@
+{
+  "lastAttemptAt": "2026-12-24T15:07:22.043870Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16285/assessed-f255a4e7b15e36e9f7bcb04c14b0084b7e7a092f6fd94fb98efbcfc95d72c473.json",
+        "sha256": "f255a4e7b15e36e9f7bcb04c14b0084b7e7a092f6fd94fb98efbcfc95d72c473"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The operating national retail brand directly references the exact vector in current site markup alongside current services and a dated active offer. The desktop lockup and touch icon are other current presentations from the same site, not evidence of a rebrand or different period.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The selected metadata names Crédit Agricole, France, on credit-agricole.fr. The same national French retail domain names the brand and presents its banking services, and its own compact header points directly to the chosen asset. The source is not a regional, group holding-company, or individual product substitution.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The HTML, SVGs and touch icon are one primary publisher and are not independent confirmations. Its exact direct current-use reference and downloaded original asset establish identity, currency and the compact variant without an unresolved gap requiring secondary search.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The original SVG supplies the complete standalone, transparent CA monogram with original fills #009598, #006F4E and #ED1C24. The separate red accent and green underline are intrinsic, the document renders without accompanying text, and the website uses this compact role explicitly. The Apple touch PNG corroborates the compact geometry family, with a different backing and slightly different sampled colors. The source is suitable to prepare for a square catalog cell; final fit and theme legibility still require rendering.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/89fdede7cb3e32310b5111346bcfc37e92d3bfaf0a21d5a8d237b732b77e7cf5.json",
+        "sha256": "89fdede7cb3e32310b5111346bcfc37e92d3bfaf0a21d5a8d237b732b77e7cf5"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The source and exact final preserve the teal sweep, dark-green A and integral underline, detached red accent, original negative spaces, and transparent exterior. The hidden slogan remains absent.",
+        "faithful": true,
+        "iconHash": "da49503f08581d70bc2ff230277ed7a5c085cce870d11ad0c941590f31811896",
+        "path": "evidence/16285/candidate-da49503f08581d70bc2ff230277ed7a5c085cce870d11ad0c941590f31811896.svg",
+        "proportionsJudgement": "Only whole-mark placement changes. The aspect ratio, internal gaps and independent accents are intact, and the square viewport leaves margin around all tips. The green elements are darker on the dark theme but remain distinct alongside the teal sweep and red accent.",
+        "rationale": "First icon for the French retail record, using the bank’s current compact CA monogram rather than its desktop slogan lockup.",
+        "role": "Standalone CA monogram",
+        "sha256": "da49503f08581d70bc2ff230277ed7a5c085cce870d11ad0c941590f31811896",
+        "sourceAssetUrl": "https://www.credit-agricole.fr/content/dam/assetsca/master/public/commun/images/autre/images/CA_Logo_seul-1.svg",
+        "sourceUrl": "https://www.credit-agricole.fr/",
+        "transforms": [
+          "Removed 23 Illustrator leftover outlined slogan paths hidden by .st0 display:none; resolved the visible class fills to unchanged explicit #006F4E, #ED1C24 and #009598 and removed unused source CSS/metadata. Exact source path data and rectangle geometry/paint order for all four visible marks are unchanged.",
+          "Preserved the common scale 0.450728 and translated the entire emblem by (+85.5, +401.5) into viewBox 0 0 2280 2280. No per-part transform, cropping, distortion, recolor, opacity change, or background was added.",
+          "Ran SVGO 4.1.0 with frozen config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e; trial grew 1315 to 1564 bytes. Selected exact working bytes SHA-256 da49503f08581d70bc2ff230277ed7a5c085cce870d11ad0c941590f31811896 as smaller with exact source geometry and no optimizer edge-alpha changes."
+        ],
+        "variant": "Original transparent compact French retail variant in teal, dark green and red. Neither an app tile nor an added circular backing.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "No icon.svg at the frozen base. The first resource displays the complete Crédit Agricole CA monogram."
+      },
+      "candidateIconHash": "da49503f08581d70bc2ff230277ed7a5c085cce870d11ad0c941590f31811896",
+      "checkedAt": "2026-12-24T15:07:22.043870Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "0edcc2af09e36135661c015dba752c791e59dadee75a5e8c56f29f5497490053",
+        "head": "bank-icon-maintenance/16285",
+        "headCommit": "308c42efd565326ed7ae3a564ed50c4220bb19a6",
+        "number": 243,
+        "observedAt": "2026-12-24T15:16:56.813188Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Crédit Agricole (Company.id 16285)",
+        "url": "https://github.com/zenmoney/banks/pull/243"
+      },
+      "reason": "The frozen French Crédit Agricole record has no icon. The current French retail banking homepage serves a standalone original vector CA monogram in its compact header, separate from the desktop slogan lockup.",
+      "reviewPackage": {
+        "path": "evidence/16285/candidate-5863a7439276e86e9dffd245581e16b204ba48423f6b36346c50929ad746b947.json",
+        "sha256": "5863a7439276e86e9dffd245581e16b204ba48423f6b36346c50929ad746b947"
+      },
+      "sourceCandidate": {
+        "iconHash": "4a3b0d2a941677f6fb37a438d20deacc3cea1d6fdc728f72cf3d7ca099cc0ca9",
+        "path": "evidence/16285/research-a2fd07b95fc049fea652d4ed6353e862/fetch-4de5a3a249c747799af5338c2d9ee661/attempt-1/body.bin",
+        "rationale": "First addition from the bank's current standalone original vector, not a cropped slogan lockup or traced touch icon. The original artwork includes the full CA monogram, red accent and green underline with no visible accompanying words.",
+        "retrieval": {
+          "path": "evidence/16285/research-a2fd07b95fc049fea652d4ed6353e862/fetch-4de5a3a249c747799af5338c2d9ee661/receipt.json",
+          "sha256": "e4cca68dc20482b13548efbfd34764dde5b66f896522161fa45325e30cb30b3e"
+        },
+        "sourceAssetUrl": "https://www.credit-agricole.fr/content/dam/assetsca/master/public/commun/images/autre/images/CA_Logo_seul-1.svg",
+        "sourceUrl": "https://www.credit-agricole.fr/"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://www.credit-agricole.fr/content/dam/assetsca/master/public/commun/images/autre/images/CA_Logo_seul-1.svg",
+          "checkedAt": "2026-12-24T15:05:32Z",
+          "independenceGroup": "Crédit Agricole French retail banking website",
+          "kind": "official",
+          "observation": "The national French retail site identifies itself as Banque & Assurances - Crédit Agricole, lists current retail banking services and advertises a current dated offer. Its compact, sticky and dialog header markup references this exact SVG. The bank-hosted Adobe Illustrator SVG uses native paths and a rectangle rather than raster or font data. The rendered mark is a teal sweep over a dark green A, with a separate red upper-right accent and dark green underline; there is no visible accompanying name or slogan.",
+          "url": "https://www.credit-agricole.fr/"
+        },
+        {
+          "assetUrl": "https://www.credit-agricole.fr/content/dam/assetsca/master/public/commun/images/autre/images/NPC-logo_Agir_chaque_jour_CA_H_Desktop-1.svg",
+          "checkedAt": "2026-12-24T15:05:32Z",
+          "independenceGroup": "Crédit Agricole French retail banking website",
+          "kind": "official",
+          "observation": "The desktop header and social preview reference a separate official lockup. The rendered file places the same CA symbol family among large slogan text and uses different visible paint values. This lockup is context only and is not suitable as the catalog icon.",
+          "url": "https://www.credit-agricole.fr/"
+        },
+        {
+          "assetUrl": "https://www.credit-agricole.fr/content/dam/assetsca/npc/logos/icone_ca_pwa.png",
+          "checkedAt": "2026-12-24T15:05:32Z",
+          "independenceGroup": "Crédit Agricole French retail banking website",
+          "kind": "official",
+          "observation": "The homepage declares this 192 by 192 PNG as its Apple touch icon. It shows the complete same-form CA monogram, including the separate red accent and green underline, on a white rounded-square field. It supports current small-icon use and a white-field presentation, but does not establish exact color equivalence, an official circular icon, or vector geometry.",
+          "url": "https://www.credit-agricole.fr/"
+        }
+      ],
+      "status": "open",
+      "taskKey": "c6222b429901822d5fd31c82b1f77b1bf9078de1390be939e781cc3f3643459a",
+      "verification": {
+        "checkedAt": "2026-12-24T15:12:21.047348Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "da49503f08581d70bc2ff230277ed7a5c085cce870d11ad0c941590f31811896",
+        "xmlSha256": "7917d6ece011e9fad19ff3ab42fc8158dbb4bbd0bdc22b95bc0e6d119b3579f9"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "c6222b429901822d5fd31c82b1f77b1bf9078de1390be939e781cc3f3643459a",
+      "outcome": "published",
+      "processedAt": "2026-12-24T15:07:22.043870Z",
+      "publication": {
+        "candidateIconHash": "da49503f08581d70bc2ff230277ed7a5c085cce870d11ad0c941590f31811896",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "0edcc2af09e36135661c015dba752c791e59dadee75a5e8c56f29f5497490053",
+          "head": "bank-icon-maintenance/16285",
+          "headCommit": "308c42efd565326ed7ae3a564ed50c4220bb19a6",
+          "number": 243,
+          "observedAt": "2026-12-24T15:16:56.813188Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Crédit Agricole (Company.id 16285)",
+          "url": "https://github.com/zenmoney/banks/pull/243"
+        }
+      },
+      "reason": "The frozen French Crédit Agricole record has no icon. The current French retail banking homepage serves a standalone original vector CA monogram in its compact header, separate from the desktop slogan lockup.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
