@@ -1,0 +1,188 @@
+{
+  "lastAttemptAt": "2026-12-24T15:08:17.485880Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16286/assessed-9fac91f5479803b33ab76a4c7f9a78a842c24258b364eef0a2cb5715b3265f15.json",
+        "sha256": "9fac91f5479803b33ab76a4c7f9a78a842c24258b364eef0a2cb5715b3265f15"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The exact mark is used now by the operating French retail site and its national gateway; the Confédération Nationale’s December 2026 national redesign announcement and contemporaneous outside reporting explain the ongoing transition. No claim is made that every channel already completed the rollout.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The candidate comes from the responsive retail header of the exact French host in the Crédit Mutuel record. The host’s national homepage both shows the same mark and links this French retail page. This is Crédit Mutuel retail branding, not a separate federation or successor asset.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The French retail page, national bank homepage, CNCM press release and visual guide are treated as one brand-origin family. Coop FR and MoneyVox are separate publishers reporting the rollout but may draw on the announcement; the original French retail page and its vector bytes, not those articles, establish the exact selection.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The original square-viewBox retail SVG contains the entire letter-free, three-lobe white emblem and its official rounded red enclosure; it needs no lockup extraction or invented padding. The enclosure is structurally part of the compound red contour, with cutouts matched by opaque white paths, and is the branded silhouette used for this variant. The white emblem needs that red to remain legible on light themes. Preserve the complete contour, existing transparency, and the exact retail red and white; do not substitute the press-lockup red or reshape the retail mark as an incidental plain backing.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/767e8a9ac64d6f78296c150c80cffeafb432b1ad9016af33509936d06de2e57c.json",
+        "sha256": "767e8a9ac64d6f78296c150c80cffeafb432b1ad9016af33509936d06de2e57c"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The three white lobes remain opaque; the red connecting channels and rounded corners are intact, with unchanged exterior transparency. The small dark center gap between two lobes is the source’s red channel, not a lost white fill.",
+        "faithful": true,
+        "iconHash": "346d387541316427702aa2fca0c6d052ce63b92f5d5a3ee05e2cc272bb9d744d",
+        "path": "evidence/16286/candidate-346d387541316427702aa2fca0c6d052ce63b92f5d5a3ee05e2cc272bb9d744d.svg",
+        "proportionsJudgement": "The original square viewport and all contour positions are unchanged. The rounded red enclosure is integral to this variant and not replaced with a catalog circle. Both themes leave clear margins and strong white/red contrast.",
+        "rationale": "First icon from the official French retail header, using the complete current standalone mutualist emblem and its source red enclosure.",
+        "role": "Standalone emblem",
+        "sha256": "346d387541316427702aa2fca0c6d052ce63b92f5d5a3ee05e2cc272bb9d744d",
+        "sourceAssetUrl": "https://cdnsi.e-i.com/INGR/sd/cm_2023/11.130.10/fr/images/css/env/logo_simple.svg",
+        "sourceUrl": "https://www.creditmutuel.fr/fr/particuliers.html",
+        "transforms": [
+          "Materialized the original stylesheet’s two class fills as identical inline fill attributes: #e30620 for the compound red shape and #fff for each of the three separate opaque white shapes. Preserved all four path data strings, the 150 × 150 viewBox, proportions and exterior transparency. No extraction, redraw, recoloring, crop, recentering, transform or backing adaptation.",
+          "Ran frozen-config SVGO 4.1.0 (config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e): 1449 B working vs 1324 B trial. Retained the working SVG byte-for-byte as final, SHA-256 346d387541316427702aa2fca0c6d052ce63b92f5d5a3ee05e2cc272bb9d744d. The trial merges three distinct white paths and perturbs antialias alpha at the internal contour contacts; the size reduction did not justify replacing the exact source contours/paint arrangement."
+        ],
+        "variant": "Current French retail Crédit Mutuel emblem: three white lobes within its original rounded solid red silhouette, transparent outside. The red outer contour and lobe cutouts are in one compound path and the white lobes are opaque paint, not transparency. The source branded silhouette is not an incidental separable plain field.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "No icon.svg at the frozen base. This first addition supplies the French retail bank’s recognizable red-and-white mutualist emblem."
+      },
+      "candidateIconHash": "346d387541316427702aa2fca0c6d052ce63b92f5d5a3ee05e2cc272bb9d744d",
+      "checkedAt": "2026-12-24T15:08:17.485880Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "a24a65b430a63eb51dc8c478dceb478928d4eff98ebd6d8d1ef0ef8272660fa3",
+        "head": "bank-icon-maintenance/16286",
+        "headCommit": "6c3865ca9d6e5e896899bd9d88b022994524091d",
+        "number": 244,
+        "observedAt": "2026-12-24T15:21:29.387628Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Crédit Mutuel (Company.id 16286)",
+        "url": "https://github.com/zenmoney/banks/pull/244"
+      },
+      "reason": "First addition: the frozen catalog entry has no icon. The French Crédit Mutuel retail site supplies a self-contained original SVG of the complete standalone red-and-white mutualist emblem in current use.",
+      "reviewPackage": {
+        "path": "evidence/16286/candidate-1097896ccefc5a48f5f1a889dd178b6286e215cf7c2c803b4dffa6642d260875.json",
+        "sha256": "1097896ccefc5a48f5f1a889dd178b6286e215cf7c2c803b4dffa6642d260875"
+      },
+      "sourceCandidate": {
+        "iconHash": "c27fd6dfbaa2995aaab9a5656b88423446e005379e1dca4963ab4d49d771b017",
+        "path": "evidence/16286/research-1679760e4563492d9fed3b0342805886/fetch-9b831d0c96754a71826df3911ebd3910/attempt-1/body.bin",
+        "rationale": "Use the official standalone SVG served by the French Crédit Mutuel retail header. Preserve its 150-by-150 viewport, four path geometries, opaque white detail and transparent exterior. If necessary for the candidate converter, materialize the two existing SVG class fills as identical literal path fills without editing path data or changing paint; preserve the source independently and verify the final bytes on both themes and at small icon sizes.",
+        "retrieval": {
+          "path": "evidence/16286/research-1679760e4563492d9fed3b0342805886/fetch-9b831d0c96754a71826df3911ebd3910/receipt.json",
+          "sha256": "cd8bd2167574d4a0c042b219c96b3d1069ba31cdb70fcd7b871b311482a1ca05"
+        },
+        "sourceAssetUrl": "https://cdnsi.e-i.com/INGR/sd/cm_2023/11.130.10/fr/images/css/env/logo_simple.svg",
+        "sourceUrl": "https://www.creditmutuel.fr/fr/particuliers.html"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://cdnsi.e-i.com/INGR/sd/cm_2023/11.130.10/fr/images/css/env/logo_simple.svg",
+          "checkedAt": "2026-12-24T15:06:20Z",
+          "independenceGroup": "Crédit Mutuel national brand and linked French retail sites",
+          "kind": "official",
+          "observation": "The French retail page linked from the main site names this exact CDN asset Crédit Mutuel in its mobile header and references it as its organization logo. The directly served SVG has a square viewBox, one red compound path and three matching white paths with literal colors, no linked images, and no accompanying lettering. An independent local SVG rendering showed all three white lobes, a complete rounded red silhouette and transparent exterior.",
+          "url": "https://www.creditmutuel.fr/fr/particuliers.html"
+        },
+        {
+          "assetUrl": "https://cdnsi.e-i.com/INGR/sd/cm_2015/61.130.9/fr/images/css/env/logo_mini.svg",
+          "checkedAt": "2026-12-24T15:06:20Z",
+          "independenceGroup": "Crédit Mutuel national brand and linked French retail sites",
+          "kind": "official",
+          "observation": "The French national entry page markets live retail banking and points to the retail site. Its 37-by-37 mobile header image shows the same three white lobes on a rounded red enclosure; the SVG wrapper contains only an embedded PNG and is evidence of use, not an original-vector source. Sampling its rendered opaque red agrees with the selected retail vector.",
+          "url": "https://www.creditmutuel.fr/home/index.html"
+        },
+        {
+          "assetUrl": "https://cdnsi.e-i.com/INGR/sd/cm_2015/61.130.9/fr/images/css/env/logo.svg",
+          "checkedAt": "2026-12-24T15:06:20Z",
+          "independenceGroup": "Crédit Mutuel national brand and linked French retail sites",
+          "kind": "official",
+          "observation": "The desktop header lockup shows the same emblem beside the separate two-line bank name; the served SVG only wraps an embedded PNG. Rejected as candidate material.",
+          "url": "https://www.creditmutuel.fr/home/index.html"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T15:06:20Z",
+          "independenceGroup": "Crédit Mutuel national brand and linked French retail sites",
+          "kind": "official",
+          "observation": "The Confédération Nationale announced the redesign for the French national Crédit Mutuel mark on 4 December 2026. It identifies the three intertwined circles as the mutualist emblem, describes mobile-first legibility and says deployment across customer sites and apps starts progressively in December 2026.",
+          "url": "https://www.creditmutuel.com/fr/presse/communiques-de-presse/2026/nouvelle-identite-marque-credit-mutuel.html"
+        },
+        {
+          "assetUrl": "https://cdnwmsi.e-i.com/SITW/wm/global/1.0.0/cm-com/assets/presse/kit-comm/logo/logo-credit-mutuel.svg",
+          "checkedAt": "2026-12-24T15:06:20Z",
+          "independenceGroup": "Crédit Mutuel national brand and linked French retail sites",
+          "kind": "official",
+          "observation": "The official design kit publishes a genuine vector logo with a complete three-white-lobe emblem on a rounded red enclosure beside the blue bank name. The rendered geometry supports the mark family; the press-kit version uses a different literal red from the retail header and is not the selected source.",
+          "url": "https://www.creditmutuel.com/fr/presse/kit-communication/2026/ressources-nouvelle-identite-marque.html"
+        },
+        {
+          "assetUrl": "https://cdnwmsi.e-i.com/SITW/wm/global/1.0.0/cm-com/assets/presse/kit-comm/guide-utilisation-logo-credit-mutuel-2026.pdf",
+          "checkedAt": "2026-12-24T15:06:20Z",
+          "independenceGroup": "Crédit Mutuel national brand and linked French retail sites",
+          "kind": "official",
+          "observation": "The guide describes the emblem and lettering as a lockup, treats standalone use as appropriate for compact digital identifiers such as favicons and avatars, and specifies opaque white lobes in the full-color mark. The retail site itself uses the symbol alone in its mobile header.",
+          "url": "https://www.creditmutuel.com/fr/presse/kit-communication/2026/ressources-nouvelle-identite-marque.html"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T15:07:01Z",
+          "independenceGroup": "Coop FR trade association publication",
+          "kind": "third-party",
+          "observation": "Coop FR’s article dated 7 December 2026 also reports the 4 December unveiling and a brand evolution for digital use. Its reporting corroborates the public rollout, not the exact retail geometry or color.",
+          "url": "https://www.entreprises.coop/le-credit-mutuel-devoile-sa-nouvelle-identite-visuelle"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T15:07:01Z",
+          "independenceGroup": "MoneyVox editorial publication",
+          "kind": "third-party",
+          "observation": "MoneyVox reports the same 4 December presentation, the retention of the three-circle motif, and a gradual rollout. It is contextual reporting and not the vector source.",
+          "url": "https://www.moneyvox.fr/banque/actualites/111580/credit-mutuel-ce-qui-change-pour-le-logo-de-votre-banque"
+        }
+      ],
+      "status": "open",
+      "taskKey": "5dee4e78818e29ed90620ba64422196bc27783b5e69fd0db640179d8c1c20844",
+      "verification": {
+        "checkedAt": "2026-12-24T15:12:21.056633Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "346d387541316427702aa2fca0c6d052ce63b92f5d5a3ee05e2cc272bb9d744d",
+        "xmlSha256": "727769ae8d18f967b49de01027831ae92d08bc9289fce92d740a6d61003a85d9"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "5dee4e78818e29ed90620ba64422196bc27783b5e69fd0db640179d8c1c20844",
+      "outcome": "published",
+      "processedAt": "2026-12-24T15:08:17.485880Z",
+      "publication": {
+        "candidateIconHash": "346d387541316427702aa2fca0c6d052ce63b92f5d5a3ee05e2cc272bb9d744d",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "a24a65b430a63eb51dc8c478dceb478928d4eff98ebd6d8d1ef0ef8272660fa3",
+          "head": "bank-icon-maintenance/16286",
+          "headCommit": "6c3865ca9d6e5e896899bd9d88b022994524091d",
+          "number": 244,
+          "observedAt": "2026-12-24T15:21:29.387628Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Crédit Mutuel (Company.id 16286)",
+          "url": "https://github.com/zenmoney/banks/pull/244"
+        }
+      },
+      "reason": "First addition: the frozen catalog entry has no icon. The French Crédit Mutuel retail site supplies a self-contained original SVG of the complete standalone red-and-white mutualist emblem in current use.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
