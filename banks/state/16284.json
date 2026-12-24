@@ -1,0 +1,16 @@
+{
+  "lastAttemptAt": "2026-12-24T15:20:11.301784Z",
+  "lastAttemptResult": "unconfirmed",
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "0c44c731e737dcdcec3d35fac4803c96883ae8dd22e926b81a1986ff1fbca81d",
+      "outcome": "unconfirmed",
+      "processedAt": "2026-12-24T15:20:11.301784Z",
+      "reason": "The French Caisse d’Épargne network is active and its current standalone white squirrel on a red gradient square is confirmed in live retail and sign-in branding. The pinned catalog baseline has no icon. All verified current standalone bank assets were raster; the SVG retrieved is an older flat-red Groupe Caisse d’Épargne lockup, and the current-looking third-party listing did not yield verified original vector bytes.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
