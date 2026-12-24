@@ -1,8 +1,11 @@
 {
-  "lastAttemptAt": "2026-12-24T14:09:16.615767Z",
+  "lastAttemptAt": "2026-12-24T17:11:19.874393Z",
   "lastAttemptResult": "candidate",
+  "lastVerifiedAt": "2026-12-24T14:14:19.516669Z",
   "proposals": [
     {
+      "acceptedHeadCommit": "5c3516c0cbc003f9162662381d8bcb808709f180",
+      "acceptedIconHash": "7f3a4cef8e600f1d9b13662a75ae4231f39d4fc2258190d7d91dc148e3da6640",
       "agentAssessment": {
         "path": "evidence/16296/assessed-83b269b31e7229bfdde9067d7d6be85145ae7ae8b660e8679b72a6eede311252.json",
         "sha256": "83b269b31e7229bfdde9067d7d6be85145ae7ae8b660e8679b72a6eede311252"
@@ -58,11 +61,78 @@
         "head": "bank-icon-maintenance/add-missing-AUNj1R-16296",
         "headCommit": "5c3516c0cbc003f9162662381d8bcb808709f180",
         "number": 234,
-        "observedAt": "2026-12-24T14:20:49.450073Z",
-        "state": "open",
+        "observedAt": "2026-12-24T17:01:59.514268Z",
+        "state": "merged",
         "target": "zenmoney/banks",
         "title": "Bank icon: MBH Bank (Company.id 16296)",
         "url": "https://github.com/zenmoney/banks/pull/234"
+      },
+      "mrHistory": [
+        {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "95b404816665883d3f272d53e066d469f87c41cb6926ece62eabc5c4ecf36c9a",
+          "head": "bank-icon-maintenance/add-missing-AUNj1R-16296",
+          "headCommit": "5c3516c0cbc003f9162662381d8bcb808709f180",
+          "number": 234,
+          "observedAt": "2026-12-24T14:20:49.450073Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: MBH Bank (Company.id 16296)",
+          "url": "https://github.com/zenmoney/banks/pull/234"
+        }
+      ],
+      "mrOutcome": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "95b404816665883d3f272d53e066d469f87c41cb6926ece62eabc5c4ecf36c9a",
+        "closedAt": "2026-12-24T16:16:52Z",
+        "head": "bank-icon-maintenance/add-missing-AUNj1R-16296",
+        "headCommit": "5c3516c0cbc003f9162662381d8bcb808709f180",
+        "mergeCommit": "e90eafb40fe235239fe9fd5de12e2742a0e992d2",
+        "mergedAt": "2026-12-24T16:16:52Z",
+        "number": 234,
+        "state": "merged",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: MBH Bank (Company.id 16296)",
+        "url": "https://github.com/zenmoney/banks/pull/234"
+      },
+      "outcomeSync": {
+        "currentVerification": "retained-candidate-verification",
+        "observedAt": "2026-12-24T17:01:59.514268Z",
+        "proof": {
+          "accepted": {
+            "commit": "e90eafb40fe235239fe9fd5de12e2742a0e992d2",
+            "iconHash": "7f3a4cef8e600f1d9b13662a75ae4231f39d4fc2258190d7d91dc148e3da6640",
+            "metadataHash": "915429a68bc5e596de57e0144552c5bb187ee6eaa0f1d38a34894660bd609769"
+          },
+          "current": {
+            "commit": "070a807a4b6152252f5fc9bdf50706e2114f0dfb",
+            "iconHash": "7f3a4cef8e600f1d9b13662a75ae4231f39d4fc2258190d7d91dc148e3da6640",
+            "metadataHash": "915429a68bc5e596de57e0144552c5bb187ee6eaa0f1d38a34894660bd609769"
+          },
+          "path": "banks/MBH Bank_16296-hu/icon.svg",
+          "ref": "refs/heads/main",
+          "reviewedCommit": "5c3516c0cbc003f9162662381d8bcb808709f180",
+          "target": "zenmoney/banks"
+        },
+        "provider": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "95b404816665883d3f272d53e066d469f87c41cb6926ece62eabc5c4ecf36c9a",
+          "closedAt": "2026-12-24T16:16:52Z",
+          "head": "bank-icon-maintenance/add-missing-AUNj1R-16296",
+          "headCommit": "5c3516c0cbc003f9162662381d8bcb808709f180",
+          "mergeCommit": "e90eafb40fe235239fe9fd5de12e2742a0e992d2",
+          "mergedAt": "2026-12-24T16:16:52Z",
+          "number": 234,
+          "state": "merged",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: MBH Bank (Company.id 16296)",
+          "url": "https://github.com/zenmoney/banks/pull/234"
+        },
+        "schemaVersion": 1,
+        "sourceStateCommit": "9346d25c58898272e0cf29570272a3abe7595685"
       },
       "reason": "First addition for the pinned MBH Bank record, which has no icon. The current Hungarian bank uses the flat blue-to-teal MBH lettermark in its official merchant portal lockup; a bank-attributed SVG mirror preserves that lockup as original vector paths with independently removable BANK lettering.",
       "reviewPackage": {
@@ -122,7 +192,7 @@
           "url": "https://play.google.com/store/apps/details?hl=en&id=hu.bb.mobilapp"
         }
       ],
-      "status": "open",
+      "status": "accepted",
       "taskKey": "568fcfd6c521084dbd9dbd188734172e3d3d64f754cd57cfb97a446b0de848ff",
       "verification": {
         "checkedAt": "2026-12-24T14:14:19.516669Z",
@@ -130,6 +200,152 @@
         "converter": "com.android.tools:sdk-common:32.4.0",
         "sourceSha256": "7f3a4cef8e600f1d9b13662a75ae4231f39d4fc2258190d7d91dc148e3da6640",
         "xmlSha256": "578d4afcac513d12be7c8c927db8ff682963ec2563a574d0ec9624369a1f9a32"
+      }
+    },
+    {
+      "agentAssessment": {
+        "path": "evidence/16296/assessed-15a071114254e12ed205f140845f6b90e6f724a985c0a5fd67bfd14087367fbc.json",
+        "sha256": "15a071114254e12ed205f140845f6b90e6f724a985c0a5fd67bfd14087367fbc"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The live careers header and current MBH Bank App both use the white mark; the merchant portal confirms the same contours in color",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "MBH Bank Nyrt. names the catalog domain in its manual. Apple links the Hungarian retail app to that domain despite the MKB seller name",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The bank supplies brand evidence. Apple distributes the app; Commons mirrors the vector. The review explains the requested change, not the brand identity",
+        "uncertainties": [],
+        "variant": {
+          "basis": "White on teal is evidenced by the bank and Apple. The requester explicitly selected the flat #298A8C sample for this icon. A solid circular field preserves contrast on white; the round crop is a catalog choice, not Apple’s mask",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/139e18d47b4cf0c492067b46e01d51adf351a7b2678bf9d03146141477f31c30.json",
+        "sha256": "139e18d47b4cf0c492067b46e01d51adf351a7b2678bf9d03146141477f31c30"
+      },
+      "baseIconHash": "7f3a4cef8e600f1d9b13662a75ae4231f39d4fc2258190d7d91dc148e3da6640",
+      "candidate": {
+        "detailsJudgement": "The M joint, open B counters and curved gap before H retain their original outlines",
+        "faithful": true,
+        "iconHash": "f0646110551e32d83c2c21383ef0fbf4a1495083574b6812a117a6cea5d9bee1",
+        "path": "evidence/16296/candidate-f0646110551e32d83c2c21383ef0fbf4a1495083574b6812a117a6cea5d9bee1.svg",
+        "proportionsJudgement": "The mark stays centered at its original scale with clear margins. At 24 px the gap is fine but the mark reads, and the gap is clearer at 32 and 48 px",
+        "rationale": "Addresses the post-merge review of PR #234: keep the original MBH paths and replace the white disc with the filled variant.",
+        "role": "lettermark",
+        "sha256": "f0646110551e32d83c2c21383ef0fbf4a1495083574b6812a117a6cea5d9bee1",
+        "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/MBH_Bank_logo_2023.svg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MBH_Bank_logo_2023.svg",
+        "transforms": [
+          "Retained the three original MBH paths, omitting the separate BANK line as in #234. Preserved the merged viewport, translation and circle. For this bank only, the requester approved replacing gradient fills with white and using the sampled teal for the circle.",
+          "SVGO 4.1.0, config f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e: 3545 to 2589 bytes. The trial merged paths and rounded coordinates. Kept the working SVG (f0646110551e32d83c2c21383ef0fbf4a1495083574b6812a117a6cea5d9bee1) for exact geometry."
+        ],
+        "variant": "White MBH on a flat #298A8C catalog circle. The App Store icon is shaded; this is not a copy of its lighting or mask.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "The same teal disc and white letters now appear on both themes. The old white disc stood out on dark and disappeared on light."
+      },
+      "candidateIconHash": "f0646110551e32d83c2c21383ef0fbf4a1495083574b6812a117a6cea5d9bee1",
+      "checkedAt": "2026-12-24T17:11:19.874393Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "070a807a4b6152252f5fc9bdf50706e2114f0dfb",
+        "bodySha256": "d9738b148a86b61a89b973550b50e14ad1782478b804671e168ba748da9d678c",
+        "head": "bank-icon-maintenance/task-888f0cc57c70-16296",
+        "headCommit": "cd051c734596b58fd71cc0dd25859c0624f590cf",
+        "number": 255,
+        "observedAt": "2026-12-24T17:15:22.959393Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: MBH Bank (Company.id 16296)",
+        "url": "https://github.com/zenmoney/banks/pull/255"
+      },
+      "reason": "The accepted colors produce a white disc on dark themes. The bank publishes the same mark in white; the requester selected the flat App Store sample for this one bank.",
+      "reviewPackage": {
+        "path": "evidence/16296/candidate-e556fce4b8ec16f1e226f68b95998cf157843c2ed7ae48c5b03be1a1c14ea80d.json",
+        "sha256": "e556fce4b8ec16f1e226f68b95998cf157843c2ed7ae48c5b03be1a1c14ea80d"
+      },
+      "sourceCandidate": {
+        "iconHash": "916e3e5332496ac922938bfbe711510bdf5b18521042506f0a2c4bb0e5a39433",
+        "path": "evidence/16296/research-2c96571e495e4b5bbf9ccfae79073166/fetch-d1e810f9785d41cdb58cd3c1ecb865e3/attempt-1/body.bin",
+        "rationale": "Use the three source paths unchanged with the bank’s white treatment and the requested teal sample. The explicit color exception for MBH does not change geometry or add the separate BANK line.",
+        "retrieval": {
+          "path": "evidence/16296/research-2c96571e495e4b5bbf9ccfae79073166/fetch-d1e810f9785d41cdb58cd3c1ecb865e3/receipt.json",
+          "sha256": "f376b3ccffb88ea5f18631959ee40d5c9807e6e70a2abd0e5136652d8208c605"
+        },
+        "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/MBH_Bank_logo_2023.svg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MBH_Bank_logo_2023.svg"
+      },
+      "sources": [
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T17:11:19Z",
+          "independenceGroup": "Repository review",
+          "kind": "third-party",
+          "observation": "Follow-up to merged PR #234. The post-merge review requests white MBH lettering on App Store teal to remove the white disc on dark backgrounds",
+          "url": "https://github.com/zenmoney/banks/pull/234#pullrequestreview-6498970661"
+        },
+        {
+          "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/25/4d/05254d1f-e3eb-69b4-e90f-4bbfe93f7ae9/Placeholder.mill/1024x1024Icon.ApSiOS01.png",
+          "checkedAt": "2026-12-24T17:05:41.914878Z",
+          "independenceGroup": "MBH artwork distributed by Apple",
+          "kind": "official",
+          "observation": "MBH Bank App, Hungary, ID 1173353774. The 1024 px sRGB PNG has a shaded field. The most frequent pixel between MBH and BANK is #298A8C: RGB 41, 138, 140 at (512, 580), with 1,692 occurrences in x=197–825, y=564–612. This is a sampled fill, not a claim of one uniform brand color",
+          "url": "https://apps.apple.com/hu/app/mbh-bank-app/id1173353774?uo=4"
+        },
+        {
+          "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/MBH_Bank_logo_2023.svg",
+          "checkedAt": "2026-12-24T17:03:24.870580Z",
+          "independenceGroup": "Commons mirror of MBH artwork",
+          "kind": "third-party",
+          "observation": "Commons credits MBH Bank Nyrt. The stacked SVG has separate BANK lettering and three gradient MBH paths. All three path strings exactly match the merged icon. This is the original geometry source, not the white color reference",
+          "url": "https://commons.wikimedia.org/wiki/File:MBH_Bank_logo_2023.svg"
+        },
+        {
+          "assetUrl": "https://karrier.mbhbank.hu/DataCenter/Clientdata/RegistrationImages/mbh_logo_landscape_white.png",
+          "checkedAt": "2026-12-24T17:09:34.489779Z",
+          "independenceGroup": "MBH Bank",
+          "kind": "official",
+          "observation": "The bank’s careers header uses the same MBH mark in pure white. Its transparent PNG establishes the flat treatment, not the outlines",
+          "url": "https://karrier.mbhbank.hu/Datacenter/Registration/JobAdvertisements/allasok"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T17:09:17Z",
+          "independenceGroup": "MBH Bank",
+          "kind": "official",
+          "observation": "Page 2 of the May 2023 Netbank manual identifies MBH Bank Nyrt. and mbhbank.hu and shows the flat white MBH mark on teal",
+          "url": "https://netbank.mbhbank.hu/eibpublic_ib_S6/electrahelp/MBH_Netbank_kt_felhasznaloi_kezikonyv.pdf#page=2"
+        },
+        {
+          "assetUrl": "https://testpos.mbhbank.hu/images/full_logo.png",
+          "checkedAt": "2026-12-24T17:05:42.601803Z",
+          "independenceGroup": "MBH Bank",
+          "kind": "official",
+          "observation": "The merchant portal links to the bank homepage and shows the stacked gradient mark, including the open B–H gap, matching the original vector",
+          "url": "https://testpos.mbhbank.hu/"
+        },
+        {
+          "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/93/63/01936353-fada-998b-898f-c038f62ca6dd/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+          "checkedAt": "2026-12-24T17:03:11.212630Z",
+          "independenceGroup": "MBH artwork distributed by Apple",
+          "kind": "official",
+          "observation": "Apple lists MKB Bank Zrt. as seller of MBH Bank App, bundle hu.bb.mobilapp, with a December 15, 2026 release and a developer link to the MBH mobile app on mbhbank.hu. The JPEG confirms the variant; color was sampled from the lossless storefront PNG",
+          "url": "https://itunes.apple.com/search?term=MBH%20Bank%20App&entity=software&country=hu"
+        }
+      ],
+      "status": "open",
+      "taskKey": "888f0cc57c7065ac37fb68e30eae100a032586d695ec52e73f7664c713a3c191",
+      "verification": {
+        "checkedAt": "2026-12-24T17:13:23.957448Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "f0646110551e32d83c2c21383ef0fbf4a1495083574b6812a117a6cea5d9bee1",
+        "xmlSha256": "6b45d109dc9d8ab0591cb7e5f3df6c95af36f763468205e482491e35efc6aa80"
       }
     }
   ],
@@ -159,6 +375,32 @@
       "review": null,
       "sourceMR": null,
       "task": "add-missing"
+    },
+    {
+      "key": "888f0cc57c7065ac37fb68e30eae100a032586d695ec52e73f7664c713a3c191",
+      "outcome": "published",
+      "processedAt": "2026-12-24T17:11:19.874393Z",
+      "publication": {
+        "candidateIconHash": "f0646110551e32d83c2c21383ef0fbf4a1495083574b6812a117a6cea5d9bee1",
+        "mr": {
+          "base": "main",
+          "baseCommit": "070a807a4b6152252f5fc9bdf50706e2114f0dfb",
+          "bodySha256": "d9738b148a86b61a89b973550b50e14ad1782478b804671e168ba748da9d678c",
+          "head": "bank-icon-maintenance/task-888f0cc57c70-16296",
+          "headCommit": "cd051c734596b58fd71cc0dd25859c0624f590cf",
+          "number": 255,
+          "observedAt": "2026-12-24T17:15:22.959393Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: MBH Bank (Company.id 16296)",
+          "url": "https://github.com/zenmoney/banks/pull/255"
+        }
+      },
+      "reason": "The accepted colors produce a white disc on dark themes. The bank publishes the same mark in white; the requester selected the flat App Store sample for this one bank.",
+      "review": null,
+      "sourceMR": null,
+      "task": "update-existing"
     }
-  ]
+  ],
+  "verifiedIconHash": "7f3a4cef8e600f1d9b13662a75ae4231f39d4fc2258190d7d91dc148e3da6640"
 }
