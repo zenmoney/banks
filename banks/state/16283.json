@@ -1,112 +1,262 @@
 {
-  "lastAttemptAt": "2026-12-24T15:50:31.736056Z",
+  "lastAttemptAt": "2026-12-24T17:24:52.423170Z",
   "lastAttemptResult": "candidate",
   "proposals": [
     {
       "agentAssessment": {
-        "path": "evidence/16283/assessed-1a26e3043893a2d10fa01927da53ea23ba50ede253dc9e14c9761807073c4c91.json",
-        "sha256": "1a26e3043893a2d10fa01927da53ea23ba50ede253dc9e14c9761807073c4c91"
+        "path": "evidence/16283/assessed-94215c8226745cb0b90a48d01593ce2527239dfd52a934ef5942f20c7dc307ff.json",
+        "sha256": "94215c8226745cb0b90a48d01593ce2527239dfd52a934ef5942f20c7dc307ff"
       },
       "agentVisualAssessment": "suitable",
       "assessment": {
         "currency": {
-          "basis": "The active official French retail homepage currently uses this exact SVG link as its site favicon and separately repeats its arrow silhouette in the bank navigation and header. The live account-opening offer evidences ongoing brand use; this is not a historical or successor substitution.",
+          "basis": "The live retail homepage links the favicon and uses the arrow in navigation; the live bank app listing displays the white-on-pink mark. Dated independent coverage corroborates the current color direction.",
           "finding": "confirmed"
         },
         "identity": {
-          "basis": "The canonical domain matches Company.id 16283, and the fr-FR page names BoursoBank and offers its personal bank account in France. The favicon belongs to that exact French retail brand and product context, which is identified separately from the Boursorama SA legal operator.",
+          "basis": "The catalog's canonical BoursoBank retail domain names the active French bank and its Boursorama SA operator; the French BoursoBank app identifies the same Boursorama publisher.",
           "finding": "confirmed"
         },
-        "independenceRationale": "The homepage and the favicon are one official publisher, not two independent sources. The exact active retail homepage explicitly binds the asset to this brand and product; no independent evidence is needed to resolve identity, present use or role.",
+        "independenceRationale": "The retail site and Google Play are separate delivery surfaces for artwork from the same bank, not independent publishers of the design. MoneyVox contributes independent editorial corroboration only. Vector geometry comes exclusively from the bank-hosted SVG.",
         "uncertainties": [],
         "variant": {
-          "basis": "The linked original is a complete standalone brand mark, not the header wordmark or the alternate ICO. Its default magenta path and transparent backing are source-supported and suitable for square-cell preparation with proportional fit. Browser-specific white is an alternate paint, not another geometry. Final theme and small-size suitability still require actual candidate renders.",
+          "basis": "Use the original favicon's explicitly published #ffffff alternate without altering its three contours or two separating gaps. The bank app shows the same standalone white emblem on a uniform #ff008c field, independently observed on the homepage's pink vectors as well. Its field is a rounded square; the separate circle requested here is a catalog presentation, not part of the source SVG or a claim of official circular use.",
           "finding": "confirmed"
         }
       },
       "assetPublication": {
-        "path": "asset-publication/362aff7d1cc14753770e0af2016233417d74d6c4aea423caaa5001509566bd4b.json",
-        "sha256": "362aff7d1cc14753770e0af2016233417d74d6c4aea423caaa5001509566bd4b"
+        "path": "asset-publication/4325198bf8c4e16cebcd5bca5d1469ae5a6c06ee75877a35230c2ab632624216.json",
+        "sha256": "4325198bf8c4e16cebcd5bca5d1469ae5a6c06ee75877a35230c2ab632624216"
       },
       "baseIconHash": null,
       "candidate": {
-        "detailsJudgement": "The three tips, two transparent cuts and #e6007e fill are preserved in the source/final pairs.",
+        "detailsJudgement": "The arrow retains all three original tips, the angled cuts and the narrow pink gaps on both Desktop backgrounds",
         "faithful": true,
-        "iconHash": "c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb",
-        "path": "evidence/16283/candidate-c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb.svg",
-        "proportionsJudgement": "The square adds only transparent space to the sides. All three tips remain complete and the magenta silhouette remains clear on white and near-black.",
-        "rationale": "First icon for the active BoursoBank French retail record, using the complete official favicon mark.",
-        "role": "Standalone arrow symbol, without lettering.",
-        "sha256": "c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb",
+        "iconHash": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
+        "path": "evidence/16283/candidate-bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e.svg",
+        "proportionsJudgement": "The centered arrow clears the rim at every tip. The cuts remain visible at 24, 32 and 48 px, though finer at the smallest size",
+        "rationale": "Used the bank’s white arrow on a circle in the app’s pink, preserving both cuts and all three panels",
+        "role": "Standalone bank symbol",
+        "sha256": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
         "sourceAssetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
         "sourceUrl": "https://www.boursobank.com/",
         "transforms": [
-          "Retained the favicon's exact published default #e6007e fill and all source contours and negative space; omitted only its browser-specific white dark-mode rule to select the published fixed default variant.",
-          "Kept the 800.001 source height, no backing, no stretch, no crop. Expanded width from 685.762 to 800.001, adding 57.1195 transparent units at each horizontal side via whole-emblem translation. The source's vertical fit was unchanged.",
-          "Selected SVGO 4.1.0 trial with frozen config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e (791 to 763 bytes, final SVG SHA-256 c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb) after matching both theme comparisons and exact independent pixels at four sizes."
+          "Selected the published CSS dark-mode paint #fff as the fixed fill rather than recoloring the emblem; omitted the default #e6007e paint and theme-dependent CSS from the catalog vector only. The original source bytes and its entire path data remain intact in their respective artifacts.",
+          "Added a separate flat #ff008c circle (the exact bank app and homepage color) at (400, 400), radius 400, inscribed in an 800 × 800 viewport with transparency outside. The circle does not mask or clip the arrow.",
+          "Applied translation (160.02, 120) after uniform 0.7× scaling to the complete original path. Its librsvg ink box was approximately x=0.0234–685.6328, y=0–800; its transformed full bounds center at (400, 400) to within 0.01 viewBox unit. The mark fills 70% of the canvas height, between the bank app’s measured 60.7% and the group-linked avatar’s 72.0%, keeping close to the latter while preserving at least about 31 viewBox units of radial clearance even for the corners of the full emblem's bounding rectangle.",
+          "SVGO expanded 834 bytes to 913. Both versions rendered identically at 24, 32, 48 and 162 px on light and dark backgrounds, so the smaller working version was retained."
         ],
-        "variant": "Published default magenta path on transparency, not the favicon CSS white dark-mode variant.",
+        "variant": "White BoursoBank arrow on a pink catalog circle",
         "visibleDiff": true,
-        "visibleDiffExplanation": "No icon.svg exists at the frozen base. These are the first actual icon frames, not a replacement or a comparison against rendered baseline pixels."
+        "visibleDiffExplanation": "The PR had a white arrow on a rounded pink square. The new light and dark Desktop frames show the white arrow on a pink circle with transparent corners"
       },
-      "candidateIconHash": "c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb",
-      "checkedAt": "2026-12-24T15:50:31.736056Z",
+      "candidateIconHash": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
+      "checkedAt": "2026-12-24T17:24:52.423170Z",
       "humanReview": "pending",
       "mr": {
         "base": "main",
         "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
         "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
         "head": "bank-icon-maintenance/16283",
-        "headCommit": "cd8e667b2593f68608e409ccc8cd553bee224270",
+        "headCommit": "1b50b6b0042941024033df1b384b03b0dedf1588",
         "number": 251,
-        "observedAt": "2026-12-24T16:22:11.529903Z",
+        "observedAt": "2026-12-24T17:36:07.807179Z",
         "state": "open",
         "target": "zenmoney/banks",
         "title": "Bank icon: BoursoBank (Company.id 16283)",
         "url": "https://github.com/zenmoney/banks/pull/251"
       },
-      "reason": "First addition for the existing French BoursoBank record; no icon is present at the pinned base. The bank's live retail homepage declares an original standalone SVG favicon of its angular arrow emblem.",
+      "reason": "The active French BoursoBank homepage serves an original standalone SVG arrow with an explicit white alternate. The current Boursorama app icon shows the same white three-piece mark on the exact #ff008c pink also used by the homepage. The requested circle is a catalog backing.",
       "reviewPackage": {
-        "path": "evidence/16283/candidate-36a1f28753e23a6cdc1ca6cf40b6f9937f560a28c7bb9a9bef25c82106688881.json",
-        "sha256": "36a1f28753e23a6cdc1ca6cf40b6f9937f560a28c7bb9a9bef25c82106688881"
+        "path": "evidence/16283/candidate-54b9319aba5280ea3d6ba5ae3b710af8921a4111634103a68a4d1f5cba3c7555.json",
+        "sha256": "54b9319aba5280ea3d6ba5ae3b710af8921a4111634103a68a4d1f5cba3c7555"
       },
+      "revision": {
+        "branchBase": "f72bd44ba3202d03ca55df033f84503ebdd5dbad",
+        "context": {
+          "path": "evidence/16283/task-bb6bc88c75244374b8daf2890578daab/context.json",
+          "sha256": "4e149c242e5cebde54a12850bc164fc940f8076bff6d2a28418914548662fa99"
+        },
+        "mr": {
+          "base": "main",
+          "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
+          "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
+          "head": "bank-icon-maintenance/16283",
+          "headCommit": "14be39bd86cc5c271140373dcd70c5ab8ea91921",
+          "number": 251,
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: BoursoBank (Company.id 16283)",
+          "url": "https://github.com/zenmoney/banks/pull/251"
+        },
+        "requestKey": "40d15d7b1dbdba837792e241b7b46c464fc96d8a64797ed4bb642acd8bee6fc7",
+        "sourceHead": "14be39bd86cc5c271140373dcd70c5ab8ea91921"
+      },
+      "revisionHistory": [
+        {
+          "agentAssessment": {
+            "path": "evidence/16283/assessed-1a26e3043893a2d10fa01927da53ea23ba50ede253dc9e14c9761807073c4c91.json",
+            "sha256": "1a26e3043893a2d10fa01927da53ea23ba50ede253dc9e14c9761807073c4c91"
+          },
+          "agentVisualAssessment": "suitable",
+          "assessment": {
+            "currency": {
+              "basis": "The active official French retail homepage currently uses this exact SVG link as its site favicon and separately repeats its arrow silhouette in the bank navigation and header. The live account-opening offer evidences ongoing brand use; this is not a historical or successor substitution.",
+              "finding": "confirmed"
+            },
+            "identity": {
+              "basis": "The canonical domain matches Company.id 16283, and the fr-FR page names BoursoBank and offers its personal bank account in France. The favicon belongs to that exact French retail brand and product context, which is identified separately from the Boursorama SA legal operator.",
+              "finding": "confirmed"
+            },
+            "independenceRationale": "The homepage and the favicon are one official publisher, not two independent sources. The exact active retail homepage explicitly binds the asset to this brand and product; no independent evidence is needed to resolve identity, present use or role.",
+            "uncertainties": [],
+            "variant": {
+              "basis": "The linked original is a complete standalone brand mark, not the header wordmark or the alternate ICO. Its default magenta path and transparent backing are source-supported and suitable for square-cell preparation with proportional fit. Browser-specific white is an alternate paint, not another geometry. Final theme and small-size suitability still require actual candidate renders.",
+              "finding": "confirmed"
+            }
+          },
+          "assetPublication": {
+            "path": "asset-publication/362aff7d1cc14753770e0af2016233417d74d6c4aea423caaa5001509566bd4b.json",
+            "sha256": "362aff7d1cc14753770e0af2016233417d74d6c4aea423caaa5001509566bd4b"
+          },
+          "baseIconHash": null,
+          "candidate": {
+            "detailsJudgement": "The three tips, two transparent cuts and #e6007e fill are preserved in the source/final pairs.",
+            "faithful": true,
+            "iconHash": "c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb",
+            "path": "evidence/16283/candidate-c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb.svg",
+            "proportionsJudgement": "The square adds only transparent space to the sides. All three tips remain complete and the magenta silhouette remains clear on white and near-black.",
+            "rationale": "First icon for the active BoursoBank French retail record, using the complete official favicon mark.",
+            "role": "Standalone arrow symbol, without lettering.",
+            "sha256": "c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb",
+            "sourceAssetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
+            "sourceUrl": "https://www.boursobank.com/",
+            "transforms": [
+              "Retained the favicon's exact published default #e6007e fill and all source contours and negative space; omitted only its browser-specific white dark-mode rule to select the published fixed default variant.",
+              "Kept the 800.001 source height, no backing, no stretch, no crop. Expanded width from 685.762 to 800.001, adding 57.1195 transparent units at each horizontal side via whole-emblem translation. The source's vertical fit was unchanged.",
+              "Selected SVGO 4.1.0 trial with frozen config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e (791 to 763 bytes, final SVG SHA-256 c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb) after matching both theme comparisons and exact independent pixels at four sizes."
+            ],
+            "variant": "Published default magenta path on transparency, not the favicon CSS white dark-mode variant.",
+            "visibleDiff": true,
+            "visibleDiffExplanation": "No icon.svg exists at the frozen base. These are the first actual icon frames, not a replacement or a comparison against rendered baseline pixels."
+          },
+          "candidateIconHash": "c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb",
+          "checkedAt": "2026-12-24T15:50:31.736056Z",
+          "humanReview": "pending",
+          "mr": {
+            "base": "main",
+            "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
+            "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
+            "head": "bank-icon-maintenance/16283",
+            "headCommit": "cd8e667b2593f68608e409ccc8cd553bee224270",
+            "number": 251,
+            "observedAt": "2026-12-24T16:22:11.529903Z",
+            "state": "open",
+            "target": "zenmoney/banks",
+            "title": "Bank icon: BoursoBank (Company.id 16283)",
+            "url": "https://github.com/zenmoney/banks/pull/251"
+          },
+          "reason": "First addition for the existing French BoursoBank record; no icon is present at the pinned base. The bank's live retail homepage declares an original standalone SVG favicon of its angular arrow emblem.",
+          "reviewPackage": {
+            "path": "evidence/16283/candidate-36a1f28753e23a6cdc1ca6cf40b6f9937f560a28c7bb9a9bef25c82106688881.json",
+            "sha256": "36a1f28753e23a6cdc1ca6cf40b6f9937f560a28c7bb9a9bef25c82106688881"
+          },
+          "sourceCandidate": {
+            "iconHash": "3213c55d06bdbe89a077b0305058a343e72ca3c909f87c7232707c92e8a9eec8",
+            "path": "evidence/16283/research-bd92c230be104b3a92ae7c501d03c263/fetch-c866efa303c548249bec7a4bbe31d12a/attempt-1/body.bin",
+            "rationale": "The official SVG favicon provides the current French BoursoBank mark directly, without a wordmark or a raster-derived contour. Its transparent three-part arrow is compact enough to fit proportionally without a backing; use the published default magenta and preserve all cutouts and margins between the parts. Final preparation must verify that the narrow gaps and the retained source paint work on both catalog themes.",
+            "retrieval": {
+              "path": "evidence/16283/research-bd92c230be104b3a92ae7c501d03c263/fetch-c866efa303c548249bec7a4bbe31d12a/receipt.json",
+              "sha256": "5703729800d78271d6e1984ceadde9e499bca998b7ea0fe11b750343183d3c12"
+            },
+            "sourceAssetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
+            "sourceUrl": "https://www.boursobank.com/"
+          },
+          "sources": [
+            {
+              "assetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
+              "checkedAt": "2026-12-24T15:48:30Z",
+              "independenceGroup": "BoursoBank official retail website",
+              "kind": "official",
+              "observation": "The canonical fr-FR homepage calls the operating online bank BoursoBank (formerly Boursorama Banque), solicits personal bank account openings, and describes French account-opening and card-delivery context. Its legal footer identifies Boursorama SA with RCS Nanterre registration 351 058 151. The page declares this exact SVG as its image/svg+xml favicon and shows the angular arrow inline in the BoursoBank home link and header.",
+              "url": "https://www.boursobank.com/"
+            },
+            {
+              "assetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
+              "checkedAt": "2026-12-24T15:49:21Z",
+              "independenceGroup": "BoursoBank official retail website",
+              "kind": "official",
+              "observation": "The declared URL returned HTTP 200 image/svg+xml, with a single original magenta path containing all three parts of the emblem, on a transparent 685.762 by 800.001 viewport. The default fill is #e6007e; the file includes a browser dark-mode rule using white. The unmodified default-media source preview showed the complete arrow with thin transparent separations, without lettering, backdrop or additional symbols. The SVG has no embedded raster or external references.",
+              "url": "https://www.boursobank.com/"
+            }
+          ],
+          "status": "open",
+          "taskKey": "dc66241ccd1f07970aabd21ddb658acddde3f24738d82c1676abf3ea6b97caec",
+          "verification": {
+            "checkedAt": "2026-12-24T15:54:20.802417Z",
+            "compose": "1.12.0",
+            "converter": "com.android.tools:sdk-common:32.4.0",
+            "sourceSha256": "c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb",
+            "xmlSha256": "4012e60c354da94c282ca67da491b6f679f3716cf3207b83d9dbd8ab8cfb25bb"
+          }
+        }
+      ],
       "sourceCandidate": {
         "iconHash": "3213c55d06bdbe89a077b0305058a343e72ca3c909f87c7232707c92e8a9eec8",
-        "path": "evidence/16283/research-bd92c230be104b3a92ae7c501d03c263/fetch-c866efa303c548249bec7a4bbe31d12a/attempt-1/body.bin",
-        "rationale": "The official SVG favicon provides the current French BoursoBank mark directly, without a wordmark or a raster-derived contour. Its transparent three-part arrow is compact enough to fit proportionally without a backing; use the published default magenta and preserve all cutouts and margins between the parts. Final preparation must verify that the narrow gaps and the retained source paint work on both catalog themes.",
+        "path": "evidence/16283/research-ad538f87b409471d8c248c8948ef1bd6/fetch-886b935f89de48ea9ef493fcbd8880a7/attempt-1/body.bin",
+        "rationale": "The live official favicon contains the complete three-piece standalone arrow and already defines a white alternate; its newly retrieved original bytes match the prior source exactly. The bank app confirms that same white arrow on flat #ff008c, the pink also declared in the live site's marks. Use the published white paint and preserve the complete paths and gaps; the separate pink circle is the reviewer-requested catalog backing, not an official circular asset.",
         "retrieval": {
-          "path": "evidence/16283/research-bd92c230be104b3a92ae7c501d03c263/fetch-c866efa303c548249bec7a4bbe31d12a/receipt.json",
-          "sha256": "5703729800d78271d6e1984ceadde9e499bca998b7ea0fe11b750343183d3c12"
+          "path": "evidence/16283/research-ad538f87b409471d8c248c8948ef1bd6/fetch-886b935f89de48ea9ef493fcbd8880a7/receipt.json",
+          "sha256": "78da9dc7bc8db423d0f3147dd90bbf3c42d308f3e654ef275b43d5032166b0ba"
         },
         "sourceAssetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
+        "sourceMaterial": {
+          "path": "evidence/16283/source-material-442e770f08ba4ca9a3785b508d312255/material.json",
+          "sha256": "4d506cb24402dc3ab1d2dee40ab3a2604a2ce208ca9286d96a81bfefa532bab4"
+        },
         "sourceUrl": "https://www.boursobank.com/"
       },
       "sources": [
         {
           "assetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
-          "checkedAt": "2026-12-24T15:48:30Z",
-          "independenceGroup": "BoursoBank official retail website",
+          "checkedAt": "2026-12-24T17:23:39.406307Z",
+          "independenceGroup": "BoursoBank first-party artwork (retail and app publisher)",
           "kind": "official",
-          "observation": "The canonical fr-FR homepage calls the operating online bank BoursoBank (formerly Boursorama Banque), solicits personal bank account openings, and describes French account-opening and card-delivery context. Its legal footer identifies Boursorama SA with RCS Nanterre registration 351 058 151. The page declares this exact SVG as its image/svg+xml favicon and shows the angular arrow inline in the BoursoBank home link and header.",
+          "observation": "The canonical French retail homepage offers bank accounts and identifies Boursorama SA (RCS Nanterre 351 058 151) in the footer. It declares this exact original SVG favicon and uses the standalone three-piece arrow with fill #ff008c in its inline navigation/header marks. The transparent favicon contains one path with three separate subpaths and no lettering or backing: default fill #e6007e, explicitly overridden to #fff by its prefers-color-scheme: dark rule.",
           "url": "https://www.boursobank.com/"
         },
         {
-          "assetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
-          "checkedAt": "2026-12-24T15:49:21Z",
-          "independenceGroup": "BoursoBank official retail website",
+          "assetUrl": "https://play-lh.googleusercontent.com/wTLrqAha0RCaJZUisKS5vPz-y6yPb_eYTv5HT2Q4lv7hHjCmYsVoKX3I4yf3wm1qsjos-O3ZXY-gaVEE7vswfQ=s0-br30",
+          "checkedAt": "2026-12-24T17:23:40.312869Z",
+          "independenceGroup": "BoursoBank first-party artwork (retail and app publisher)",
           "kind": "official",
-          "observation": "The declared URL returned HTTP 200 image/svg+xml, with a single original magenta path containing all three parts of the emblem, on a transparent 685.762 by 800.001 viewport. The default fill is #e6007e; the file includes a browser dark-mode rule using white. The unmodified default-media source preview showed the complete arrow with thin transparent separations, without lettering, backdrop or additional symbols. The SVG has no embedded raster or external references.",
-          "url": "https://www.boursobank.com/"
+          "observation": "The current French BoursoBank listing identifies its developer as Boursorama and declares this app icon for com.boursorama.android.clients. The downloaded 512 × 512 PNG visibly shows the same white three-piece arrow without lettering on a flat pink rounded square with transparent corners. Its two dominant opaque pixel colors are exactly #ff008c and #ffffff. This bank-supplied app artwork confirms the white-on-pink pairing, not a circle or a vector contour source.",
+          "url": "https://play.google.com/store/apps/details?gl=FR&hl=fr&id=com.boursorama.android.clients"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T17:23:14.596069Z",
+          "independenceGroup": "MoneyVox independent editorial reporting",
+          "kind": "third-party",
+          "observation": "MoneyVox reporting dated 23 November 2026 describes BoursoBank's change to a pink background, white lettering and an all-white arrow. This independently corroborates the current color pairing; it does not establish hex values, standalone geometry or circular presentation.",
+          "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111367/boursobank-un-nouveau-logo-pour-la-banque-en-ligne"
         }
       ],
       "status": "open",
-      "taskKey": "dc66241ccd1f07970aabd21ddb658acddde3f24738d82c1676abf3ea6b97caec",
+      "taskKey": "40d15d7b1dbdba837792e241b7b46c464fc96d8a64797ed4bb642acd8bee6fc7",
+      "taskResponse": [
+        {
+          "quote": "Need to invert it. A white sign inside a pink circle.",
+          "resolution": "Used the bank’s white arrow on a circle in the app’s pink, preserving both cuts and all three panels",
+          "url": "https://github.com/zenmoney/banks/pull/251#pullrequestreview-6498683733"
+        }
+      ],
       "verification": {
-        "checkedAt": "2026-12-24T15:54:20.802417Z",
+        "checkedAt": "2026-12-24T17:34:09.657266Z",
         "compose": "1.12.0",
         "converter": "com.android.tools:sdk-common:32.4.0",
-        "sourceSha256": "c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb",
-        "xmlSha256": "4012e60c354da94c282ca67da491b6f679f3716cf3207b83d9dbd8ab8cfb25bb"
+        "sourceSha256": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
+        "xmlSha256": "6439f69e82d8cf11e47f40b796bebe3cbbaf25a058a5af9f4d2b744a0b38e269"
       }
     }
   ],
@@ -136,6 +286,80 @@
       "review": null,
       "sourceMR": null,
       "task": "add-missing"
+    },
+    {
+      "key": "40d15d7b1dbdba837792e241b7b46c464fc96d8a64797ed4bb642acd8bee6fc7",
+      "outcome": "published",
+      "processedAt": "2026-12-24T17:24:52.423170Z",
+      "publication": {
+        "candidateIconHash": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
+        "mr": {
+          "base": "main",
+          "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
+          "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
+          "head": "bank-icon-maintenance/16283",
+          "headCommit": "1b50b6b0042941024033df1b384b03b0dedf1588",
+          "number": 251,
+          "observedAt": "2026-12-24T17:36:07.807179Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: BoursoBank (Company.id 16283)",
+          "url": "https://github.com/zenmoney/banks/pull/251"
+        }
+      },
+      "reason": "The active French BoursoBank homepage serves an original standalone SVG arrow with an explicit white alternate. The current Boursorama app icon shows the same white three-piece mark on the exact #ff008c pink also used by the homepage. The requested circle is a catalog backing.",
+      "review": {
+        "action": "repair",
+        "assessedAt": "2026-12-24T17:22:24.773139Z",
+        "key": "40d15d7b1dbdba837792e241b7b46c464fc96d8a64797ed4bb642acd8bee6fc7",
+        "rationale": "The reviewer asks for a white arrow inside a pink circle. The current PR uses a rounded tile, so verify the original three-part arrow and its white-on-pink use before making a circular version.",
+        "requirements": [
+          {
+            "quote": "Need to invert it. A white sign inside a pink circle.",
+            "url": "https://github.com/zenmoney/banks/pull/251#pullrequestreview-6498683733"
+          }
+        ],
+        "selectedUrl": null,
+        "sources": [
+          {
+            "attachments": [],
+            "author": {
+              "__typename": "User",
+              "login": "afedosin"
+            },
+            "body": "Need to invert it. A white sign inside a pink circle.",
+            "bodySha256": "7eec601e851ad2d8c9e435dc7754a4d2527f179e945f31648c3990c2af66165a",
+            "createdAt": "2026-12-24T16:25:46Z",
+            "editor": {
+              "__typename": "User",
+              "login": "afedosin"
+            },
+            "kind": "review",
+            "lastEditedAt": null,
+            "nodeId": "PRR_kwDOU2-MbM8AAAABg1oLVQ",
+            "text": "Need to invert it. A white sign inside a pink circle.",
+            "textSha256": "7eec601e851ad2d8c9e435dc7754a4d2527f179e945f31648c3990c2af66165a",
+            "trust": {
+              "login": "afedosin",
+              "permission": "admin"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/251#pullrequestreview-6498683733"
+          }
+        ]
+      },
+      "sourceMR": {
+        "base": "main",
+        "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
+        "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
+        "head": "bank-icon-maintenance/16283",
+        "headCommit": "14be39bd86cc5c271140373dcd70c5ab8ea91921",
+        "number": 251,
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: BoursoBank (Company.id 16283)",
+        "url": "https://github.com/zenmoney/banks/pull/251"
+      },
+      "task": "rework-changes"
     }
   ]
 }
