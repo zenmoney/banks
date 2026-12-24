@@ -1,0 +1,164 @@
+{
+  "lastAttemptAt": "2026-12-24T14:10:43.429732Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16295/assessed-40d3a86c841d29a855128034c61357c019fe02f9c3063d6b6e47bcf5b0fa82b3.json",
+        "sha256": "40d3a86c841d29a855128034c61357c019fe02f9c3063d6b6e47bcf5b0fa82b3"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The national-bank register marks the legal entity active, and the current official Hungarian retail site and the bank's September 2026 regulatory disclosure use the white S-plus-dot digital branding. The catalog entry represents the operating Erste Bank Hungary brand for current retail use; no historical-period assumption is needed.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The exact erstebank.hu host for this Hungarian Company.id labels its official header asset specifically for Erste Bank Hungary Zrt. and links it to its Hungarian retail homepage. The bank gives its Budapest address, and the separate national-bank register identifies the same active Hungarian legal entity. The standalone touch-icon declaration on this very site establishes local use of the shared S, not substitution of an Austrian entity or the George product.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The MNB institutional register is independently maintained and establishes operating legal status. The official Hungarian current page supplies the source geometry and direct regional applicability, while its touch icon is a same-publisher standalone presentation reference, not a separate independent publisher. The MNB-hosted disclosure was authored by the bank and corroborates current usage in another channel, not independent logo authorship.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The option is the complete white S and detached circular dot from the original header lockup, retaining its cutouts and relative positions without ERSTE lettering. The site's official touch icon separately shows the emblem isolated in the same colorway. White needs the source-supported #2870ED field for light-theme contrast. The flat field is a separable backing around a centered emblem with clear space, so use the type-1 circular catalog treatment, not a claim of an official circle. Whole-emblem fit and final renderer behavior remain for candidate preparation.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/95f7b15b9c575addd0a819bd0414a64f699a609f56ec554e85f0bddf710f4b2b.json",
+        "sha256": "95f7b15b9c575addd0a819bd0414a64f699a609f56ec554e85f0bddf710f4b2b"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "White S contour, both cutouts and the detached dot are complete. The blue fills the backdrop only; transparency remains outside the circle.",
+        "faithful": true,
+        "iconHash": "0d11e2daeda28836cbe87bd40b9ba173c0f15a7b2ea67492787a9c5025c80201",
+        "path": "evidence/16295/candidate-0d11e2daeda28836cbe87bd40b9ba173c0f15a7b2ea67492787a9c5025c80201.svg",
+        "proportionsJudgement": "The dot and lower corners stay inside the circle with clearance; 24/32/48 px diagnostics show both cutouts and the separate dot without clipping.",
+        "rationale": "Add the source-supported standalone lettermark to the existing bank record, whose icon is absent at the frozen base.",
+        "role": "lettermark",
+        "sha256": "0d11e2daeda28836cbe87bd40b9ba173c0f15a7b2ea67492787a9c5025c80201",
+        "sourceAssetUrl": "https://cdn.erstegroup.com/content/dam/hu/ebh/common/EBH_Logo_screen_white.svg",
+        "sourceUrl": "https://www.erstebank.hu/hu/ebh-nyito/bankunkrol/erste-bank-hungary-zrt/alapadatok",
+        "transforms": [
+          "Removed the separate ERSTE wordmark; retained the exact second path and detached dot in original positions. Centered the square viewport at (454.789, 74.994), and added a radius-93 #2870ED circle. No scaling, clipping or recoloring of emblem geometry.",
+          "SVGO 4.1.0, config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e: 634 B working, 637 B trial; pixel-identical source diagnostics but trial grew and rewrote the dot command. Kept 634 B working, SHA-256 0d11e2daeda28836cbe87bd40b9ba173c0f15a7b2ea67492787a9c5025c80201."
+        ],
+        "variant": "Current Hungarian-site white S and detached dot; blue field from the declared touch icon, circular catalog shape.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "First addition: the frozen record has no icon.svg; the exact final frames show the proposed standalone lettermark, with no baseline frame."
+      },
+      "candidateIconHash": "0d11e2daeda28836cbe87bd40b9ba173c0f15a7b2ea67492787a9c5025c80201",
+      "checkedAt": "2026-12-24T14:10:43.429732Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "400e3bc233e6ebda56c72fc2857b161161af3fc68f9d0b1f8ab378ee84f822dd",
+        "head": "bank-icon-maintenance/add-missing-AUNj1R-16295",
+        "headCommit": "d865db389918eda59aaf3677df7463677158b639",
+        "number": 235,
+        "observedAt": "2026-12-24T14:22:15.558693Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Erste (Company.id 16295)",
+        "url": "https://github.com/zenmoney/banks/pull/235"
+      },
+      "reason": "The pinned catalog entry for Erste (16295, HU, erstebank.hu) has no accepted icon. Erste Bank Hungary's official corporate-data page uses a white ERSTE-plus-S lockup in its header and footer and declares a matching touch icon with the complete white S and its detached dot on a blue field. The page links directly to the original vector lockup. The selected treatment uses the complete original S contour and dot from that lockup, without the accompanying name.",
+      "reviewPackage": {
+        "path": "evidence/16295/candidate-ebe5f01048e5116e3f2f1841fbe6dd71c78676cb19b864eda047324076214d81.json",
+        "sha256": "ebe5f01048e5116e3f2f1841fbe6dd71c78676cb19b864eda047324076214d81"
+      },
+      "sourceCandidate": {
+        "iconHash": "35d89ffe32492e41233e81d711cd44bd4e4d3c14a4409ee4b580170eaf0ce1db",
+        "path": "evidence/16295/research-39b8ca3b18d548538efbd7e71460da07/fetch-2b8c652b70c948a2bd5dac1b29b06356/attempt-1/body.bin",
+        "rationale": "First addition from the directly linked official Hungarian header vector. Use its separable complete S-plus-dot path rather than the name lockup or any raster derivative. The co-declared official icon and current Hungarian disclosure establish white on #2870ED. Keep a complete, centered emblem over a same-color circular catalog field; no other color, geometry or internal transparency changes.",
+        "retrieval": {
+          "path": "evidence/16295/research-39b8ca3b18d548538efbd7e71460da07/fetch-2b8c652b70c948a2bd5dac1b29b06356/receipt.json",
+          "sha256": "ecb6c2d3ce833b8f6193c969fc8bf6768537752d449fc36b2675f9a40705cecb"
+        },
+        "sourceAssetUrl": "https://cdn.erstegroup.com/content/dam/hu/ebh/common/EBH_Logo_screen_white.svg",
+        "sourceUrl": "https://www.erstebank.hu/hu/ebh-nyito/bankunkrol/erste-bank-hungary-zrt/alapadatok"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://cdn.erstegroup.com/content/dam/hu/ebh/common/EBH_Logo_screen_white.svg",
+          "checkedAt": "2026-12-24T14:10:19Z",
+          "independenceGroup": "Erste Bank Hungary official website",
+          "kind": "official",
+          "observation": "The retail-site corporate-data page names ERSTE BANK HUNGARY ZRT., gives its Budapest address, and configures the header image with alt text 'Erste Bank Hungary Zrt. logó' and the selected Hungarian CDN URL. The footer uses the same URL and identifies Erste Bank Hungary Zrt. in its 2026 copyright. I inspected the complete downloaded SVG: it is an original vector with a white ERSTE path and a separate white path containing both the S and the detached dot, on a transparent canvas. The page declares theme-color #2870ED.",
+          "url": "https://www.erstebank.hu/hu/ebh-nyito/bankunkrol/erste-bank-hungary-zrt/alapadatok"
+        },
+        {
+          "assetUrl": "https://cdn.erstegroup.com/content/dam/common/brand/icons/others/apple-touch-icon.png",
+          "checkedAt": "2026-12-24T14:10:19Z",
+          "independenceGroup": "Erste Bank Hungary official website",
+          "kind": "official",
+          "observation": "The same Hungarian retail page declares this asset as apple-touch-icon-precomposed. The downloaded 180 by 180 icon shows the white S and detached dot alone, without text, over a uniform #2870ED rounded-square field with clear space. This establishes use of the shared standalone symbol in Hungary and the supported color pairing. The PNG is display context only; the official header SVG is the contour source. Circular presentation is a catalog adaptation, not an observed official avatar or an original round logo.",
+          "url": "https://www.erstebank.hu/hu/ebh-nyito/bankunkrol/erste-bank-hungary-zrt/alapadatok"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:10:19Z",
+          "independenceGroup": "Magyar Nemzeti Bank regulatory register",
+          "kind": "third-party",
+          "observation": "The Magyar Nemzeti Bank institutional registry lists Erste Bank Hungary Zrt. and explicitly gives legal status Aktív. This supplies independently maintained legal entity and lifecycle evidence, not logo geometry.",
+          "url": "https://intezmenykereso.mnb.hu/Details/Index?EntityType=Institute&LId=264&expandAccordions=Tevekenysegek"
+        },
+        {
+          "assetUrl": "https://kozzetetelek.mnb.hu/downloadkozzetetel?did=K607317%2F2026&id=949996",
+          "checkedAt": "2026-12-24T14:10:19Z",
+          "independenceGroup": "Erste Bank Hungary publications",
+          "kind": "official",
+          "observation": "The rendered first page of Erste Bank Hungary Zrt.'s quarterly disclosure as of 30 September 2026 uses the current S-plus-dot and ERSTE in white over the same #2870ED blue. The disclosure is bank-authored and hosted by the regulator; it corroborates the Hungarian colorway and active use in a different channel, not a second independent design publisher.",
+          "url": "https://kozzetetelek.mnb.hu/downloadkozzetetel?did=K607317%2F2026&id=949996"
+        },
+        {
+          "assetUrl": "https://gate.erstebank.hu/ebh_internet_hird_frontend/document/download?documentId=%7BC017269A-0000-CD10-B605-B7BD837543C3%7D",
+          "checkedAt": "2026-12-24T14:10:19Z",
+          "independenceGroup": "Erste Bank Hungary publications",
+          "kind": "official",
+          "observation": "The 27 October 2025 Hungarian retail credit-card terms, issued by Erste Bank Hungary Zrt., used a blue ERSTE BANK wordmark with a red S and dot. This is a different official application, not evidence that the current Hungarian site or regulator-hosted 2026 document uses red. The proposed first addition reflects the directly evidenced current digital variant; it does not claim a precise change date or that all red uses ended.",
+          "url": "https://gate.erstebank.hu/ebh_internet_hird_frontend/document/download?documentId=%7BC017269A-0000-CD10-B605-B7BD837543C3%7D"
+        }
+      ],
+      "status": "open",
+      "taskKey": "f457c93a2a69b3842f419b2dd691ee94f2f571780b883478ff58414cab0e2d0f",
+      "verification": {
+        "checkedAt": "2026-12-24T14:14:20.051981Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "0d11e2daeda28836cbe87bd40b9ba173c0f15a7b2ea67492787a9c5025c80201",
+        "xmlSha256": "0808bd5f83053ce8eaf01770909c583e3b2a5d5dc1bb7cda146b20323e188b1d"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "f457c93a2a69b3842f419b2dd691ee94f2f571780b883478ff58414cab0e2d0f",
+      "outcome": "published",
+      "processedAt": "2026-12-24T14:10:43.429732Z",
+      "publication": {
+        "candidateIconHash": "0d11e2daeda28836cbe87bd40b9ba173c0f15a7b2ea67492787a9c5025c80201",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "400e3bc233e6ebda56c72fc2857b161161af3fc68f9d0b1f8ab378ee84f822dd",
+          "head": "bank-icon-maintenance/add-missing-AUNj1R-16295",
+          "headCommit": "d865db389918eda59aaf3677df7463677158b639",
+          "number": 235,
+          "observedAt": "2026-12-24T14:22:15.558693Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Erste (Company.id 16295)",
+          "url": "https://github.com/zenmoney/banks/pull/235"
+        }
+      },
+      "reason": "The pinned catalog entry for Erste (16295, HU, erstebank.hu) has no accepted icon. Erste Bank Hungary's official corporate-data page uses a white ERSTE-plus-S lockup in its header and footer and declares a matching touch icon with the complete white S and its detached dot on a blue field. The page links directly to the original vector lockup. The selected treatment uses the complete original S contour and dot from that lockup, without the accompanying name.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
