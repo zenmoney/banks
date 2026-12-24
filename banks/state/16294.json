@@ -1,0 +1,164 @@
+{
+  "lastAttemptAt": "2026-12-24T14:09:32.631505Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16294/assessed-9e6614a2479d4aceef9034f02c82bf84704ac5d4b3585675e1f9c66d1710ce98.json",
+        "sha256": "9e6614a2479d4aceef9034f02c82bf84704ac5d4b3585675e1f9c66d1710ce98"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The bank is legally and operationally active and the local Zaba banking brand is active, not a historical record. The bank's 2026 Croatia issuer disclosure shows the positive-color emblem as its current institutional signature, and the December 2026 banking app confirms current local operations and the same emblem family. The 2017 report is geometry provenance, not the date of current-use evidence.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "Company 16294 is Zaba in Croatia with metadata host zaba.hr. Zagrebačka banka d.d.'s signed issuer filing binds that domain to the Croatian entity and ZABA security. The Croatian m-zaba listing separately names the same bank as publisher. The shared emblem is directly shown on the local institution's own letterhead; this is not a replacement of Zaba with its parent.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "Zagrebačka banka's contemporary disclosure establishes the local institution's use, and the separately published UniCredit annual-report lockup provides original geometry via a documented Wikimedia mirror. The bank's store listing corroborates current operation and the emblem family, but the bank-authored disclosures, app and mirrored bank artwork are not counted as independent publishers.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The positive emblem used in the local bank filing is a red circular silhouette split by a white diagonal numeral, with tips at the boundary. The 2017 report-derived vector contains the complete emblem as two red paths and an opaque white numeral path, separate from the black lettering. Select only those three paths. The red circle is emblem geometry, not a separable field; retain transparent space outside and add no backing or mask. Do not use the inverse app tile, the wordmark or any accompaniment. Final fit and theme legibility still need assessment on exact renders.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/0db488b07012b6166b33c030f4baebca1eae38cec672cb612e093e794a034042.json",
+        "sha256": "0db488b07012b6166b33c030f4baebca1eae38cec672cb612e093e794a034042"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The red outer contour, projecting tips and white diagonal numeral match the complete source; the white is opaque and the exterior has no backing.",
+        "faithful": true,
+        "iconHash": "e459fd700bc9f69cba5663d57ce3808b15c16b519fead71d3ba7c56773fdc8e8",
+        "path": "evidence/16294/candidate-e459fd700bc9f69cba5663d57ce3808b15c16b519fead71d3ba7c56773fdc8e8.svg",
+        "proportionsJudgement": "Both protrusions remain intact and separated from the square edges. At 24, 32 and 48 px the diagonal numeral and red silhouette remain distinct.",
+        "rationale": "Add the source-supported standalone symbol to the existing bank record, whose icon is absent at the frozen base.",
+        "role": "symbol",
+        "sha256": "e459fd700bc9f69cba5663d57ce3808b15c16b519fead71d3ba7c56773fdc8e8",
+        "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Unicredit_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unicredit_logo.svg",
+        "transforms": [
+          "Kept all three original emblem paths, fills, fill rules and both original translations. Removed nine separate wordmark paths; used a square viewport without changing emblem scale or adding backing.",
+          "SVGO 4.1.0 frozen config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e: 2767 B working → 1575 B trial; trial not selected because it flattens both source translations, combines the two red paths, drops all three path IDs and rounds the required viewBox and path data. Retained 2767 B working SVG exactly (SHA-256 e459fd700bc9f69cba5663d57ce3808b15c16b519fead71d3ba7c56773fdc8e8)."
+        ],
+        "variant": "Positive red disc and opaque white diagonal numeral used on the local issuer filing.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "First addition: the frozen record has no icon.svg; the exact final frames show the proposed standalone symbol, with no baseline frame."
+      },
+      "candidateIconHash": "e459fd700bc9f69cba5663d57ce3808b15c16b519fead71d3ba7c56773fdc8e8",
+      "checkedAt": "2026-12-24T14:09:32.631505Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "7cb3d9b2589c771cf796cc6a7ba9112661f0d2309d8f9b5f4533097069eeb326",
+        "head": "bank-icon-maintenance/add-missing-AUNj1R-16294",
+        "headCommit": "71b78022a3747ac0cb66010a2e3619ddb0487cca",
+        "number": 233,
+        "observedAt": "2026-12-24T14:18:20.627596Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Zaba (Company.id 16294)",
+        "url": "https://github.com/zenmoney/banks/pull/233"
+      },
+      "reason": "The pinned Croatian Zaba record has no icon. Active Zagrebačka banka d.d. uses the red disc and white diagonal numeral 1 as part of its own current bank identity. Its February 2026 issuer filing shows the mark alongside the local bank name and UniCredit Group endorsement. The same complete positive emblem is separable as three true vector paths in the attributed UniCredit annual-report lockup; the local bank lockup available on Wikimedia is not used because it embeds raster in the artwork and masks.",
+      "reviewPackage": {
+        "path": "evidence/16294/candidate-21934f236d92b13cfdadae91e2c57bb2ba04e1597c38a796706379c21ca06659.json",
+        "sha256": "21934f236d92b13cfdadae91e2c57bb2ba04e1597c38a796706379c21ca06659"
+      },
+      "sourceCandidate": {
+        "iconHash": "7aa8106c119eaac7814a1fe1038fea33d14574057338efbd689516a96b314c85",
+        "path": "evidence/16294/research-a2ec4dac9a974c7b95de738884bd45c4/fetch-6931cb6581b041f89eee0a9da737da91/attempt-1/body.bin",
+        "rationale": "Use only the complete red-disc/white-numeral emblem visibly used by the Croatian bank, not the group or bank name. The original vector lockup preserves all three contours without raster reconstruction, and the bank's 2026 issuer letterhead establishes applicability of this exact positive-color presentation to the local record. The square candidate can preserve the emblem's own red silhouette, opaque white numeral and transparency outside.",
+        "retrieval": {
+          "path": "evidence/16294/research-a2ec4dac9a974c7b95de738884bd45c4/fetch-6931cb6581b041f89eee0a9da737da91/receipt.json",
+          "sha256": "3b5396f78e463c374689f7ac421ca33d207feaf9d6ce0358057b85f6bd9be2f4"
+        },
+        "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Unicredit_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unicredit_logo.svg"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://eho.zse.hr/fileadmin/issuers/ZABA/COI-ZABA-d6cbd3acbaa6f7148d8447dada288fca.pdf",
+          "checkedAt": "2026-12-24T14:07:34Z",
+          "independenceGroup": "Zagrebačka banka official statements and publisher assets",
+          "kind": "official",
+          "observation": "Bank-authored regulatory disclosure on the Zagreb Stock Exchange. Page 1 is signed Zagrebačka banka d.d., dated 17 February 2026, gives Croatia as home member state, Zagreb as its address, and ZABA as the stock symbol. The letterhead visibly places the complete red circular emblem with a white diagonal numeral 1 before Zagrebačka banka, with UniCredit Group below; the footer identifies www.zaba.hr. The PDF embeds this lockup as a JPEG; it establishes bank-specific visual use, not vector geometry.",
+          "url": "https://eho.zse.hr/fileadmin/issuers/ZABA/COI-ZABA-d6cbd3acbaa6f7148d8447dada288fca.pdf"
+        },
+        {
+          "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Unicredit_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+          "checkedAt": "2026-12-24T14:07:34Z",
+          "independenceGroup": "UniCredit original report artwork, hosted by Wikimedia",
+          "kind": "third-party",
+          "observation": "Wikimedia credits UniCredit S.p.A. and links to its 2017 Annual Report as the SVG source. The retrieved SVG is an Inkscape export with nine separate black lettering paths and three self-contained filled paths for the emblem, no images or masks. The red and white emblem has the circular body, exactly positioned diagonal numeral and small projecting tips seen on Zaba's official issuer letterhead. The complete lockup was rendered through librsvg for source inspection; no catalog or platform render has yet been done.",
+          "url": "https://commons.wikimedia.org/wiki/File:Unicredit_logo.svg"
+        },
+        {
+          "assetUrl": "https://play-lh.googleusercontent.com/usSKtsJKvQu1TM0dj3CBNcuwo-b7LDdPLzRBrXkfJN3AFVWKnFmkuUrfppWV8dSyT5IBV1DCWJR_52ifaki5tR8=s0-br30",
+          "checkedAt": "2026-12-24T14:07:34Z",
+          "independenceGroup": "Zagrebačka banka official statements and publisher assets",
+          "kind": "official",
+          "observation": "The Croatian Google Play listing identifies Zagrebačka banka d.d. as the publisher of m-zaba and reports an update on 11 December 2026. The listing image is a raster icon showing the reversed white-disc/red-numeral variant on a red rounded square with accompanying Hrvatska text. It corroborates the bank's active Croatian brand and continued use of the emblem family; it is neither the exact positive variant nor the vector source.",
+          "url": "https://play.google.com/store/apps/details?hl=HR&id=hr.asseco.android.zaba.new"
+        },
+        {
+          "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Zagreba%C4%8Dka-banka-Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+          "checkedAt": "2026-12-24T14:07:34Z",
+          "independenceGroup": "Zagrebačka banka official statements and publisher assets",
+          "kind": "third-party",
+          "observation": "The local lockup mirror attributes the asset to a Zagrebačka banka PDF; its revision note records removal of the UniCredit Group lettering. Although it renders the familiar emblem and local bank name, the acquired SVG has embedded image elements in rendered artwork and masks. Rejected as the source for an original-vector candidate.",
+          "url": "https://commons.wikimedia.org/wiki/File:Zagreba%C4%8Dka-banka-Logo.svg"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:07:34Z",
+          "independenceGroup": "Zagrebačka banka official statements and publisher assets",
+          "kind": "official",
+          "observation": "The known official homepage and located brand and press pages were tried via verified HTTPS; the checked requests returned HTTP 403, so those pages were not used as visual evidence or as a direct vector source.",
+          "url": "https://www.zaba.hr/home/en/about-us/about-us/our-brand"
+        }
+      ],
+      "status": "open",
+      "taskKey": "1cc8fce894d23f596cc5c0d400b676fcfee553ad2e563e73ff0c65b32e59d7f4",
+      "verification": {
+        "checkedAt": "2026-12-24T14:14:18.995035Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "e459fd700bc9f69cba5663d57ce3808b15c16b519fead71d3ba7c56773fdc8e8",
+        "xmlSha256": "c24dac9048336e3be3695686d282e2720bff70f12138d4f6dc482404d9bf9311"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "1cc8fce894d23f596cc5c0d400b676fcfee553ad2e563e73ff0c65b32e59d7f4",
+      "outcome": "published",
+      "processedAt": "2026-12-24T14:09:32.631505Z",
+      "publication": {
+        "candidateIconHash": "e459fd700bc9f69cba5663d57ce3808b15c16b519fead71d3ba7c56773fdc8e8",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "7cb3d9b2589c771cf796cc6a7ba9112661f0d2309d8f9b5f4533097069eeb326",
+          "head": "bank-icon-maintenance/add-missing-AUNj1R-16294",
+          "headCommit": "71b78022a3747ac0cb66010a2e3619ddb0487cca",
+          "number": 233,
+          "observedAt": "2026-12-24T14:18:20.627596Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Zaba (Company.id 16294)",
+          "url": "https://github.com/zenmoney/banks/pull/233"
+        }
+      },
+      "reason": "The pinned Croatian Zaba record has no icon. Active Zagrebačka banka d.d. uses the red disc and white diagonal numeral 1 as part of its own current bank identity. Its February 2026 issuer filing shows the mark alongside the local bank name and UniCredit Group endorsement. The same complete positive emblem is separable as three true vector paths in the attributed UniCredit annual-report lockup; the local bank lockup available on Wikimedia is not used because it embeds raster in the artwork and masks.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
