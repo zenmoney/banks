@@ -1,0 +1,185 @@
+{
+  "lastAttemptAt": "2026-12-24T14:38:04.991926Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16291/assessed-93497ada9bd21dfbdb1ff2e032e8c466e0dcaf55c2861c869a360d06781033fd.json",
+        "sha256": "93497ada9bd21dfbdb1ff2e032e8c466e0dcaf55c2861c869a360d06781033fd"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The operating Greek bank uses this exact mark on its current headers, site favicon and linked banking app. The dated 2024 account and the designer's account explain the continuing current identity and the integration of Winbank. No historical-period substitution is indicated by the frozen metadata or the current sources.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "Company 16291 is Piraeus Bank, country GR, with metadata host piraeusbank.gr. That host serves the Greek retail banking site of Τράπεζα Πειραιώς and directly links Piraeus Bank S.A.'s Greek app with an Athens developer address. The matched official vector belongs to that bank site's configuration, not a Piraeus parent-only or regional affiliate mark. The app corroborates this bank's emblem rather than changing the catalog record to an app product.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The bank's site, styles, favicon and published app are complementary first-party observations, not independent publishers. Commons supplies the exact dark SVG bytes but is a mirror for the geometry claim, which is verified directly against the bank's own SVG. Mucho independently documents its commissioned work and intended emblem role; Kathimerini is separate dated press corroboration of the transition.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The exact bank vector contours exist as three discrete dark-teal paths in the fetched lockup; they are separable without reconstructing or recoloring them. The Greek bank's current favicon and app icon show the same symbol alone on yellow. This supports an emblem-only candidate with a separable uniform brand-yellow backing required for dark-theme contrast. A proposed circle is catalog presentation, not a claimed official circular icon; actual fit and quality await final checks.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/9dc1a159451dea79707f2452b405d352fc269eaf3472d17834de0fb862bf0326.json",
+        "sha256": "9dc1a159451dea79707f2452b405d352fc269eaf3472d17834de0fb862bf0326"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The three slanted stripes, their flared ends and the channels between them are visible and distinct.",
+        "faithful": true,
+        "iconHash": "d9b51f4496c54719b5c40a108c90301b065a25888ded0fa56d80f6100f853552",
+        "path": "evidence/16291/candidate-d9b51f4496c54719b5c40a108c90301b065a25888ded0fa56d80f6100f853552.svg",
+        "proportionsJudgement": "The centered emblem fits the entire circle with margin at the extremities; its relative visual scale is consistent with the current banking app. All three stripes read separately at 24, 32 and 48 px.",
+        "rationale": "The active Greek Piraeus site and app establish the current three-stripe emblem. Its vector geometry matches the bank-hosted original exactly.",
+        "role": "Standalone bank symbol without the bank name or tagline",
+        "sha256": "d9b51f4496c54719b5c40a108c90301b065a25888ded0fa56d80f6100f853552",
+        "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Piraeus_Bank_2024_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APiraeus_Bank_2024_logo.svg",
+        "transforms": [
+          "Extracted all three original teal paths and omitted the Piraeus wordmark. The source clip entirely contained the emblem; removing it changes no visible pixels for the extracted geometry.",
+          "Translated the entire emblem (10.79691, 13.83721) without scale change to center its visible bounds on a 54-unit #FFD900 circle.",
+          "SVGO 4.1.0 with frozen config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e tried 624 to 434 bytes. Selected SHA-256 d9b51f4496c54719b5c40a108c90301b065a25888ded0fa56d80f6100f853552: independent light/dark comparisons preserve all stripes and gaps at 24, 32, 48 and 162 px."
+        ],
+        "variant": "Dark teal three-stripe emblem on a yellow circular catalog backing based on the Greek favicon and banking app.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "The frozen bank record has no icon.svg. This supplies the first bank symbol; there are no baseline images."
+      },
+      "candidateIconHash": "d9b51f4496c54719b5c40a108c90301b065a25888ded0fa56d80f6100f853552",
+      "checkedAt": "2026-12-24T14:38:04.991926Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+        "bodySha256": "f6ec42bd25f84d7342e8789de5e658378454c4b1f913533b94fc60844ea93b9c",
+        "head": "bank-icon-maintenance/16291",
+        "headCommit": "b69e81e69a385bc7cef7d4b81b77f641eca0e271",
+        "number": 239,
+        "observedAt": "2026-12-24T14:47:19.315262Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Piraeus Bank (Company.id 16291)",
+        "url": "https://github.com/zenmoney/banks/pull/239"
+      },
+      "reason": "The frozen Greek Piraeus Bank record has no icon. Its active retail site and Piraeus Bank S.A.'s linked Greek banking app use the current three-stripe Piraeus emblem. The dark-teal SVG lockup preserves the bank's original vector paths exactly and matches the bank's actual default website paint; its three emblem paths are independently separable from the name.",
+      "reviewPackage": {
+        "path": "evidence/16291/candidate-06181c23408148eea47d44a8b2832b3c9cd68e8d53a937bb14fe965920247eb6.json",
+        "sha256": "06181c23408148eea47d44a8b2832b3c9cd68e8d53a937bb14fe965920247eb6"
+      },
+      "sourceCandidate": {
+        "iconHash": "7ebd6e481ddf2b37539bedbe4d36057e784d4f636d0a31552c178371bf8e0e48",
+        "path": "evidence/16291/research-e7b00c645ded48e693e4bdabd003514f/fetch-a8e053ddbba94a5d94be0af93fbc1806/attempt-1/body.bin",
+        "rationale": "Select the supported dark-teal lockup copy for a first icon addition: all contour data matches the official Greek bank SVG exactly and its paint matches the current bank header and favicon. Retain only the three complete emblem paths as seen in the active standalone presentations. The retail logo's nine wordmark paths are not part of the catalog symbol.",
+        "retrieval": {
+          "path": "evidence/16291/research-e7b00c645ded48e693e4bdabd003514f/fetch-a8e053ddbba94a5d94be0af93fbc1806/receipt.json",
+          "sha256": "894219ca3d78a931d406fcf2adb119b43a7d4ffd69c5e453df8336e6028ef5e3"
+        },
+        "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Piraeus_Bank_2024_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "sourceMaterial": {
+          "path": "evidence/16291/source-material-ed1568866edd461486c6e070053ae278/material.json",
+          "sha256": "eaba671138fd645bfa73ff0d3119aeff326506e249b366bc4d90a816a905328c"
+        },
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APiraeus_Bank_2024_logo.svg"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://www.piraeusbank.gr/-/jssmedia/Project/Piraeus/PiraeusBank/piraeusbank/Logos/Logo-Piraeus.svg?iar=0&hash=FDE34464B18C0516C73BC5856B14AE87",
+          "checkedAt": "2026-12-24T14:35:59Z",
+          "independenceGroup": "Piraeus Bank S.A. first-party identity and channels",
+          "kind": "official",
+          "observation": "The record's website redirects to the Greek retail site of Τράπεζα Πειραιώς, with current consumer banking products. Greek mobile and desktop headers embed identical Piraeus lockups, and the site's Piraeusbank configuration links a direct SVG with the same artwork. The self-contained SVG encodes white paths; the default retail header's linked styles set them to the bank's dark teal. The three parallel forward-slanting, flared-end emblem paths are distinct from the Piraeus name paths.",
+          "url": "https://www.piraeusbank.gr/el/idiwtes"
+        },
+        {
+          "assetUrl": "https://www.piraeusbank.gr/dist/piraeusbank/browser/styles.bf36cda240fddff7.css",
+          "checkedAt": "2026-12-24T14:35:59Z",
+          "independenceGroup": "Piraeus Bank S.A. first-party identity and channels",
+          "kind": "official",
+          "observation": "The Greek homepage's default header style assigns all logo path fills the default main-logo color. The linked bank stylesheet resolves that color to RGB 0, 47, 48 (#002F30) in the default state and defines the matching brand yellow RGB 255, 217, 0 (#FFD900).",
+          "url": "https://www.piraeusbank.gr/el/idiwtes"
+        },
+        {
+          "assetUrl": "https://www.piraeusbank.gr/dist/piraeusbank/browser/assets/images/favicon.ico",
+          "checkedAt": "2026-12-24T14:35:59Z",
+          "independenceGroup": "Piraeus Bank S.A. first-party identity and channels",
+          "kind": "official",
+          "observation": "The retail homepage's favicon URL serves a 48-pixel PNG, not an original vector. The visible standalone emblem uses the same three forward-slanting flared-end stripes, dark teal #002F30 centered on a plain #FFD900 field. The exact filled colors were also inspected in the downloaded image. This establishes the backing/palette presentation, not the contours used to build the candidate.",
+          "url": "https://www.piraeusbank.gr/el/idiwtes"
+        },
+        {
+          "assetUrl": "https://play-lh.googleusercontent.com/5XQkv5ztJvHv_AIWZDVtlBiPtqHh_TzSkTxOuUd3_iFBaRpyLkpBH2PoXNtHtc7M75TERp01c0fTJYfcK-uVVQ=s0-br30",
+          "checkedAt": "2026-12-24T14:35:59Z",
+          "independenceGroup": "Piraeus Bank S.A. first-party identity and channels",
+          "kind": "official",
+          "observation": "The bank's Greek retail site links this Greek-language Piraeus app listing. The listed provider is Piraeus Bank S.A. with an Athens, Greece address. The published raster icon shows the same complete dark-teal emblem alone on yellow, without an accompanying name. Its rounded-square publication treatment establishes standalone digital use, not an official circle or a vector source.",
+          "url": "https://play.google.com/store/apps/details?id=gr.winbank.mobile.redesign&hl=el"
+        },
+        {
+          "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Piraeus_Bank_2024_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+          "checkedAt": "2026-12-24T14:35:59Z",
+          "independenceGroup": "Piraeus Bank S.A. first-party identity and channels",
+          "kind": "third-party",
+          "observation": "The file description names piraeusbank.gr but the uploader calls the upload own work. Direct comparison, rather than the attribution, establishes lineage: the 139 by 26 viewBox, every ordered path's exact data and geometry attributes, and the clip rectangle and reference match the bank's direct SVG. No traced geometry is present. The mirror's paths encode #002F30 directly, identical to the bank's default website logo paint and favicon emblem. The full dark lockup was visually inspected; the first mark comprises its last three path elements.",
+          "url": "https://commons.wikimedia.org/wiki/File%3APiraeus_Bank_2024_logo.svg"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:35:59Z",
+          "independenceGroup": "Mucho commissioned design-team case study",
+          "kind": "third-party",
+          "observation": "The commissioned identity team's case study identifies the three stripes as the redesigned emblem and explicitly describes its standalone role in bank communications. It distinguishes the emblem from the custom logotype and explains how Winbank was integrated into the Piraeus website and app.",
+          "url": "https://wearemucho.com/work/piraeus"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T14:35:59Z",
+          "independenceGroup": "Kathimerini independent dated reporting",
+          "kind": "third-party",
+          "observation": "Independent Greek press coverage dated June 1, 2024 identifies this as Piraeus Bank's revised corporate identity, reports the reversal of its three familiar lines to point forward, and describes the renaming of the bank's Winbank platform to Piraeus E-banking. Current use is established by the active Greek bank channels, not inferred from this announcement alone.",
+          "url": "https://www.ekathimerini.com/economy/1240365/piraeus-bank-unveils-new-logo/"
+        }
+      ],
+      "status": "open",
+      "taskKey": "6f430d61fd351995eec6948548bd827eb59c60b9f57af972e1995119f1c7a8dd",
+      "verification": {
+        "checkedAt": "2026-12-24T14:43:11.456300Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "d9b51f4496c54719b5c40a108c90301b065a25888ded0fa56d80f6100f853552",
+        "xmlSha256": "66aac609fac29ad2d4602f6945dec33e953c0b966f68cf4365de4dc859ff6c74"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "6f430d61fd351995eec6948548bd827eb59c60b9f57af972e1995119f1c7a8dd",
+      "outcome": "published",
+      "processedAt": "2026-12-24T14:38:04.991926Z",
+      "publication": {
+        "candidateIconHash": "d9b51f4496c54719b5c40a108c90301b065a25888ded0fa56d80f6100f853552",
+        "mr": {
+          "base": "main",
+          "baseCommit": "3e5f2adca34e571a0c7cedfd3f78fbf081452dd3",
+          "bodySha256": "f6ec42bd25f84d7342e8789de5e658378454c4b1f913533b94fc60844ea93b9c",
+          "head": "bank-icon-maintenance/16291",
+          "headCommit": "b69e81e69a385bc7cef7d4b81b77f641eca0e271",
+          "number": 239,
+          "observedAt": "2026-12-24T14:47:19.315262Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Piraeus Bank (Company.id 16291)",
+          "url": "https://github.com/zenmoney/banks/pull/239"
+        }
+      },
+      "reason": "The frozen Greek Piraeus Bank record has no icon. Its active retail site and Piraeus Bank S.A.'s linked Greek banking app use the current three-stripe Piraeus emblem. The dark-teal SVG lockup preserves the bank's original vector paths exactly and matches the bank's actual default website paint; its three emblem paths are independently separable from the name.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
