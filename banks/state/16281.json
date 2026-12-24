@@ -1,0 +1,149 @@
+{
+  "lastAttemptAt": "2026-12-24T15:52:30.341961Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16281/assessed-0fadd975e89f94b622da9e6fd5868247b999ef2d7cce11485ff59e9b1dc697e5.json",
+        "sha256": "0fadd975e89f94b622da9e6fd5868247b999ef2d7cce11485ff59e9b1dc697e5"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The Bulgarian bank is operating. The active local homepage includes December 2026 news, live product and banking entry points, a year-end payments notice, and current use of the same mark in the header and browser icon. No historical catalog designation is present.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "The selected metadata names Fibank in Bulgaria and fibank.bg. The exact Bulgarian homepage names Първа инвестиционна банка, serves the vector in its primary Fibank masthead and advertises Bulgarian consumer banking and My Fibank. This is the same bank's general brand, not another geography, a partner, or a one-off product badge.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "The bank's current masthead, browser icon and historical announcement come from the same publisher and are not counted as independent. The matched color/geometry and two explicit current asset roles provide direct evidence, with no need to depend on a repost.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The official browser icon demonstrates that the #0a3e93 diamond is used alone. The intact four slotted diagonal bars and central vertical rectangle occupy a square in the SVG, with their original negative space and no name or tagline. In the SVG the emblem has no backing; the browser PNG presents it on a plain white field. Backing choice, full fit and theme/size legibility need prepared-icon review; no official circle was observed.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/7e43c4c0ae07f26dea6111f799efed0bc3ae0aa46e43dfe6f73327c2cef26537.json",
+        "sha256": "7e43c4c0ae07f26dea6111f799efed0bc3ae0aa46e43dfe6f73327c2cef26537"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "The complete centered diamond preserves four slotted rails, their corner gaps and the center bar. No letter, red dot or tagline was imported.",
+        "faithful": true,
+        "iconHash": "5b99ae76f7a40cf676985612ae6bac9527bf48542dc84ff5cbf05c27613f082f",
+        "path": "evidence/16281/candidate-5b99ae76f7a40cf676985612ae6bac9527bf48542dc84ff5cbf05c27613f082f.svg",
+        "proportionsJudgement": "The original geometry is centered and fits inside the circle without clipping. Relative scale follows the reference favicon and still separates the whole emblem from the rim.",
+        "rationale": "First icon for Fibank Bulgaria based on its current official diamond, with a white contrast field supported by the standalone browser icon.",
+        "role": "Standalone blue diamond symbol on white catalog backing.",
+        "sha256": "5b99ae76f7a40cf676985612ae6bac9527bf48542dc84ff5cbf05c27613f082f",
+        "sourceAssetUrl": "https://www.fibank.bg/web/files/richeditor/logos/logo-fibank-signature.svg",
+        "sourceUrl": "https://www.fibank.bg/bg",
+        "transforms": [
+          "Isolated the nine original blue diamond subpaths from the first path of the source lockup as a unit; omitted the name, red wordmark accent and tagline. Preserved the #0a3e93 paint, four open slots and middle bar.",
+          "Used the official favicon white field as presentation context only. Placed the 36.69-unit original emblem in a 46-unit square with even 4.655-unit inset, and adapted the separate white field to a same-color circle for contrast. The emblem is unchanged and no official circular display is asserted.",
+          "Selected SVGO 4.1.0 trial with config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e, 616 to 596 bytes, final SHA-256 5b99ae76f7a40cf676985612ae6bac9527bf48542dc84ff5cbf05c27613f082f; independent working and optimized checks matched at four sizes."
+        ],
+        "variant": "Original blue #0a3e93 on a white circle, a catalog adaptation of the bank’s plain white favicon field.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "No icon.svg exists at the frozen base. These are the first actual icon frames, not a replacement or a comparison against rendered baseline pixels."
+      },
+      "candidateIconHash": "5b99ae76f7a40cf676985612ae6bac9527bf48542dc84ff5cbf05c27613f082f",
+      "checkedAt": "2026-12-24T15:52:30.341961Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "cb06017eff938cedd9f1df55e3756290b8eaf7b2",
+        "bodySha256": "8de38fa3f5e60ec2d5b35ab6c9ee15d49ef1cd1ce56181abe93ffc810a11f4ff",
+        "head": "bank-icon-maintenance/16281",
+        "headCommit": "fc35310e370e1cb0902d8f1a914b77c3048e594c",
+        "number": 248,
+        "observedAt": "2026-12-24T16:04:55.191052Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: Fibank (Company.id 16281)",
+        "url": "https://github.com/zenmoney/banks/pull/248"
+      },
+      "reason": "The pinned Fibank (16281, BG, fibank.bg) record has no icon. The active Bulgarian bank publishes an original color SVG lockup with a complete, precisely separable blue diamond emblem; the same homepage separately advertises that emblem alone in its 192-pixel browser icon. The original SVG, not the browser PNG, supplies the geometry and color for a first addition.",
+      "reviewPackage": {
+        "path": "evidence/16281/candidate-218dd9a4c5c86a956f482fa436262f6a2bf4519aed702845a76a2e6621ca1a3d.json",
+        "sha256": "218dd9a4c5c86a956f482fa436262f6a2bf4519aed702845a76a2e6621ca1a3d"
+      },
+      "sourceCandidate": {
+        "iconHash": "91e0157f57cd79d596721aa4fcc08e9889ba688288f637e1718082f315e81eb6",
+        "path": "evidence/16281/research-6c78532d96e2494a93162210d8bb78b0/fetch-89b0d265dd5249a4945b6609b4794c9b/attempt-1/body.bin",
+        "rationale": "The current Bulgarian Fibank homepage supplies a genuine color vector, not a trace or mask. In the lockup's first path (fill #0a3e93), the unique absolute moveto M23.21 7.272 starts the complete original diamond; retain from that anchor through the end of that path. Its independent closed subpaths span x and y 0 to 36.69 and are separated from all lettering. This preserves the four outline slots and the center bar while excluding the bank name, red wordmark accent and tagline. The official square browser icon independently within the same publisher demonstrates the same emblem used without text; no raster geometry is needed.",
+        "retrieval": {
+          "path": "evidence/16281/research-6c78532d96e2494a93162210d8bb78b0/fetch-89b0d265dd5249a4945b6609b4794c9b/receipt.json",
+          "sha256": "635c3ea54bd52dbaf575b0310cfb041ca255aa390e7ed71ecf7576a26cc79ed7"
+        },
+        "sourceAssetUrl": "https://www.fibank.bg/web/files/richeditor/logos/logo-fibank-signature.svg",
+        "sourceUrl": "https://www.fibank.bg/bg"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://www.fibank.bg/web/files/richeditor/logos/logo-fibank-signature.svg",
+          "checkedAt": "2026-12-24T15:50:18Z",
+          "independenceGroup": "Fibank first-party publications",
+          "kind": "official",
+          "observation": "The Bulgarian homepage declares Fibank and its Bulgarian name Първа инвестиционна банка, offers personal banking and links to My Fibank, and carries a December 2026 payment-systems notice and a 9 December 2026 news item. Its primary header image, with alt text Fibank, loads this SVG. The inspected render shows a dark-blue diamond emblem of four slotted diagonal bars around a vertical rectangle, distinct from the Fibank wordmark, red dot and handwritten Bulgarian tagline. The bank-hosted SVG supplies the diamond intact in the last subpaths of the original blue compound path.",
+          "url": "https://www.fibank.bg/bg"
+        },
+        {
+          "assetUrl": "https://www.fibank.bg/web/frontend/images/icon-192x192.png",
+          "checkedAt": "2026-12-24T15:50:35Z",
+          "independenceGroup": "Fibank first-party publications",
+          "kind": "official",
+          "observation": "The homepage explicitly links this 192 by 192 browser icon. It shows the same four slotted diagonal bars and central vertical rectangle, without the name or tagline, centered on a plain opaque white field. Its dominant non-white interior RGB (10, 62, 147) is exactly the SVG's #0a3e93. This is current proof of standalone use and color, not vector source material or evidence of official circular presentation.",
+          "url": "https://www.fibank.bg/bg"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T15:50:35Z",
+          "independenceGroup": "Fibank first-party publications",
+          "kind": "official",
+          "observation": "Fibank's own blog article, published 17 June 2009, announces a new logo under the Bulgarian legal name Първа инвестиционна банка and explicitly discusses its Bulgarian business and personal customers. This is historical identity context, not evidence of current use by itself; the December 2026 homepage supplies that separate evidence.",
+          "url": "https://blog.fibank.bg/%D0%BF%D1%8A%D1%80%D0%B2%D0%B0-%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0-%D0%B1%D0%B0%D0%BD%D0%BA%D0%B0-%D1%81-%D0%BD%D0%BE%D0%B2%D0%BE-%D0%BB%D0%BE%D0%B3%D0%BE.html"
+        }
+      ],
+      "status": "open",
+      "taskKey": "b17f560d5dedcc26c68892d1add540b2a2b775beb3c1348804703f8cbecbdd2c",
+      "verification": {
+        "checkedAt": "2026-12-24T15:56:23.083357Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "5b99ae76f7a40cf676985612ae6bac9527bf48542dc84ff5cbf05c27613f082f",
+        "xmlSha256": "3f0d66df56c9333218a3d9b212059438a12c39fab9465d923d6f26196e4c299d"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "b17f560d5dedcc26c68892d1add540b2a2b775beb3c1348804703f8cbecbdd2c",
+      "outcome": "published",
+      "processedAt": "2026-12-24T15:52:30.341961Z",
+      "publication": {
+        "candidateIconHash": "5b99ae76f7a40cf676985612ae6bac9527bf48542dc84ff5cbf05c27613f082f",
+        "mr": {
+          "base": "main",
+          "baseCommit": "cb06017eff938cedd9f1df55e3756290b8eaf7b2",
+          "bodySha256": "8de38fa3f5e60ec2d5b35ab6c9ee15d49ef1cd1ce56181abe93ffc810a11f4ff",
+          "head": "bank-icon-maintenance/16281",
+          "headCommit": "fc35310e370e1cb0902d8f1a914b77c3048e594c",
+          "number": 248,
+          "observedAt": "2026-12-24T16:04:55.191052Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: Fibank (Company.id 16281)",
+          "url": "https://github.com/zenmoney/banks/pull/248"
+        }
+      },
+      "reason": "The pinned Fibank (16281, BG, fibank.bg) record has no icon. The active Bulgarian bank publishes an original color SVG lockup with a complete, precisely separable blue diamond emblem; the same homepage separately advertises that emblem alone in its 192-pixel browser icon. The original SVG, not the browser PNG, supplies the geometry and color for a first addition.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
