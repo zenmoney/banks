@@ -1,0 +1,165 @@
+{
+  "lastAttemptAt": "2026-12-24T15:51:23.936738Z",
+  "lastAttemptResult": "candidate",
+  "proposals": [
+    {
+      "agentAssessment": {
+        "path": "evidence/16280/assessed-f819bd559201f0ee7609e386166f8d02e83abd64938e5172ec55eeab9fd2e751.json",
+        "sha256": "f819bd559201f0ee7609e386166f8d02e83abd64938e5172ec55eeab9fd2e751"
+      },
+      "agentVisualAssessment": "suitable",
+      "assessment": {
+        "currency": {
+          "basis": "The live retail site currently offers everyday Belgian banking, including accounts, deposits and loans, and uses this exact vector design in navigation. The legal declaration identifies the operating Belgian bank; there is no basis to treat this entry as historical or replace it with a successor.",
+          "finding": "confirmed"
+        },
+        "identity": {
+          "basis": "Company.id 16280 is KBC, country BE, URL kbc.be, and specifies no separate product. The root leads directly to the Belgian retail bank site, whose legal declaration names KBC Bank NV. The logo source is used on that site itself, not inferred from a group or regional host.",
+          "finding": "confirmed"
+        },
+        "independenceRationale": "All these primary observations come from the same publisher and count as one independence group. The legal and live retail context directly establish the local bank; the site directly links the design-library SVG and uses matching inline artwork in navigation. No independent source is needed to bridge an identity, provenance or use gap.",
+        "uncertainties": [],
+        "variant": {
+          "basis": "The first-party lockup gives the complete emblem in a cyan circle and independent cyan path without accompanying lettering, external paint or backing. The compact silhouette has just two elements, no text or fine detail, and can be centered in a square without distortion. The dark K, B and C are separate and are not part of the intended catalog mark. The KBC Mobile tile and raster favicon are not the selected variant or source.",
+          "finding": "confirmed"
+        }
+      },
+      "assetPublication": {
+        "path": "asset-publication/a571421c8e38be07c389b9de196df7b3677378e86cdf01dd89a44a65cec4ae94.json",
+        "sha256": "a571421c8e38be07c389b9de196df7b3677378e86cdf01dd89a44a65cec4ae94"
+      },
+      "baseIconHash": null,
+      "candidate": {
+        "detailsJudgement": "Both elements keep their original cyan fill, the curved clearance below the circle and the slight slope along the bar. Only independent navy text is absent.",
+        "faithful": true,
+        "iconHash": "f2fc711e69f25e7c5cbbdeef0ac99357df655a9233913f1ffd59a8ff972c312d",
+        "path": "evidence/16280/candidate-f2fc711e69f25e7c5cbbdeef0ac99357df655a9233913f1ffd59a8ff972c312d.svg",
+        "proportionsJudgement": "Centered visual bounds and symmetric side clearance preserve the whole broad shape and enough width for a 24 px diagnostic. No added backing.",
+        "rationale": "First icon for the Belgian KBC retail record, using the complete emblem from its official navigation lockup.",
+        "role": "Standalone cyan circle and sloping-bar symbol.",
+        "sha256": "f2fc711e69f25e7c5cbbdeef0ac99357df655a9233913f1ffd59a8ff972c312d",
+        "sourceAssetUrl": "https://wcmassets.kbc.be/content/dam/kdl-assets/logos/k/logos-kbc.svg.cdn.res/last-modified/1733244069305/logos-kbc.svg",
+        "sourceUrl": "https://www.kbc.be/particulieren/nl.html",
+        "transforms": [
+          "Separated the complete cyan circle and sloping bar from the three independent navy letter paths; kept original #0097db fill and transparent gap and did not add a backing.",
+          "Kept the 320-unit square and centered the full emblem by moving its viewport origin, with neither cyan shape translated relative to the other.",
+          "SVGO 4.1.0, config SHA-256 f2a406e05dd8849e35cd5d2ce96862b6e160b135135064ceafd64efd126f477e: 359-byte working versus 360-byte trial. Kept the faithful smaller working version, final SHA-256 f2fc711e69f25e7c5cbbdeef0ac99357df655a9233913f1ffd59a8ff972c312d. Working and trial matched on both independent render themes."
+        ],
+        "variant": "Transparent original cyan emblem; not KBC Mobile’s white inverse tile.",
+        "visibleDiff": true,
+        "visibleDiffExplanation": "No icon.svg exists at the frozen base. These are the first actual icon frames, not a replacement or a comparison against rendered baseline pixels."
+      },
+      "candidateIconHash": "f2fc711e69f25e7c5cbbdeef0ac99357df655a9233913f1ffd59a8ff972c312d",
+      "checkedAt": "2026-12-24T15:51:23.936738Z",
+      "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "cb06017eff938cedd9f1df55e3756290b8eaf7b2",
+        "bodySha256": "d30c08a37b69d3535ee1f70b558039cb7a57bedf11c8eb7ff6a50a1e5d1f9a09",
+        "head": "bank-icon-maintenance/16280",
+        "headCommit": "4e4094194f4e80e03f4d0ddf2783ce631df1fbd2",
+        "number": 247,
+        "observedAt": "2026-12-24T16:01:47.159402Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: KBC (Company.id 16280)",
+        "url": "https://github.com/zenmoney/banks/pull/247"
+      },
+      "reason": "First addition: the frozen record for KBC (16280, Belgium, kbc.be) has no SVG. KBC's live Belgian retail site publishes an original logo vector with a complete, separable cyan emblem. Its two cyan shapes can be retained without the separate KBC lettering or any redraw.",
+      "reviewPackage": {
+        "path": "evidence/16280/candidate-396713a64cea1810b085b6911b96427fc6403fa37364a01fadc5de810c04bc01.json",
+        "sha256": "396713a64cea1810b085b6911b96427fc6403fa37364a01fadc5de810c04bc01"
+      },
+      "sourceCandidate": {
+        "iconHash": "06fbe9832fa6826627f47f64b6612ef791f384bbe7a3f3f9dd4416f137f02176",
+        "path": "evidence/16280/research-9e6b23a2b51d42c19f18716665410b9b/fetch-9507e799f7f94226ac8f69b72054cf4a/attempt-1/body.bin",
+        "rationale": "Use the exact circle and first path, both #0097db, from the directly fetched retail logo. The complete cyan emblem is isolated above the separate navy wordmark; omit those three lettering paths, leave the source transparent, and adjust only the working viewport for centering and fit. The exact final theme and small-size behavior is pending candidate review.",
+        "retrieval": {
+          "path": "evidence/16280/research-9e6b23a2b51d42c19f18716665410b9b/fetch-9507e799f7f94226ac8f69b72054cf4a/receipt.json",
+          "sha256": "e11f5787aca2854815e10ad3fae73feb1ac7a6d6efeef06d3f794f46a662d64b"
+        },
+        "sourceAssetUrl": "https://wcmassets.kbc.be/content/dam/kdl-assets/logos/k/logos-kbc.svg.cdn.res/last-modified/1733244069305/logos-kbc.svg",
+        "sourceUrl": "https://www.kbc.be/particulieren/nl.html"
+      },
+      "sources": [
+        {
+          "assetUrl": "https://wcmassets.kbc.be/content/dam/kdl-assets/logos/k/logos-kbc.svg.cdn.res/last-modified/1733244069305/logos-kbc.svg",
+          "checkedAt": "2026-12-24T15:48:23.988268Z",
+          "independenceGroup": "KBC Belgian first-party retail site and asset CDN",
+          "kind": "official",
+          "observation": "The metadata host's root redirects to KBC Particulieren. Belgian language alternates and the site's own description identify KBC Bank & Verzekering in Belgium and describe payments, savings, lending and investment, alongside insurance and KBC Touch access. Its inline retail navigation logo has the same SVG geometry and fills as the directly linked brand asset used for the print header and Apple touch link. The footer links KBC Brussels and KBC Groep separately; neither is the record substituted here.",
+          "url": "https://www.kbc.be/particulieren/nl.html"
+        },
+        {
+          "assetUrl": "https://wcmassets.kbc.be/content/dam/kdl-assets/logos/k/logos-kbc.svg.cdn.res/last-modified/1733244069305/logos-kbc.svg",
+          "checkedAt": "2026-12-24T15:48:42.095425Z",
+          "independenceGroup": "KBC Belgian first-party retail site and asset CDN",
+          "kind": "official",
+          "observation": "The direct KBC design-library SVG is transparent, 320 × 320, with one circle and four paths and no raster or external dependencies. In the original, the cyan circle and long sloping bar form the complete upper emblem; three separate navy paths below are the KBC wordmark. The full unmodified source reference visually confirms this separation.",
+          "url": "https://www.kbc.be/particulieren/nl.html"
+        },
+        {
+          "assetUrl": null,
+          "checkedAt": "2026-12-24T15:49:45.016757Z",
+          "independenceGroup": "KBC Belgian first-party retail site and asset CDN",
+          "kind": "official",
+          "observation": "The legal declaration linked by the retail site identifies KBC Bank NV at Havenlaan 2, 1080 Brussels, Belgium, with registration BE 0462.920.226 and RPR Brussel. It identifies KBC Groep NV, KBC Verzekeringen NV and KBC Asset Management NV separately, and states that site product and service information is governed by Belgian law.",
+          "url": "https://www.kbc.be/particulieren/nl/juridische-info/juridische-informatie.html"
+        },
+        {
+          "assetUrl": "https://wcmassets.kbc.be/content/dam/kdl-assets/icons/app/app-bran-kbc-mobile.svg.cdn.res/last-modified/1781163716329/app-bran-kbc-mobile.svg",
+          "checkedAt": "2026-12-24T15:48:53.571594Z",
+          "independenceGroup": "KBC Belgian first-party retail site and asset CDN",
+          "kind": "official",
+          "observation": "The KBC Mobile install banner names that app and uses a different original SVG: white emblem and accompanying KBC lettering on a cyan rounded tile. This product-specific inversion and backing are not part of the transparent Belgian retail logo selected here.",
+          "url": "https://www.kbc.be/particulieren/nl.html"
+        },
+        {
+          "assetUrl": "https://wcmassets.kbc.be/content/dam/kdl-assets/favicons/kbc/favicon.ico.cdn.res/last-modified/0/favicon.ico",
+          "checkedAt": "2026-12-24T15:49:26.618825Z",
+          "independenceGroup": "KBC Belgian first-party retail site and asset CDN",
+          "kind": "official",
+          "observation": "The same page's favicon is a raster ICO with 16, 32 and 48 px representations. The inspected largest rendition shows the cyan emblem above the dark KBC lettering. It corroborates the graphic used in that context but is not source geometry for the proposal.",
+          "url": "https://www.kbc.be/particulieren/nl.html"
+        }
+      ],
+      "status": "open",
+      "taskKey": "91ffc37187bb300567f70b16e4332e39351a92a5ec1cde4c382bfe1fa467df18",
+      "verification": {
+        "checkedAt": "2026-12-24T15:56:22.513906Z",
+        "compose": "1.12.0",
+        "converter": "com.android.tools:sdk-common:32.4.0",
+        "sourceSha256": "f2fc711e69f25e7c5cbbdeef0ac99357df655a9233913f1ffd59a8ff972c312d",
+        "xmlSha256": "52af6f7e49d0ef5877f18c619583c6fb01a8a9012d5aa6a2c60a0e4d6a93beb0"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "taskResults": [
+    {
+      "key": "91ffc37187bb300567f70b16e4332e39351a92a5ec1cde4c382bfe1fa467df18",
+      "outcome": "published",
+      "processedAt": "2026-12-24T15:51:23.936738Z",
+      "publication": {
+        "candidateIconHash": "f2fc711e69f25e7c5cbbdeef0ac99357df655a9233913f1ffd59a8ff972c312d",
+        "mr": {
+          "base": "main",
+          "baseCommit": "cb06017eff938cedd9f1df55e3756290b8eaf7b2",
+          "bodySha256": "d30c08a37b69d3535ee1f70b558039cb7a57bedf11c8eb7ff6a50a1e5d1f9a09",
+          "head": "bank-icon-maintenance/16280",
+          "headCommit": "4e4094194f4e80e03f4d0ddf2783ce631df1fbd2",
+          "number": 247,
+          "observedAt": "2026-12-24T16:01:47.159402Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: KBC (Company.id 16280)",
+          "url": "https://github.com/zenmoney/banks/pull/247"
+        }
+      },
+      "reason": "First addition: the frozen record for KBC (16280, Belgium, kbc.be) has no SVG. KBC's live Belgian retail site publishes an original logo vector with a complete, separable cyan emblem. Its two cyan shapes can be retained without the separate KBC lettering or any redraw.",
+      "review": null,
+      "sourceMR": null,
+      "task": "add-missing"
+    }
+  ]
+}
