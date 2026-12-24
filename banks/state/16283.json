@@ -24,6 +24,10 @@
           "finding": "confirmed"
         }
       },
+      "assetPublication": {
+        "path": "asset-publication/362aff7d1cc14753770e0af2016233417d74d6c4aea423caaa5001509566bd4b.json",
+        "sha256": "362aff7d1cc14753770e0af2016233417d74d6c4aea423caaa5001509566bd4b"
+      },
       "baseIconHash": null,
       "candidate": {
         "detailsJudgement": "The three tips, two transparent cuts and #e6007e fill are preserved in the source/final pairs.",
@@ -48,6 +52,19 @@
       "candidateIconHash": "c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb",
       "checkedAt": "2026-12-24T15:50:31.736056Z",
       "humanReview": "pending",
+      "mr": {
+        "base": "main",
+        "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
+        "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
+        "head": "bank-icon-maintenance/16283",
+        "headCommit": "cd8e667b2593f68608e409ccc8cd553bee224270",
+        "number": 251,
+        "observedAt": "2026-12-24T16:22:11.529903Z",
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: BoursoBank (Company.id 16283)",
+        "url": "https://github.com/zenmoney/banks/pull/251"
+      },
       "reason": "First addition for the existing French BoursoBank record; no icon is present at the pinned base. The bank's live retail homepage declares an original standalone SVG favicon of its angular arrow emblem.",
       "reviewPackage": {
         "path": "evidence/16283/candidate-36a1f28753e23a6cdc1ca6cf40b6f9937f560a28c7bb9a9bef25c82106688881.json",
@@ -82,7 +99,7 @@
           "url": "https://www.boursobank.com/"
         }
       ],
-      "status": "pending",
+      "status": "open",
       "taskKey": "dc66241ccd1f07970aabd21ddb658acddde3f24738d82c1676abf3ea6b97caec",
       "verification": {
         "checkedAt": "2026-12-24T15:54:20.802417Z",
@@ -97,8 +114,24 @@
   "taskResults": [
     {
       "key": "dc66241ccd1f07970aabd21ddb658acddde3f24738d82c1676abf3ea6b97caec",
-      "outcome": "candidate",
+      "outcome": "published",
       "processedAt": "2026-12-24T15:50:31.736056Z",
+      "publication": {
+        "candidateIconHash": "c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb",
+        "mr": {
+          "base": "main",
+          "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
+          "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
+          "head": "bank-icon-maintenance/16283",
+          "headCommit": "cd8e667b2593f68608e409ccc8cd553bee224270",
+          "number": 251,
+          "observedAt": "2026-12-24T16:22:11.529903Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: BoursoBank (Company.id 16283)",
+          "url": "https://github.com/zenmoney/banks/pull/251"
+        }
+      },
       "reason": "First addition for the existing French BoursoBank record; no icon is present at the pinned base. The bank's live retail homepage declares an original standalone SVG favicon of its angular arrow emblem.",
       "review": null,
       "sourceMR": null,
