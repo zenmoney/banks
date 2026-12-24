@@ -1,11 +1,11 @@
 {
-  "lastAttemptAt": "2026-12-24T17:24:52.423170Z",
+  "lastAttemptAt": "2026-12-24T18:06:52.649801Z",
   "lastAttemptResult": "candidate",
   "proposals": [
     {
       "agentAssessment": {
-        "path": "evidence/16283/assessed-94215c8226745cb0b90a48d01593ce2527239dfd52a934ef5942f20c7dc307ff.json",
-        "sha256": "94215c8226745cb0b90a48d01593ce2527239dfd52a934ef5942f20c7dc307ff"
+        "path": "evidence/16283/assessed-809fe2c3147536b612c445bc5c7312bb69b58d5aec03dfd606d80d9d00721881.json",
+        "sha256": "809fe2c3147536b612c445bc5c7312bb69b58d5aec03dfd606d80d9d00721881"
       },
       "agentVisualAssessment": "suitable",
       "assessment": {
@@ -25,72 +25,71 @@
         }
       },
       "assetPublication": {
-        "path": "asset-publication/4325198bf8c4e16cebcd5bca5d1469ae5a6c06ee75877a35230c2ab632624216.json",
-        "sha256": "4325198bf8c4e16cebcd5bca5d1469ae5a6c06ee75877a35230c2ab632624216"
+        "path": "asset-publication/1734995418d136d104ad2b3437a1f8103fa6f239e71c8914f7a703d96eaf4a2d.json",
+        "sha256": "1734995418d136d104ad2b3437a1f8103fa6f239e71c8914f7a703d96eaf4a2d"
       },
       "baseIconHash": null,
       "candidate": {
-        "detailsJudgement": "The arrow retains all three original tips, the angled cuts and the narrow pink gaps on both Desktop backgrounds",
+        "detailsJudgement": "Only the translation differs from the preceding PR head. The original three contours, two narrow cuts, scale and paints are identical",
         "faithful": true,
-        "iconHash": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
-        "path": "evidence/16283/candidate-bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e.svg",
-        "proportionsJudgement": "The centered arrow clears the rim at every tip. The cuts remain visible at 24, 32 and 48 px, though finer at the smallest size",
-        "rationale": "Used the bank’s white arrow on a circle in the app’s pink, preserving both cuts and all three panels",
+        "iconHash": "4d1d91964896e9a8bee7684262375844454887247f908f33c6e8f56d9102f41e",
+        "path": "evidence/16283/candidate-4d1d91964896e9a8bee7684262375844454887247f908f33c6e8f56d9102f41e.svg",
+        "proportionsJudgement": "At the selected placement the three tips are about 90 units from the rim in the 800-unit viewport. Both 162 px Desktop renders show less than a quarter pixel of spread between the three measured clearances",
+        "rationale": "Center the arrow by the distance from each of its three tips to the circular rim, as selected in the follow-up",
         "role": "Standalone bank symbol",
-        "sha256": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
+        "sha256": "4d1d91964896e9a8bee7684262375844454887247f908f33c6e8f56d9102f41e",
         "sourceAssetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
         "sourceUrl": "https://www.boursobank.com/",
         "transforms": [
-          "Selected the published CSS dark-mode paint #fff as the fixed fill rather than recoloring the emblem; omitted the default #e6007e paint and theme-dependent CSS from the catalog vector only. The original source bytes and its entire path data remain intact in their respective artifacts.",
-          "Added a separate flat #ff008c circle (the exact bank app and homepage color) at (400, 400), radius 400, inscribed in an 800 × 800 viewport with transparency outside. The circle does not mask or clip the arrow.",
-          "Applied translation (160.02, 120) after uniform 0.7× scaling to the complete original path. Its librsvg ink box was approximately x=0.0234–685.6328, y=0–800; its transformed full bounds center at (400, 400) to within 0.01 viewBox unit. The mark fills 70% of the canvas height, between the bank app’s measured 60.7% and the group-linked avatar’s 72.0%, keeping close to the latter while preserving at least about 31 viewBox units of radial clearance even for the corners of the full emblem's bounding rectangle.",
-          "SVGO expanded 834 bytes to 913. Both versions rendered identically at 24, 32, 48 and 162 px on light and dark backgrounds, so the smaller working version was retained."
+          "Use the original SVG’s published white alternate on the existing #ff008c catalog circle. The circle is centered at (400, 400), radius 400, with transparent corners.",
+          "Keep the complete arrow at 0.7 scale. Replace the translation (160.02, 120) with (93.47, 141.49) to equalize radial clearance at all three tips rather than center the rectangular bounds.",
+          "Keep the selected 836-byte SVG. The 912-byte SVGO trial produced the same pixels in light and dark librsvg comparisons at 24, 32, 48 and 162 px."
         ],
-        "variant": "White BoursoBank arrow on a pink catalog circle",
+        "variant": "White three-piece arrow on a pink circle",
         "visibleDiff": true,
-        "visibleDiffExplanation": "The PR had a white arrow on a rounded pink square. The new light and dark Desktop frames show the white arrow on a pink circle with transparent corners"
+        "visibleDiffExplanation": "The arrow moves left and down, giving the upper-right tip more space without changing the size or shape of the mark"
       },
-      "candidateIconHash": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
-      "checkedAt": "2026-12-24T17:24:52.423170Z",
+      "candidateIconHash": "4d1d91964896e9a8bee7684262375844454887247f908f33c6e8f56d9102f41e",
+      "checkedAt": "2026-12-24T18:06:52.649801Z",
       "humanReview": "pending",
       "mr": {
         "base": "main",
         "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
         "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
         "head": "bank-icon-maintenance/16283",
-        "headCommit": "1b50b6b0042941024033df1b384b03b0dedf1588",
+        "headCommit": "f40648d981c1cb70d6858239d9a29b87cd92279c",
         "number": 251,
-        "observedAt": "2026-12-24T17:36:07.807179Z",
+        "observedAt": "2026-12-24T18:10:43.265686Z",
         "state": "open",
         "target": "zenmoney/banks",
         "title": "Bank icon: BoursoBank (Company.id 16283)",
         "url": "https://github.com/zenmoney/banks/pull/251"
       },
-      "reason": "The active French BoursoBank homepage serves an original standalone SVG arrow with an explicit white alternate. The current Boursorama app icon shows the same white three-piece mark on the exact #ff008c pink also used by the homepage. The requested circle is a catalog backing.",
+      "reason": "The bank publishes this exact arrow and a white paint alternate. Its current app supports the white-on-pink pairing. The owner selected equal radial clearance for the three tips.",
       "reviewPackage": {
-        "path": "evidence/16283/candidate-54b9319aba5280ea3d6ba5ae3b710af8921a4111634103a68a4d1f5cba3c7555.json",
-        "sha256": "54b9319aba5280ea3d6ba5ae3b710af8921a4111634103a68a4d1f5cba3c7555"
+        "path": "evidence/16283/candidate-c1cafed74b16d9ad807022ef6d8e6913ab1cc3e6cec79b72cb5df6a9740b6293.json",
+        "sha256": "c1cafed74b16d9ad807022ef6d8e6913ab1cc3e6cec79b72cb5df6a9740b6293"
       },
       "revision": {
         "branchBase": "f72bd44ba3202d03ca55df033f84503ebdd5dbad",
         "context": {
-          "path": "evidence/16283/task-bb6bc88c75244374b8daf2890578daab/context.json",
-          "sha256": "4e149c242e5cebde54a12850bc164fc940f8076bff6d2a28418914548662fa99"
+          "path": "evidence/16283/task-7b455a0f31574e30a3bde741102610a4/context.json",
+          "sha256": "5569b0e8927aeaa798e745425f20f8a3f0ca3f08829a4503b68f97260703f634"
         },
         "mr": {
           "base": "main",
           "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
           "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
           "head": "bank-icon-maintenance/16283",
-          "headCommit": "14be39bd86cc5c271140373dcd70c5ab8ea91921",
+          "headCommit": "1b50b6b0042941024033df1b384b03b0dedf1588",
           "number": 251,
           "state": "open",
           "target": "zenmoney/banks",
           "title": "Bank icon: BoursoBank (Company.id 16283)",
           "url": "https://github.com/zenmoney/banks/pull/251"
         },
-        "requestKey": "40d15d7b1dbdba837792e241b7b46c464fc96d8a64797ed4bb642acd8bee6fc7",
-        "sourceHead": "14be39bd86cc5c271140373dcd70c5ab8ea91921"
+        "requestKey": "82810359314b63c280aad9b3adf83fc1558fe4a9b0a204e12933da1bf9fd5fdd",
+        "sourceHead": "1b50b6b0042941024033df1b384b03b0dedf1588"
       },
       "revisionHistory": [
         {
@@ -199,64 +198,217 @@
             "sourceSha256": "c2cf158d4aec6faf99baadc9fba8aaa487b0fcf89bf33533b503200f2774f5eb",
             "xmlSha256": "4012e60c354da94c282ca67da491b6f679f3716cf3207b83d9dbd8ab8cfb25bb"
           }
+        },
+        {
+          "agentAssessment": {
+            "path": "evidence/16283/assessed-94215c8226745cb0b90a48d01593ce2527239dfd52a934ef5942f20c7dc307ff.json",
+            "sha256": "94215c8226745cb0b90a48d01593ce2527239dfd52a934ef5942f20c7dc307ff"
+          },
+          "agentVisualAssessment": "suitable",
+          "assessment": {
+            "currency": {
+              "basis": "The live retail homepage links the favicon and uses the arrow in navigation; the live bank app listing displays the white-on-pink mark. Dated independent coverage corroborates the current color direction.",
+              "finding": "confirmed"
+            },
+            "identity": {
+              "basis": "The catalog's canonical BoursoBank retail domain names the active French bank and its Boursorama SA operator; the French BoursoBank app identifies the same Boursorama publisher.",
+              "finding": "confirmed"
+            },
+            "independenceRationale": "The retail site and Google Play are separate delivery surfaces for artwork from the same bank, not independent publishers of the design. MoneyVox contributes independent editorial corroboration only. Vector geometry comes exclusively from the bank-hosted SVG.",
+            "uncertainties": [],
+            "variant": {
+              "basis": "Use the original favicon's explicitly published #ffffff alternate without altering its three contours or two separating gaps. The bank app shows the same standalone white emblem on a uniform #ff008c field, independently observed on the homepage's pink vectors as well. Its field is a rounded square; the separate circle requested here is a catalog presentation, not part of the source SVG or a claim of official circular use.",
+              "finding": "confirmed"
+            }
+          },
+          "assetPublication": {
+            "path": "asset-publication/4325198bf8c4e16cebcd5bca5d1469ae5a6c06ee75877a35230c2ab632624216.json",
+            "sha256": "4325198bf8c4e16cebcd5bca5d1469ae5a6c06ee75877a35230c2ab632624216"
+          },
+          "baseIconHash": null,
+          "candidate": {
+            "detailsJudgement": "The arrow retains all three original tips, the angled cuts and the narrow pink gaps on both Desktop backgrounds",
+            "faithful": true,
+            "iconHash": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
+            "path": "evidence/16283/candidate-bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e.svg",
+            "proportionsJudgement": "The centered arrow clears the rim at every tip. The cuts remain visible at 24, 32 and 48 px, though finer at the smallest size",
+            "rationale": "Used the bank’s white arrow on a circle in the app’s pink, preserving both cuts and all three panels",
+            "role": "Standalone bank symbol",
+            "sha256": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
+            "sourceAssetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
+            "sourceUrl": "https://www.boursobank.com/",
+            "transforms": [
+              "Selected the published CSS dark-mode paint #fff as the fixed fill rather than recoloring the emblem; omitted the default #e6007e paint and theme-dependent CSS from the catalog vector only. The original source bytes and its entire path data remain intact in their respective artifacts.",
+              "Added a separate flat #ff008c circle (the exact bank app and homepage color) at (400, 400), radius 400, inscribed in an 800 × 800 viewport with transparency outside. The circle does not mask or clip the arrow.",
+              "Applied translation (160.02, 120) after uniform 0.7× scaling to the complete original path. Its librsvg ink box was approximately x=0.0234–685.6328, y=0–800; its transformed full bounds center at (400, 400) to within 0.01 viewBox unit. The mark fills 70% of the canvas height, between the bank app’s measured 60.7% and the group-linked avatar’s 72.0%, keeping close to the latter while preserving at least about 31 viewBox units of radial clearance even for the corners of the full emblem's bounding rectangle.",
+              "SVGO expanded 834 bytes to 913. Both versions rendered identically at 24, 32, 48 and 162 px on light and dark backgrounds, so the smaller working version was retained."
+            ],
+            "variant": "White BoursoBank arrow on a pink catalog circle",
+            "visibleDiff": true,
+            "visibleDiffExplanation": "The PR had a white arrow on a rounded pink square. The new light and dark Desktop frames show the white arrow on a pink circle with transparent corners"
+          },
+          "candidateIconHash": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
+          "checkedAt": "2026-12-24T17:24:52.423170Z",
+          "humanReview": "pending",
+          "mr": {
+            "base": "main",
+            "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
+            "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
+            "head": "bank-icon-maintenance/16283",
+            "headCommit": "1b50b6b0042941024033df1b384b03b0dedf1588",
+            "number": 251,
+            "observedAt": "2026-12-24T17:36:07.807179Z",
+            "state": "open",
+            "target": "zenmoney/banks",
+            "title": "Bank icon: BoursoBank (Company.id 16283)",
+            "url": "https://github.com/zenmoney/banks/pull/251"
+          },
+          "reason": "The active French BoursoBank homepage serves an original standalone SVG arrow with an explicit white alternate. The current Boursorama app icon shows the same white three-piece mark on the exact #ff008c pink also used by the homepage. The requested circle is a catalog backing.",
+          "reviewPackage": {
+            "path": "evidence/16283/candidate-54b9319aba5280ea3d6ba5ae3b710af8921a4111634103a68a4d1f5cba3c7555.json",
+            "sha256": "54b9319aba5280ea3d6ba5ae3b710af8921a4111634103a68a4d1f5cba3c7555"
+          },
+          "revision": {
+            "branchBase": "f72bd44ba3202d03ca55df033f84503ebdd5dbad",
+            "context": {
+              "path": "evidence/16283/task-bb6bc88c75244374b8daf2890578daab/context.json",
+              "sha256": "4e149c242e5cebde54a12850bc164fc940f8076bff6d2a28418914548662fa99"
+            },
+            "mr": {
+              "base": "main",
+              "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
+              "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
+              "head": "bank-icon-maintenance/16283",
+              "headCommit": "14be39bd86cc5c271140373dcd70c5ab8ea91921",
+              "number": 251,
+              "state": "open",
+              "target": "zenmoney/banks",
+              "title": "Bank icon: BoursoBank (Company.id 16283)",
+              "url": "https://github.com/zenmoney/banks/pull/251"
+            },
+            "requestKey": "40d15d7b1dbdba837792e241b7b46c464fc96d8a64797ed4bb642acd8bee6fc7",
+            "sourceHead": "14be39bd86cc5c271140373dcd70c5ab8ea91921"
+          },
+          "sourceCandidate": {
+            "iconHash": "3213c55d06bdbe89a077b0305058a343e72ca3c909f87c7232707c92e8a9eec8",
+            "path": "evidence/16283/research-ad538f87b409471d8c248c8948ef1bd6/fetch-886b935f89de48ea9ef493fcbd8880a7/attempt-1/body.bin",
+            "rationale": "The live official favicon contains the complete three-piece standalone arrow and already defines a white alternate; its newly retrieved original bytes match the prior source exactly. The bank app confirms that same white arrow on flat #ff008c, the pink also declared in the live site's marks. Use the published white paint and preserve the complete paths and gaps; the separate pink circle is the reviewer-requested catalog backing, not an official circular asset.",
+            "retrieval": {
+              "path": "evidence/16283/research-ad538f87b409471d8c248c8948ef1bd6/fetch-886b935f89de48ea9ef493fcbd8880a7/receipt.json",
+              "sha256": "78da9dc7bc8db423d0f3147dd90bbf3c42d308f3e654ef275b43d5032166b0ba"
+            },
+            "sourceAssetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
+            "sourceMaterial": {
+              "path": "evidence/16283/source-material-442e770f08ba4ca9a3785b508d312255/material.json",
+              "sha256": "4d506cb24402dc3ab1d2dee40ab3a2604a2ce208ca9286d96a81bfefa532bab4"
+            },
+            "sourceUrl": "https://www.boursobank.com/"
+          },
+          "sources": [
+            {
+              "assetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
+              "checkedAt": "2026-12-24T17:23:39.406307Z",
+              "independenceGroup": "BoursoBank first-party artwork (retail and app publisher)",
+              "kind": "official",
+              "observation": "The canonical French retail homepage offers bank accounts and identifies Boursorama SA (RCS Nanterre 351 058 151) in the footer. It declares this exact original SVG favicon and uses the standalone three-piece arrow with fill #ff008c in its inline navigation/header marks. The transparent favicon contains one path with three separate subpaths and no lettering or backing: default fill #e6007e, explicitly overridden to #fff by its prefers-color-scheme: dark rule.",
+              "url": "https://www.boursobank.com/"
+            },
+            {
+              "assetUrl": "https://play-lh.googleusercontent.com/wTLrqAha0RCaJZUisKS5vPz-y6yPb_eYTv5HT2Q4lv7hHjCmYsVoKX3I4yf3wm1qsjos-O3ZXY-gaVEE7vswfQ=s0-br30",
+              "checkedAt": "2026-12-24T17:23:40.312869Z",
+              "independenceGroup": "BoursoBank first-party artwork (retail and app publisher)",
+              "kind": "official",
+              "observation": "The current French BoursoBank listing identifies its developer as Boursorama and declares this app icon for com.boursorama.android.clients. The downloaded 512 × 512 PNG visibly shows the same white three-piece arrow without lettering on a flat pink rounded square with transparent corners. Its two dominant opaque pixel colors are exactly #ff008c and #ffffff. This bank-supplied app artwork confirms the white-on-pink pairing, not a circle or a vector contour source.",
+              "url": "https://play.google.com/store/apps/details?gl=FR&hl=fr&id=com.boursorama.android.clients"
+            },
+            {
+              "assetUrl": null,
+              "checkedAt": "2026-12-24T17:23:14.596069Z",
+              "independenceGroup": "MoneyVox independent editorial reporting",
+              "kind": "third-party",
+              "observation": "MoneyVox reporting dated 23 November 2026 describes BoursoBank's change to a pink background, white lettering and an all-white arrow. This independently corroborates the current color pairing; it does not establish hex values, standalone geometry or circular presentation.",
+              "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111367/boursobank-un-nouveau-logo-pour-la-banque-en-ligne"
+            }
+          ],
+          "status": "open",
+          "taskKey": "40d15d7b1dbdba837792e241b7b46c464fc96d8a64797ed4bb642acd8bee6fc7",
+          "taskResponse": [
+            {
+              "quote": "Need to invert it. A white sign inside a pink circle.",
+              "resolution": "Used the bank’s white arrow on a circle in the app’s pink, preserving both cuts and all three panels",
+              "url": "https://github.com/zenmoney/banks/pull/251#pullrequestreview-6498683733"
+            }
+          ],
+          "verification": {
+            "checkedAt": "2026-12-24T17:34:09.657266Z",
+            "compose": "1.12.0",
+            "converter": "com.android.tools:sdk-common:32.4.0",
+            "sourceSha256": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
+            "xmlSha256": "6439f69e82d8cf11e47f40b796bebe3cbbaf25a058a5af9f4d2b744a0b38e269"
+          }
         }
       ],
       "sourceCandidate": {
         "iconHash": "3213c55d06bdbe89a077b0305058a343e72ca3c909f87c7232707c92e8a9eec8",
-        "path": "evidence/16283/research-ad538f87b409471d8c248c8948ef1bd6/fetch-886b935f89de48ea9ef493fcbd8880a7/attempt-1/body.bin",
-        "rationale": "The live official favicon contains the complete three-piece standalone arrow and already defines a white alternate; its newly retrieved original bytes match the prior source exactly. The bank app confirms that same white arrow on flat #ff008c, the pink also declared in the live site's marks. Use the published white paint and preserve the complete paths and gaps; the separate pink circle is the reviewer-requested catalog backing, not an official circular asset.",
+        "path": "evidence/16283/research-10c8e77474194bd2813068f48f7ea226/fetch-77b7f40b97c140eaa1338ee8e299a327/attempt-1/body.bin",
+        "rationale": "Move only the complete white arrow within the existing pink circle to equalize clearance at the three tips. The placement is an explicit catalog request, not a claim of an official circular variant.",
         "retrieval": {
-          "path": "evidence/16283/research-ad538f87b409471d8c248c8948ef1bd6/fetch-886b935f89de48ea9ef493fcbd8880a7/receipt.json",
-          "sha256": "78da9dc7bc8db423d0f3147dd90bbf3c42d308f3e654ef275b43d5032166b0ba"
+          "path": "evidence/16283/research-10c8e77474194bd2813068f48f7ea226/fetch-77b7f40b97c140eaa1338ee8e299a327/receipt.json",
+          "sha256": "9a11324bf741ba12a7ea616131d85d768f6dcb71e4ad61ac41f8bedae9ae5baa"
         },
         "sourceAssetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
         "sourceMaterial": {
-          "path": "evidence/16283/source-material-442e770f08ba4ca9a3785b508d312255/material.json",
-          "sha256": "4d506cb24402dc3ab1d2dee40ab3a2604a2ce208ca9286d96a81bfefa532bab4"
+          "path": "evidence/16283/source-material-310f9dfe0b0f454dabf8b51446fdd639/material.json",
+          "sha256": "b06d11df38074a4b4e9203cab78143092e314778af986b1245a7821a311a3631"
         },
         "sourceUrl": "https://www.boursobank.com/"
       },
       "sources": [
         {
           "assetUrl": "https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg?v=2",
-          "checkedAt": "2026-12-24T17:23:39.406307Z",
+          "checkedAt": "2026-12-24T18:06:15.882540Z",
           "independenceGroup": "BoursoBank first-party artwork (retail and app publisher)",
           "kind": "official",
-          "observation": "The canonical French retail homepage offers bank accounts and identifies Boursorama SA (RCS Nanterre 351 058 151) in the footer. It declares this exact original SVG favicon and uses the standalone three-piece arrow with fill #ff008c in its inline navigation/header marks. The transparent favicon contains one path with three separate subpaths and no lettering or backing: default fill #e6007e, explicitly overridden to #fff by its prefers-color-scheme: dark rule.",
+          "observation": "The active French retail site identifies Boursorama SA (RCS Nanterre 351 058 151), uses #ff008c in navigation and links this SVG. The standalone arrow is one path with three contours and an explicit white alternate for dark themes.",
           "url": "https://www.boursobank.com/"
         },
         {
           "assetUrl": "https://play-lh.googleusercontent.com/wTLrqAha0RCaJZUisKS5vPz-y6yPb_eYTv5HT2Q4lv7hHjCmYsVoKX3I4yf3wm1qsjos-O3ZXY-gaVEE7vswfQ=s0-br30",
-          "checkedAt": "2026-12-24T17:23:40.312869Z",
+          "checkedAt": "2026-12-24T18:06:17.342667Z",
           "independenceGroup": "BoursoBank first-party artwork (retail and app publisher)",
           "kind": "official",
-          "observation": "The current French BoursoBank listing identifies its developer as Boursorama and declares this app icon for com.boursorama.android.clients. The downloaded 512 × 512 PNG visibly shows the same white three-piece arrow without lettering on a flat pink rounded square with transparent corners. Its two dominant opaque pixel colors are exactly #ff008c and #ffffff. This bank-supplied app artwork confirms the white-on-pink pairing, not a circle or a vector contour source.",
+          "observation": "The French listing names Boursorama and links this exact application icon. The image shows the standalone white arrow on #ff008c pink, confirming the color pairing but not a circular outline.",
           "url": "https://play.google.com/store/apps/details?gl=FR&hl=fr&id=com.boursorama.android.clients"
         },
         {
           "assetUrl": null,
-          "checkedAt": "2026-12-24T17:23:14.596069Z",
+          "checkedAt": "2026-12-24T18:06:18.090474Z",
           "independenceGroup": "MoneyVox independent editorial reporting",
           "kind": "third-party",
-          "observation": "MoneyVox reporting dated 23 November 2026 describes BoursoBank's change to a pink background, white lettering and an all-white arrow. This independently corroborates the current color pairing; it does not establish hex values, standalone geometry or circular presentation.",
+          "observation": "MoneyVox describes the change to a pink field with an all-white arrow. The report corroborates the colors, not the geometry or placement.",
           "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111367/boursobank-un-nouveau-logo-pour-la-banque-en-ligne"
         }
       ],
       "status": "open",
-      "taskKey": "40d15d7b1dbdba837792e241b7b46c464fc96d8a64797ed4bb642acd8bee6fc7",
+      "taskKey": "82810359314b63c280aad9b3adf83fc1558fe4a9b0a204e12933da1bf9fd5fdd",
       "taskResponse": [
         {
+          "quote": "Follow-up for BoursoBank: please center the arrow so all three tips are equally distant from the edge of the pink circle. Keep its size, contours and colors unchanged.",
+          "resolution": "Moved only the complete arrow. In both 162 px Desktop renders the measured radial gaps at left, top right and bottom are 18.77, 19.01 and 18.79 px respectively.",
+          "url": "https://github.com/zenmoney/banks/pull/251#issuecomment-8042008711"
+        },
+        {
           "quote": "Need to invert it. A white sign inside a pink circle.",
-          "resolution": "Used the bank’s white arrow on a circle in the app’s pink, preserving both cuts and all three panels",
+          "resolution": "Kept the original white sign inside the same pink circle with transparent corners.",
           "url": "https://github.com/zenmoney/banks/pull/251#pullrequestreview-6498683733"
         }
       ],
       "verification": {
-        "checkedAt": "2026-12-24T17:34:09.657266Z",
+        "checkedAt": "2026-12-24T18:08:02.103027Z",
         "compose": "1.12.0",
         "converter": "com.android.tools:sdk-common:32.4.0",
-        "sourceSha256": "bf0e662abba5f252fbb977f1748906db6cb4181f752d3ab25b862287d8e3f97e",
-        "xmlSha256": "6439f69e82d8cf11e47f40b796bebe3cbbaf25a058a5af9f4d2b744a0b38e269"
+        "sourceSha256": "4d1d91964896e9a8bee7684262375844454887247f908f33c6e8f56d9102f41e",
+        "xmlSha256": "d041c1b331af30b6fa9a07f29e950761481d930b063aafb8e6e990ab771ea285"
       }
     }
   ],
@@ -353,6 +505,108 @@
         "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
         "head": "bank-icon-maintenance/16283",
         "headCommit": "14be39bd86cc5c271140373dcd70c5ab8ea91921",
+        "number": 251,
+        "state": "open",
+        "target": "zenmoney/banks",
+        "title": "Bank icon: BoursoBank (Company.id 16283)",
+        "url": "https://github.com/zenmoney/banks/pull/251"
+      },
+      "task": "rework-changes"
+    },
+    {
+      "key": "82810359314b63c280aad9b3adf83fc1558fe4a9b0a204e12933da1bf9fd5fdd",
+      "outcome": "published",
+      "processedAt": "2026-12-24T18:06:52.649801Z",
+      "publication": {
+        "candidateIconHash": "4d1d91964896e9a8bee7684262375844454887247f908f33c6e8f56d9102f41e",
+        "mr": {
+          "base": "main",
+          "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
+          "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
+          "head": "bank-icon-maintenance/16283",
+          "headCommit": "f40648d981c1cb70d6858239d9a29b87cd92279c",
+          "number": 251,
+          "observedAt": "2026-12-24T18:10:43.265686Z",
+          "state": "open",
+          "target": "zenmoney/banks",
+          "title": "Bank icon: BoursoBank (Company.id 16283)",
+          "url": "https://github.com/zenmoney/banks/pull/251"
+        }
+      },
+      "reason": "The bank publishes this exact arrow and a white paint alternate. Its current app supports the white-on-pink pairing. The owner selected equal radial clearance for the three tips.",
+      "review": {
+        "action": "repair",
+        "assessedAt": "2026-12-24T18:06:01.923837Z",
+        "key": "82810359314b63c280aad9b3adf83fc1558fe4a9b0a204e12933da1bf9fd5fdd",
+        "rationale": "Keep the original white arrow inside the pink circle. Follow the owner’s explicit placement request by equalizing radial clearance at all three tips, rather than centering the rectangular bounds. Only the complete arrow may move; preserve colors, scale and contours.",
+        "requirements": [
+          {
+            "quote": "Follow-up for BoursoBank: please center the arrow so all three tips are equally distant from the edge of the pink circle. Keep its size, contours and colors unchanged.",
+            "url": "https://github.com/zenmoney/banks/pull/251#issuecomment-8042008711"
+          },
+          {
+            "quote": "Need to invert it. A white sign inside a pink circle.",
+            "url": "https://github.com/zenmoney/banks/pull/251#pullrequestreview-6498683733"
+          }
+        ],
+        "selectedUrl": null,
+        "sources": [
+          {
+            "attachments": [],
+            "author": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "body": "Follow-up for BoursoBank: please center the arrow so all three tips are equally distant from the edge of the pink circle. Keep its size, contours and colors unchanged.",
+            "bodySha256": "a6209437a03851fc47a606e00c2fec48e0d1156f07c054810d61d35299a4ac8b",
+            "createdAt": "2026-12-24T18:05:24Z",
+            "editor": {
+              "__typename": "User",
+              "login": "b3er"
+            },
+            "kind": "comment",
+            "lastEditedAt": null,
+            "nodeId": "IC_kwDOU2-MbM8AAAAB31dQhw",
+            "text": "Follow-up for BoursoBank: please center the arrow so all three tips are equally distant from the edge of the pink circle. Keep its size, contours and colors unchanged.",
+            "textSha256": "a6209437a03851fc47a606e00c2fec48e0d1156f07c054810d61d35299a4ac8b",
+            "trust": {
+              "login": "b3er",
+              "permission": "write"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/251#issuecomment-8042008711"
+          },
+          {
+            "attachments": [],
+            "author": {
+              "__typename": "User",
+              "login": "afedosin"
+            },
+            "body": "Need to invert it. A white sign inside a pink circle.",
+            "bodySha256": "7eec601e851ad2d8c9e435dc7754a4d2527f179e945f31648c3990c2af66165a",
+            "createdAt": "2026-12-24T16:25:46Z",
+            "editor": {
+              "__typename": "User",
+              "login": "afedosin"
+            },
+            "kind": "review",
+            "lastEditedAt": null,
+            "nodeId": "PRR_kwDOU2-MbM8AAAABg1oLVQ",
+            "text": "Need to invert it. A white sign inside a pink circle.",
+            "textSha256": "7eec601e851ad2d8c9e435dc7754a4d2527f179e945f31648c3990c2af66165a",
+            "trust": {
+              "login": "afedosin",
+              "permission": "admin"
+            },
+            "url": "https://github.com/zenmoney/banks/pull/251#pullrequestreview-6498683733"
+          }
+        ]
+      },
+      "sourceMR": {
+        "base": "main",
+        "baseCommit": "7689be380f72792bff02ad49746365a0e5f7e936",
+        "bodySha256": "9a128a1c49323d6d18cd82d26f24a9df60e44545b829d437d782d759c5a5130c",
+        "head": "bank-icon-maintenance/16283",
+        "headCommit": "1b50b6b0042941024033df1b384b03b0dedf1588",
         "number": 251,
         "state": "open",
         "target": "zenmoney/banks",
